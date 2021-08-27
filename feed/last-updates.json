@@ -1,0 +1,662 @@
+{
+    "en": {
+        "lang_label": "English",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:44.161841"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:44.174873"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:44.570511"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:44.583068"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:44.833366"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:44.842979"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:44.876397"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:44.885270"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:44.919142"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:44.936661"
+                }
+            ]
+        }
+    },
+    "fr": {
+        "lang_label": "French",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:44.994579"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:45.007186"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:45.274679"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:45.287223"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:45.330539"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:45.342596"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:45.600249"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:45.609779"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:45.645234"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:45.662452"
+                }
+            ]
+        }
+    },
+    "zh-tw": {
+        "lang_label": "Chinese",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:45.783058"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:45.797529"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:45.851850"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:45.864588"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:45.897499"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:45.906717"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:45.939722"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:45.949213"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:45.984478"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:46.001128"
+                }
+            ]
+        }
+    },
+    "de": {
+        "lang_label": "German",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:46.057981"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:46.073220"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:46.125227"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:46.138280"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:46.174643"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:46.184266"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:46.627530"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:46.637120"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:46.672924"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:46.690295"
+                }
+            ]
+        }
+    },
+    "es": {
+        "lang_label": "Spanish",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:46.742454"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:46.757259"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:47.837716"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:47.850191"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:47.892943"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:47.903150"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:47.977174"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:47.986879"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:48.022008"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:48.038384"
+                }
+            ]
+        }
+    },
+    "id": {
+        "lang_label": "Indonesian",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:48.095062"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:48.107233"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:48.166806"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:48.179735"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:48.225159"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:48.235045"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:48.269711"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:48.279538"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:48.313522"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:48.329832"
+                }
+            ]
+        }
+    },
+    "ja": {
+        "lang_label": "Japanese",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:48.615497"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:48.629365"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:48.676160"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:48.685860"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:48.966222"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:48.978944"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.040514"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.052757"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.091740"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.109470"
+                }
+            ]
+        }
+    },
+    "ko": {
+        "lang_label": "Korean",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.178638"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.192989"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.247864"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.261126"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.302948"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.312891"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.356617"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.365890"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.403500"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.421590"
+                }
+            ]
+        }
+    },
+    "pt": {
+        "lang_label": "Portuguese",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.480657"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.493159"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.667685"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.680100"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.731392"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.741603"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.773967"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.783816"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.818957"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.843629"
+                }
+            ]
+        }
+    },
+    "ru": {
+        "lang_label": "Russian",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.896995"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.910524"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:49.971197"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:49.985085"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.085763"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.095475"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.134197"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.143581"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.178331"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.196022"
+                }
+            ]
+        }
+    },
+    "th": {
+        "lang_label": "Thai",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.258064"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.271284"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.326476"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.339277"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.375615"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.385557"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.422881"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.432342"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.469458"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.487712"
+                }
+            ]
+        }
+    },
+    "vi": {
+        "lang_label": "Vietnamese",
+        "feeds": {
+            "latest": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.722830"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.736460"
+                }
+            ],
+            "info": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.816635"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.829480"
+                }
+            ],
+            "updates": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.890756"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.900598"
+                }
+            ],
+            "events": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.942364"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:50.953000"
+                }
+            ],
+            "all-articles": [
+                {
+                    "type": "rss",
+                    "updated_at": "2021-08-27T16:11:50.990706"
+                },
+                {
+                    "type": "atom",
+                    "updated_at": "2021-08-27T16:11:51.011206"
+                }
+            ]
+        }
+    }
+}
