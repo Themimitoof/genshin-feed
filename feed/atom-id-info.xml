@@ -2,192 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="id">
   <id>https://genshin.mihoyo.com/id/news</id>
   <title>Genshin Impact ID - info</title>
-  <updated>2021-08-27T17:59:30.703302+00:00</updated>
+  <updated>2021-09-09T16:12:15.438836+00:00</updated>
   <author>
     <name>Genshin Impact communication team</name>
   </author>
   <link href="https://genshin.mihoyo.com/id/news" rel="self"/>
   <generator>Genshin-feed: https://github.com/themimitoof/genshin-feed</generator>
   <subtitle>info feed of Genshin Impact in id</subtitle>
-  <entry>
-    <id>12391</id>
-    <title>Rincian Update v1.5 "Kilau Giok di Lautan Debu"</title>
-    <updated>2021-04-28T07:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210427/2021042720153083116.png"><br/><br/>Berikut adalah konten dan kompensasi Update v1.5 "Kilau Giok di Lautan Debu".<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12391">Rincian Update v1.5 "Kilau Giok di Lautan Debu"</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12391" rel="alternate"/>
-    <summary>Berikut adalah konten dan kompensasi Update v1.5 "Kilau Giok di Lautan Debu".</summary>
-    <published>2021-04-28T07:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12379</id>
-    <title>Event Web "Raih Kembali Bintang" Dimulai, Undang Petualang dan Menangkan Primogem Serta Hadiah Lainnya!</title>
-    <updated>2021-04-28T11:10:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210427/2021042719131485611.jpg"><br/><br/>Undangan "Raih Kembali Bintang" telah dikirim oleh Adventurers' Guild! Mereka memanggil Petualang Aktif dan Petualang yang Kembali untuk pergi menjelajah dan memenangkan hadiah yang berlimpah.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12379">Event Web "Raih Kembali Bintang" Dimulai, Undang Petualang dan Menangkan Primogem Serta Hadiah Lainnya!</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12379" rel="alternate"/>
-    <summary>Undangan "Raih Kembali Bintang" telah dikirim oleh Adventurers' Guild! Mereka memanggil Petualang Aktif dan Petualang yang Kembali untuk pergi menjelajah dan memenangkan hadiah yang berlimpah.</summary>
-    <published>2021-04-28T11:10:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12412</id>
-    <title>Aneka Koleksi Genshin Impact — "Yanfei: Api Hukum yang Berkobar"</title>
-    <updated>2021-04-28T12:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210427/2021042721543077189.jpg"><br/><br/>Yanfei adalah seorang konsultan hukum yang mempertimbangkan baik akal sehat maupun kemanusiaan di dalam pekerjaannya.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12412">Aneka Koleksi Genshin Impact — "Yanfei: Api Hukum yang Berkobar"</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12412" rel="alternate"/>
-    <summary>Yanfei adalah seorang konsultan hukum yang mempertimbangkan baik akal sehat maupun kemanusiaan di dalam pekerjaannya.</summary>
-    <published>2021-04-28T12:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12415</id>
-    <title>Penjelasan Mengenai Update v1.5</title>
-    <updated>2021-04-28T12:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210427/2021042722220638858.png"><br/><br/>Halo Traveler! Versi 1.5 sudah hadir loh! Selain sistem Serenitea Pot dan fitur baru lain yang sudah Paimon tunggu-tunggu, tim pengembang juga banyak melakukan perbaikan dan optimalisasi yang akan dijelaskan pada kesempatan kali ini.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12415">Penjelasan Mengenai Update v1.5</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12415" rel="alternate"/>
-    <summary>Halo Traveler! Versi 1.5 sudah hadir loh! Selain sistem Serenitea Pot dan fitur baru lain yang sudah Paimon tunggu-tunggu, tim pengembang juga banyak melakukan perbaikan dan optimalisasi yang akan dijelaskan pada kesempatan kali ini.</summary>
-    <published>2021-04-28T12:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12466</id>
-    <title>Cara Bermain Cakram Pengetahuan: Pendahuluan</title>
-    <updated>2021-04-29T10:30:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210428/2021042821215830493.png"><br/><br/>Event "Cakram Pengetahuan: Pendahuluan" segera dimulai!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12466">Cara Bermain Cakram Pengetahuan: Pendahuluan</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12466" rel="alternate"/>
-    <summary>Event "Cakram Pengetahuan: Pendahuluan" segera dimulai!</summary>
-    <published>2021-04-29T10:30:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12497</id>
-    <title>Tanya Jawab Dengan Tim Pengembang — 29 April</title>
-    <updated>2021-04-29T12:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210429/2021042911355917338.png"><br/><br/>Halo semua! Tanya Jawab Dengan Tim Pengembang terbaru sudah hadir loh! (*＾-＾*) Ada konten optimalisasi apa saja ya, kali ini?<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12497">Tanya Jawab Dengan Tim Pengembang — 29 April</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12497" rel="alternate"/>
-    <summary>Halo semua! Tanya Jawab Dengan Tim Pengembang terbaru sudah hadir loh! (*＾-＾*) Ada konten optimalisasi apa saja ya, kali ini?</summary>
-    <published>2021-04-29T12:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12505</id>
-    <title>Teaser Kisah: Penglihatan Seekor Naga | Genshin Impact</title>
-    <updated>2021-04-29T12:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210429/2021042911432615385.jpg"><br/><br/>Alkisah terciptalah seekor naga yang berasal dari kewajiban sang penguasa langit dan kesetiaan seorang teman...<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12505">Teaser Kisah: Penglihatan Seekor Naga | Genshin Impact</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12505" rel="alternate"/>
-    <summary>Alkisah terciptalah seekor naga yang berasal dari kewajiban sang penguasa langit dan kesetiaan seorang teman...</summary>
-    <published>2021-04-29T12:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12538</id>
-    <title>Tips Cakram Pengetahuan — Domain of Furious Thunder</title>
-    <updated>2021-05-03T10:30:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210430/2021043018224846055.png"><br/><br/>"Domain of Furious Thunder" di "Twisted Realm" telah dibuka hari ini!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12538">Tips Cakram Pengetahuan — Domain of Furious Thunder</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12538" rel="alternate"/>
-    <summary>"Domain of Furious Thunder" di "Twisted Realm" telah dibuka hari ini!</summary>
-    <published>2021-05-03T10:30:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12678</id>
-    <title>Kisah Karakter: "Eula — Pertemuan Larut Malam di Tavern" | Genshin Impact</title>
-    <updated>2021-05-11T12:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210510/2021051020584885801.jpg"><br/><br/>Jika kamu bersedia berbagi meja dengan Eula yang sudah setengah sadar dan minum sendirian di tavern Mondstadt, kamu mungkin akan mendengar cerita tentang berapa banyak pembalasan yang telah dia catat hari ini.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12678">Kisah Karakter: "Eula — Pertemuan Larut Malam di Tavern" | Genshin Impact</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12678" rel="alternate"/>
-    <summary>Jika kamu bersedia berbagi meja dengan Eula yang sudah setengah sadar dan minum sendirian di tavern Mondstadt, kamu mungkin akan mendengar cerita tentang berapa banyak pembalasan yang telah dia catat hari ini.</summary>
-    <published>2021-05-11T12:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12693</id>
-    <title>Kapten Eula Lawrence, Spindrift Knight, Kapten Pasukan Gerilya di Knights of Favonius. Kusampaikan salamku kepadamu.</title>
-    <updated>2021-05-11T12:15:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210511/2021051111291048119.png"><br/><br/>Hari ini Paimon perkenalkan Kapten Pasukan Gerilya di Knights of Favonius, sang Spindrift Knight — Eula Lawrence!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12693">Kapten Eula Lawrence, Spindrift Knight, Kapten Pasukan Gerilya di Knights of Favonius. Kusampaikan salamku kepadamu.</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12693" rel="alternate"/>
-    <summary>Hari ini Paimon perkenalkan Kapten Pasukan Gerilya di Knights of Favonius, sang Spindrift Knight — Eula Lawrence!</summary>
-    <published>2021-05-11T12:15:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12702</id>
-    <title>Pengumuman Perihal Keamanan Akun</title>
-    <updated>2021-05-11T19:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210511/2021051118393752825.png"><br/><br/>Untuk menjamin keamanan akun dan memberikan pengalaman bermain yang lebih baik kepada Traveler...<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12702">Pengumuman Perihal Keamanan Akun</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12702" rel="alternate"/>
-    <summary>Untuk menjamin keamanan akun dan memberikan pengalaman bermain yang lebih baik kepada Traveler...</summary>
-    <published>2021-05-11T19:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12719</id>
-    <title>Cara Bermain Event "Jejak Sang Angin"</title>
-    <updated>2021-05-13T10:30:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210512/2021051223121551767.jpg"><br/><br/>Permainan klasik mengenai sejarah Mondstadt "Jejak Sang Angin" kembali diadakan!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12719">Cara Bermain Event "Jejak Sang Angin"</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12719" rel="alternate"/>
-    <summary>Permainan klasik mengenai sejarah Mondstadt "Jejak Sang Angin" kembali diadakan!</summary>
-    <published>2021-05-13T10:30:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12754</id>
-    <title>Event Permohonan "Tarian Gulungan Ombak": Persentase perolehan "Dance of the Shimmering Wave" Eula (Cryo) meningkat!</title>
-    <updated>2021-05-16T12:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210514/2021051417084354480.jpg"><br/><br/>Dapatkan Senjata dan Karakter di Event Permohonan untuk membuat anggota party menjadi lebih kuat dalam pertarungan!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12754">Event Permohonan "Tarian Gulungan Ombak": Persentase perolehan "Dance of the Shimmering Wave" Eula (Cryo) meningkat!</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12754" rel="alternate"/>
-    <summary>Dapatkan Senjata dan Karakter di Event Permohonan untuk membuat anggota party menjadi lebih kuat dalam pertarungan!</summary>
-    <published>2021-05-16T12:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12757</id>
-    <title>Event Permohonan "Epitome Invocation": Persentase perolehan Song of Broken Pines (Claymore) dan Aquila Favonia (Sword) meningkat!</title>
-    <updated>2021-05-16T12:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210514/2021051417133858074.jpg"><br/><br/>Dapatkan Senjata dan Karakter di Event Permohonan "Epitome Invocation" untuk membuat anggota party menjadi lebih kuat dalam pertarungan!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12757">Event Permohonan "Epitome Invocation": Persentase perolehan Song of Broken Pines (Claymore) dan Aquila Favonia (Sword) meningkat!</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12757" rel="alternate"/>
-    <summary>Dapatkan Senjata dan Karakter di Event Permohonan "Epitome Invocation" untuk membuat anggota party menjadi lebih kuat dalam pertarungan!</summary>
-    <published>2021-05-16T12:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12766</id>
-    <title>Preview Event v1.5 "Kilau Giok di Lautan Debu" Edisi 2</title>
-    <updated>2021-05-16T12:10:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210514/2021051420372036943.png"><br/><br/>Hari ini, Paimon datang lagi dengan info event-event mendatang!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12766">Preview Event v1.5 "Kilau Giok di Lautan Debu" Edisi 2</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12766" rel="alternate"/>
-    <summary>Hari ini, Paimon datang lagi dengan info event-event mendatang!</summary>
-    <published>2021-05-16T12:10:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12829</id>
-    <title>Demo Karakter — "Eula: Kerlap Kerlip Cahaya Lilin " | Genshin Impact</title>
-    <updated>2021-05-17T12:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210517/2021051710295362945.jpg"><br/><br/>Dengan tarian pendosa, sang pewaris yang memberontak menghancurkan belenggu esnya.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12829">Demo Karakter — "Eula: Kerlap Kerlip Cahaya Lilin " | Genshin Impact</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12829" rel="alternate"/>
-    <summary>Dengan tarian pendosa, sang pewaris yang memberontak menghancurkan belenggu esnya.</summary>
-    <published>2021-05-17T12:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12869</id>
-    <title>Aneka Koleksi Genshin Impact — "Eula: Ombak Es yang Menghantam"</title>
-    <updated>2021-05-18T18:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210518/2021051810410434900.jpg"><br/><br/>Sebuah ombak tinggi yang membekukan tiba-tiba melonjak dari lautan. Dengan tebasan pedang seganas ombak, dia menyapu bersih segala bahaya yang mengancam Mondstadt.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12869">Aneka Koleksi Genshin Impact — "Eula: Ombak Es yang Menghantam"</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12869" rel="alternate"/>
-    <summary>Sebuah ombak tinggi yang membekukan tiba-tiba melonjak dari lautan. Dengan tebasan pedang seganas ombak, dia menyapu bersih segala bahaya yang mengancam Mondstadt.</summary>
-    <published>2021-05-18T18:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12889</id>
-    <title>Cara Bermain "Garis Peperangan: Kota Kabut"</title>
-    <updated>2021-05-20T10:30:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210519/2021051916134387587.jpg"><br/><br/>Selama event berlangsung, Traveler bisa bermain menggunakan Karakter tertentu dan menantang 6 Ujian dengan tema berbeda.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12889">Cara Bermain "Garis Peperangan: Kota Kabut"</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12889" rel="alternate"/>
-    <summary>Selama event berlangsung, Traveler bisa bermain menggunakan Karakter tertentu dan menantang 6 Ujian dengan tema berbeda.</summary>
-    <published>2021-05-20T10:30:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12897</id>
-    <title>Pengumuman Perihal Keamanan Akun</title>
-    <updated>2021-05-20T12:00:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210520/2021052010561951730.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12897">Pengumuman Perihal Keamanan Akun</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12897" rel="alternate"/>
-    <published>2021-05-20T12:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>12971</id>
-    <title>Tanya Jawab dengan Tim Pengembang - 24 Mei: Optimalisasi Kapasitas Muatan Alam Poci dan Dialog dengan Tubby</title>
-    <updated>2021-05-24T10:30:00+07:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210524/2021052410180843761.png"><br/><br/>Hari ini Paimon bawa hasil obrolan sama tim pengembang lagi loh! <br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/12971">Tanya Jawab dengan Tim Pengembang - 24 Mei: Optimalisasi Kapasitas Muatan Alam Poci dan Dialog dengan Tubby</a>]]></content>
-    <link href="https://genshin.mihoyo.com/id/news/detail/12971" rel="alternate"/>
-    <summary>Hari ini Paimon bawa hasil obrolan sama tim pengembang lagi loh! </summary>
-    <published>2021-05-24T10:30:00+07:00</published>
-  </entry>
   <entry>
     <id>13034</id>
     <title>Cara Bermain "Mimi Tomo"</title>
@@ -908,5 +729,185 @@ ada embusan angin pantai yang menyejukkan...</summary>
     <link href="https://genshin.mihoyo.com/id/news/detail/15318" rel="alternate"/>
     <summary>Seorang pemburu yang hebat, selalu mencari sebuah tempat berburu yang baru dan menakjubkan.</summary>
     <published>2021-08-27T12:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15350</id>
+    <title>"Harapanku adalah mewujudkan Keabadian yang diimpikan Shogun."</title>
+    <updated>2021-08-29T12:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210827/2021082721021945314.jpg"><br/><br/>Hari ini, yuk kita kenalan dengan Jenderal Tenryou Commission — Kujou Sara!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15350">"Harapanku adalah mewujudkan Keabadian yang diimpikan Shogun."</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15350" rel="alternate"/>
+    <summary>Hari ini, yuk kita kenalan dengan Jenderal Tenryou Commission — Kujou Sara!</summary>
+    <published>2021-08-29T12:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15403</id>
+    <title>Demo Karakter - "Kujou Sara: Pengabdi Kehendak Petir" | Genshin Impact </title>
+    <updated>2021-08-29T12:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210829/2021082901584219923.jpg"><br/><br/>Melaksanakan kehendak sang dewa petir, dan membantu Shogun Yang Mahakuasa mewujudkan "keabadian".<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15403">Demo Karakter - "Kujou Sara: Pengabdi Kehendak Petir" | Genshin Impact </a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15403" rel="alternate"/>
+    <summary>Melaksanakan kehendak sang dewa petir, dan membantu Shogun Yang Mahakuasa mewujudkan "keabadian".</summary>
+    <published>2021-08-29T12:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15424</id>
+    <title>Pengumuman Update v2.1 "Dunia di Bawah Cahaya Rembulan"</title>
+    <updated>2021-08-30T10:30:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210830/2021083009412058419.jpg"><br/><br/>Untuk memberikan pengalaman bermain yang lebih baik, tim kami akan segera melakukan maintenance server untuk update versi. Setelah maintenance selesai, game akan diperbarui ke versi baru.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15424">Pengumuman Update v2.1 "Dunia di Bawah Cahaya Rembulan"</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15424" rel="alternate"/>
+    <summary>Untuk memberikan pengalaman bermain yang lebih baik, tim kami akan segera melakukan maintenance server untuk update versi. Setelah maintenance selesai, game akan diperbarui ke versi baru.</summary>
+    <published>2021-08-30T10:30:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15426</id>
+    <title>Quest Archon Chapter II: Bag. III "Sang Mahahadir di Dunia Fana" Segera Dibuka</title>
+    <updated>2021-08-30T12:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210830/2021083009561015685.jpg"><br/><br/>Tri-Commission, Pasukan Pemberontak, Dekrit Perburuan Vision, "Musou no Hitotachi" ... Traveler sudah terlibat dalam pusat pertempuran Inazuma.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15426">Quest Archon Chapter II: Bag. III "Sang Mahahadir di Dunia Fana" Segera Dibuka</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15426" rel="alternate"/>
+    <summary>Tri-Commission, Pasukan Pemberontak, Dekrit Perburuan Vision, "Musou no Hitotachi" ... Traveler sudah terlibat dalam pusat pertempuran Inazuma.</summary>
+    <published>2021-08-30T12:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15429</id>
+    <title>Event "Sentuhan Cahaya Rembulan": Ikuti dan Dapatkan Claymore Eksklusif "Luxurious Sea-Lord"!</title>
+    <updated>2021-08-30T12:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210830/2021083010155478376.jpg"><br/><br/>Selama event berlangsung, selesaikan misi di "Kisah Moonchase" atau ikuti event "Pemburu Cahaya Rembulan" dan tantangan "Jejak Kuliner", untuk mendapatkan Claymore Eksklusif "Luxurious Sea-Lord" dan Material Refinement-nya, Crown of Insight, Primogem, resep, serta hadiah lainnya.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15429">Event "Sentuhan Cahaya Rembulan": Ikuti dan Dapatkan Claymore Eksklusif "Luxurious Sea-Lord"!</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15429" rel="alternate"/>
+    <summary>Selama event berlangsung, selesaikan misi di "Kisah Moonchase" atau ikuti event "Pemburu Cahaya Rembulan" dan tantangan "Jejak Kuliner", untuk mendapatkan Claymore Eksklusif "Luxurious Sea-Lord" dan Material Refinement-nya, Crown of Insight, Primogem, resep, serta hadiah lainnya.</summary>
+    <published>2021-08-30T12:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15441</id>
+    <title>Event "Kerajaan Bulan": Pancing Ikan dan Dapatkan Joran Eksklusif!</title>
+    <updated>2021-08-30T12:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210830/2021083010361624195.jpg"><br/><br/>Selama event berlangsung, bergabunglah dengan nelayan Inazuma — Kujirai Momiji, dalam petualangannya mencari ikan besar legendaris, Lunar Leviathan. <br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15441">Event "Kerajaan Bulan": Pancing Ikan dan Dapatkan Joran Eksklusif!</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15441" rel="alternate"/>
+    <summary>Selama event berlangsung, bergabunglah dengan nelayan Inazuma — Kujirai Momiji, dalam petualangannya mencari ikan besar legendaris, Lunar Leviathan. </summary>
+    <published>2021-08-30T12:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15451</id>
+    <title>Event Permohonan "Epitome Invocation": Persentase Perolehan Engulfing Lightning (Polearm) dan The Unforged (Claymore) Meningkat!</title>
+    <updated>2021-08-30T12:01:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210830/2021083011152449084.jpg"><br/><br/>Dapatkan Senjata dan Karakter di Event Permohonan "Epitome Invocation" untuk membuat anggota party menjadi lebih kuat!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15451">Event Permohonan "Epitome Invocation": Persentase Perolehan Engulfing Lightning (Polearm) dan The Unforged (Claymore) Meningkat!</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15451" rel="alternate"/>
+    <summary>Dapatkan Senjata dan Karakter di Event Permohonan "Epitome Invocation" untuk membuat anggota party menjadi lebih kuat!</summary>
+    <published>2021-08-30T12:01:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15448</id>
+    <title>Event Permohonan "Sang Penguasa Tunggal": Persentase Perolehan "Plane of Euthymia" Raiden Shogun (Electro) Meningkat!</title>
+    <updated>2021-08-30T12:02:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210830/2021083011073520139.jpg"><br/><br/>Dapatkan Senjata dan Karakter di Event Permohonan untuk membuat anggota party menjadi lebih kuat dalam pertarungan!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15448">Event Permohonan "Sang Penguasa Tunggal": Persentase Perolehan "Plane of Euthymia" Raiden Shogun (Electro) Meningkat!</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15448" rel="alternate"/>
+    <summary>Dapatkan Senjata dan Karakter di Event Permohonan untuk membuat anggota party menjadi lebih kuat dalam pertarungan!</summary>
+    <published>2021-08-30T12:02:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15423</id>
+    <title>Intip Preview Event v2.1 Bersama Paimon - Edisi 1</title>
+    <updated>2021-08-30T12:10:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210830/2021083009262157248.jpg"><br/><br/>Halo Traveler semua~ Versi 2.1 akan segera hadir, sudah siap untuk menyambut event-event seru kali ini? Ayo tekan gambar di bawah untuk melihatnya!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15423">Intip Preview Event v2.1 Bersama Paimon - Edisi 1</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15423" rel="alternate"/>
+    <summary>Halo Traveler semua~ Versi 2.1 akan segera hadir, sudah siap untuk menyambut event-event seru kali ini? Ayo tekan gambar di bawah untuk melihatnya!</summary>
+    <published>2021-08-30T12:10:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15476</id>
+    <title>Demo Karakter — "Raiden Shogun: Penghakiman Euthymia" | Genshin Impact</title>
+    <updated>2021-08-31T12:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210831/2021083110350886395.jpg"><br/><br/>Os sentimentos da Sakura do passado hoje já se escureceram.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15476">Demo Karakter — "Raiden Shogun: Penghakiman Euthymia" | Genshin Impact</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15476" rel="alternate"/>
+    <summary>Os sentimentos da Sakura do passado hoje já se escureceram.</summary>
+    <published>2021-08-31T12:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15536</id>
+    <title>Karena terjadi kesalahan teknis, kami akan menutup sementara Top-Up Center di situs resmi Genshin Impact pada 1 September 2021 05:00 WIB</title>
+    <updated>2021-09-01T06:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[Top-Up Center diperkirakan akan dibuka kembali pada 1 September 2021 10:00 WIB. Waktu buka yang sebenarnya akan disesuaikan dengan kondisi aktual. Selama periode ini, Traveler tidak akan dapat membeli "Blessing of the Welkin Moon" dan "Genesis Crystal dari Top-Up Center di situs resmi kami.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15536">Karena terjadi kesalahan teknis, kami akan menutup sementara Top-Up Center di situs resmi Genshin Impact pada 1 September 2021 05:00 WIB</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15536" rel="alternate"/>
+    <summary>Top-Up Center diperkirakan akan dibuka kembali pada 1 September 2021 10:00 WIB. Waktu buka yang sebenarnya akan disesuaikan dengan kondisi aktual. Selama periode ini, Traveler tidak akan dapat membeli "Blessing of the Welkin Moon" dan "Genesis Crystal dari Top-Up Center di situs resmi kami.</summary>
+    <published>2021-09-01T06:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15515</id>
+    <title>Rincian Update v2.1 "Dunia di Bawah Cahaya Rembulan"</title>
+    <updated>2021-09-01T07:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210831/2021083119241849464.jpg"><br/><br/>Berikut adalah konten dan kompensasi Update v2.1 "Dunia di Bawah Cahaya Rembulan".<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15515">Rincian Update v2.1 "Dunia di Bawah Cahaya Rembulan"</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15515" rel="alternate"/>
+    <summary>Berikut adalah konten dan kompensasi Update v2.1 "Dunia di Bawah Cahaya Rembulan".</summary>
+    <published>2021-09-01T07:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15497</id>
+    <title>Cara Bermain "Hyakunin Ikki"</title>
+    <updated>2021-09-01T11:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210831/2021083117092730845.jpg"><br/><br/>Di aula rahasia Kota Inazuma, diadakanlah sebuah pertarungan misterius yang dinamakan "Hyakunin Ikki". Bentuklah tim yang terdiri dari dua orang untuk menunjukkan keelokan seni bela dirimu di atas arena, dan kalahkanlah lawan untuk mendapatkan poin, serta kesempatan untuk memenangkan hadiah tantangan.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15497">Cara Bermain "Hyakunin Ikki"</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15497" rel="alternate"/>
+    <summary>Di aula rahasia Kota Inazuma, diadakanlah sebuah pertarungan misterius yang dinamakan "Hyakunin Ikki". Bentuklah tim yang terdiri dari dua orang untuk menunjukkan keelokan seni bela dirimu di atas arena, dan kalahkanlah lawan untuk mendapatkan poin, serta kesempatan untuk memenangkan hadiah tantangan.</summary>
+    <published>2021-09-01T11:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15520</id>
+    <title>Serba-serbi Tentang Update v2.1</title>
+    <updated>2021-09-01T11:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210831/2021083119462139145.png"><br/><br/>Halo, Traveler! Dengar-dengar di v2.1 nanti ada pulau baru lagi yang bisa kita jelajahi! Paimon juga ingin bertualang ke sana, siapa tahu bisa dapat teman baru, hihi~ Selain itu, masih banyak konten lain yang bisa kita mainkan loh, kalian sudah siap belum? Yuk kita lihat sama-sama!<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15520">Serba-serbi Tentang Update v2.1</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15520" rel="alternate"/>
+    <summary>Halo, Traveler! Dengar-dengar di v2.1 nanti ada pulau baru lagi yang bisa kita jelajahi! Paimon juga ingin bertualang ke sana, siapa tahu bisa dapat teman baru, hihi~ Selain itu, masih banyak konten lain yang bisa kita mainkan loh, kalian sudah siap belum? Yuk kita lihat sama-sama!</summary>
+    <published>2021-09-01T11:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15569</id>
+    <title>Event Web "Teman Seperjalanan" Dimulai! Bertualanglah Bersama Mereka yang Kembali dan Baru Datang untuk Memenangkan Hadiah!</title>
+    <updated>2021-09-01T11:10:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210901/2021090111011397774.jpg"><br/><br/>Para petualang dapat menyelesaikan misi bersama dengan petualang yang kembali dan petualang yang baru untuk mendapatkan hadiah keren.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15569">Event Web "Teman Seperjalanan" Dimulai! Bertualanglah Bersama Mereka yang Kembali dan Baru Datang untuk Memenangkan Hadiah!</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15569" rel="alternate"/>
+    <summary>Para petualang dapat menyelesaikan misi bersama dengan petualang yang kembali dan petualang yang baru untuk mendapatkan hadiah keren.</summary>
+    <published>2021-09-01T11:10:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15552</id>
+    <title>Aneka Koleksi Genshin Impact — "Raiden Shogun: Guntur yang Tenang"</title>
+    <updated>2021-09-01T12:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210901/2021090110144840935.jpg"><br/><br/>Kilatan petir yang singkat dan tenang, dapat berubah menjadi hukuman tanpa ampun di tangan Raiden Shogun.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15552">Aneka Koleksi Genshin Impact — "Raiden Shogun: Guntur yang Tenang"</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15552" rel="alternate"/>
+    <summary>Kilatan petir yang singkat dan tenang, dapat berubah menjadi hukuman tanpa ampun di tangan Raiden Shogun.</summary>
+    <published>2021-09-01T12:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15590</id>
+    <title>Aneka Koleksi Genshin Impact — "Aloy: Melodi Asing dari Panah Es"</title>
+    <updated>2021-09-02T12:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210901/2021090115310140667.jpg"><br/><br/>"Seorang pemburu bernama Aloy, memiliki berbagai macam identitas di dunia asalnya ...."<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15590">Aneka Koleksi Genshin Impact — "Aloy: Melodi Asing dari Panah Es"</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15590" rel="alternate"/>
+    <summary>"Seorang pemburu bernama Aloy, memiliki berbagai macam identitas di dunia asalnya ...."</summary>
+    <published>2021-09-02T12:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15645</id>
+    <title>Aneka Koleksi Genshin Impact — "Kujou Sara: Sayap Petir"</title>
+    <updated>2021-09-02T18:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210902/2021090211414960990.jpg"><br/><br/>Burung gagak yang datang dari hutan di pegunungan, berubah wujud menjadi sambaran petir nan kilat, mengemban misi untuk melindungi Inazuma.<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15645">Aneka Koleksi Genshin Impact — "Kujou Sara: Sayap Petir"</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15645" rel="alternate"/>
+    <summary>Burung gagak yang datang dari hutan di pegunungan, berubah wujud menjadi sambaran petir nan kilat, mengemban misi untuk melindungi Inazuma.</summary>
+    <published>2021-09-02T18:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15691</id>
+    <title>Teaser Kisah: Mimpi Rakyat yang Dijanjikan | Genshin Impact</title>
+    <updated>2021-09-06T18:00:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210906/2021090610564294717.jpg"><br/><br/>Sebuah negara yang berjuang untuk maju, telah terjebak dalam bayangan sesaat. Mungkin dengan menghentikan momen saat ini, Inazuma bisa bersinar selamanya ....<br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15691">Teaser Kisah: Mimpi Rakyat yang Dijanjikan | Genshin Impact</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15691" rel="alternate"/>
+    <summary>Sebuah negara yang berjuang untuk maju, telah terjebak dalam bayangan sesaat. Mungkin dengan menghentikan momen saat ini, Inazuma bisa bersinar selamanya ....</summary>
+    <published>2021-09-06T18:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>15745</id>
+    <title>Cara Bermain "Kerajaan Bulan"</title>
+    <updated>2021-09-09T10:30:00+07:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210908/2021090810520184294.jpg"><br/><br/>Seorang nelayan perempuan Inazuma yang bernama Kujirai Momiji, selalu bermimpi untuk bisa memancing seekor ikan besar legendaris yang bernama "Lunar Leviathan". <br><br>Read more on <a href="https://genshin.mihoyo.com/id/news/detail/15745">Cara Bermain "Kerajaan Bulan"</a>]]></content>
+    <link href="https://genshin.mihoyo.com/id/news/detail/15745" rel="alternate"/>
+    <summary>Seorang nelayan perempuan Inazuma yang bernama Kujirai Momiji, selalu bermimpi untuk bisa memancing seekor ikan besar legendaris yang bernama "Lunar Leviathan". </summary>
+    <published>2021-09-09T10:30:00+07:00</published>
   </entry>
 </feed>

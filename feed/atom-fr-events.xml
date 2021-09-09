@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="fr">
   <id>https://genshin.mihoyo.com/fr/news</id>
   <title>Genshin Impact FR - events</title>
-  <updated>2021-08-27T17:59:26.485482+00:00</updated>
+  <updated>2021-09-09T16:12:13.596379+00:00</updated>
   <author>
     <name>Genshin Impact communication team</name>
   </author>
@@ -73,5 +73,22 @@ L'événement web « Vœux des lanternes célestes » est officiellement lanc�
     <summary>La légende raconte que les lanternes célestes transmettent les vœux des mortels aux Adeptes.
 L'événement web « Vœux des lanternes célestes » est officiellement lancé。</summary>
     <published>2021-02-19T13:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>15659</id>
+    <title>La campagne de recrutement de streamers est désormais lancée. Streamez et terminez des quêtes pour remporter des primo-gemmes !</title>
+    <updated>2021-09-02T18:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15659">La campagne de recrutement de streamers est désormais lancée. Streamez et terminez des quêtes pour remporter des primo-gemmes !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/15659" rel="alternate"/>
+    <published>2021-09-02T18:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>15733</id>
+    <title>Gravures de vœux</title>
+    <updated>2021-09-07T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210907/2021090711403779067.jpg"><br/><br/>L'événement web « Gravures de vœux » sera bientôt disponible. Voyageurs, créons ensemble un souvenir d'anniversaire personnalisé !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15733">Gravures de vœux</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/15733" rel="alternate"/>
+    <summary>L'événement web « Gravures de vœux » sera bientôt disponible. Voyageurs, créons ensemble un souvenir d'anniversaire personnalisé !</summary>
+    <published>2021-09-07T12:00:00+02:00</published>
   </entry>
 </feed>
