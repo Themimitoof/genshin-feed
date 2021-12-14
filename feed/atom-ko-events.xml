@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko">
   <id>https://genshin.mihoyo.com/ko/news</id>
   <title>Genshin Impact KO - events</title>
-  <updated>2021-09-09T16:12:17.456016+00:00</updated>
+  <updated>2021-12-14T10:12:05.520041+00:00</updated>
   <author>
     <name>Genshin Impact communication team</name>
   </author>
@@ -98,5 +98,97 @@
     <link href="https://genshin.mihoyo.com/ko/news/detail/15729" rel="alternate"/>
     <summary>[각인의 축복] 웹이벤트가 오픈되었어~! 여행자, 우리 함께 추억을 만들어보자!</summary>
     <published>2021-09-07T12:05:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16334</id>
+    <title>원신 추첨 이벤트</title>
+    <updated>2021-10-03T22:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211003/2021100314560584730.jpg"><br/><br/>티바트의 시간은 늘 쏜살같이 지나갑니다.
+하지만 여행자와 함께한 시간은 평범한 날도 빛을 발하며 반짝입니다.<br><br>Read more on <a href="https://genshin.mihoyo.com/ko/news/detail/16334">원신 추첨 이벤트</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ko/news/detail/16334" rel="alternate"/>
+    <summary>티바트의 시간은 늘 쏜살같이 지나갑니다.
+하지만 여행자와 함께한 시간은 평범한 날도 빛을 발하며 반짝입니다.</summary>
+    <published>2021-10-03T22:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16513</id>
+    <title>[에일로이 탐색 일지] 웹이벤트 오픈. 에일로이와 함께 티바트 대륙을 탐사하고 보상을 받으세요!</title>
+    <updated>2021-10-13T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211013/2021101310132944957.jpg"><br/><br/>[에일로이 탐색 일지]를 열어 모험을 시작하자!<br><br>Read more on <a href="https://genshin.mihoyo.com/ko/news/detail/16513">[에일로이 탐색 일지] 웹이벤트 오픈. 에일로이와 함께 티바트 대륙을 탐사하고 보상을 받으세요!</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ko/news/detail/16513" rel="alternate"/>
+    <summary>[에일로이 탐색 일지]를 열어 모험을 시작하자!</summary>
+    <published>2021-10-13T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16538</id>
+    <title>원신 추첨 이벤트 당첨자 발표</title>
+    <updated>2021-10-14T18:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211014/2021101417560080918.jpg"><br/><br/>원신 추첨 이벤트에 참여해 준 여행자들 고마워. 행운의 여행자들 축하해~!<br><br>Read more on <a href="https://genshin.mihoyo.com/ko/news/detail/16538">원신 추첨 이벤트 당첨자 발표</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ko/news/detail/16538" rel="alternate"/>
+    <summary>원신 추첨 이벤트에 참여해 준 여행자들 고마워. 행운의 여행자들 축하해~!</summary>
+    <published>2021-10-14T18:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16550</id>
+    <title>Twitch &lt;원신&gt; 2.2 버전 스트리머 모집</title>
+    <updated>2021-10-15T18:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211015/2021101517575986095.jpg"><br/><br/>Twitch <원신> 2.2 버전 스트리머 모집 이벤트가 오픈했습니다<br><br>Read more on <a href="https://genshin.mihoyo.com/ko/news/detail/16550">Twitch <원신> 2.2 버전 스트리머 모집</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ko/news/detail/16550" rel="alternate"/>
+    <summary>Twitch &lt;원신&gt; 2.2 버전 스트리머 모집 이벤트가 오픈했습니다</summary>
+    <published>2021-10-15T18:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16707</id>
+    <title>「빛과 그림자의 약속」 다인 모드 촬영 공모전</title>
+    <updated>2021-10-25T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211025/2021102511332550958.png"><br/><br/>「빛과 그림자의 약속」 다인 모드 촬영 공모전이 개최되었습니다<br><br>Read more on <a href="https://genshin.mihoyo.com/ko/news/detail/16707">「빛과 그림자의 약속」 다인 모드 촬영 공모전</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ko/news/detail/16707" rel="alternate"/>
+    <summary>「빛과 그림자의 약속」 다인 모드 촬영 공모전이 개최되었습니다</summary>
+    <published>2021-10-25T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16888</id>
+    <title>[웹이벤트 오픈] 완전 싱싱! 달빛 아래 바비큐! 시키 대장과 같이 생선구이를 만들고 원석 등 보상을 받아가세요</title>
+    <updated>2021-11-01T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211101/2021110111414156239.jpg"><br/><br/>여행자, 함께 맛있는 생선구이를 먹어요!<br><br>Read more on <a href="https://genshin.mihoyo.com/ko/news/detail/16888">[웹이벤트 오픈] 완전 싱싱! 달빛 아래 바비큐! 시키 대장과 같이 생선구이를 만들고 원석 등 보상을 받아가세요</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ko/news/detail/16888" rel="alternate"/>
+    <summary>여행자, 함께 맛있는 생선구이를 먹어요!</summary>
+    <published>2021-11-01T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17131</id>
+    <title>「페이몬의 질문 폭탄」 퀴즈 이벤트 오픈!</title>
+    <updated>2021-11-19T17:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211118/2021111820582458694.jpg"><br/><br/>새로운 도전! 새로운 목표~! 매일 HoYoLAB에서 페이몬의 퀴즈 도전에 참여해 정답을 맞히고 모라 보상을 획득해 봐~!<br><br>Read more on <a href="https://genshin.mihoyo.com/ko/news/detail/17131">「페이몬의 질문 폭탄」 퀴즈 이벤트 오픈!</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ko/news/detail/17131" rel="alternate"/>
+    <summary>새로운 도전! 새로운 목표~! 매일 HoYoLAB에서 페이몬의 퀴즈 도전에 참여해 정답을 맞히고 모라 보상을 획득해 봐~!</summary>
+    <published>2021-11-19T17:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17336</id>
+    <title>Twitch &lt;원신&gt;  스트리머 모집</title>
+    <updated>2021-11-24T19:05:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ko/news/detail/17336">Twitch <원신>  스트리머 모집</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ko/news/detail/17336" rel="alternate"/>
+    <summary/>
+    <published>2021-11-24T19:05:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17381</id>
+    <title>[결과 발표] 「빛과 그림자의 약속」 다인 모드 촬영 공모전</title>
+    <updated>2021-12-01T12:00:26+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211201/2021120110192464897.png"><br/><br/>행운의 수상자가 누군지 확인해 보자~<br><br>Read more on <a href="https://genshin.mihoyo.com/ko/news/detail/17381">[결과 발표] 「빛과 그림자의 약속」 다인 모드 촬영 공모전</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ko/news/detail/17381" rel="alternate"/>
+    <summary>행운의 수상자가 누군지 확인해 보자~</summary>
+    <published>2021-12-01T12:00:26+09:00</published>
+  </entry>
+  <entry>
+    <id>17576</id>
+    <title>「아라타키파 극장 개막!」 웹이벤트 오픈!</title>
+    <updated>2021-12-09T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211209/2021120911520652025.png"><br/><br/>이벤트 기간에 지정된 임무를 완료하여 아라타키 이토를 도와 극장 준비를 마치면 게임 내 아이템 보상을 받을 수 있습니다<br><br>Read more on <a href="https://genshin.mihoyo.com/ko/news/detail/17576">「아라타키파 극장 개막!」 웹이벤트 오픈!</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ko/news/detail/17576" rel="alternate"/>
+    <summary>이벤트 기간에 지정된 임무를 완료하여 아라타키 이토를 도와 극장 준비를 마치면 게임 내 아이템 보상을 받을 수 있습니다</summary>
+    <published>2021-12-09T12:00:00+09:00</published>
   </entry>
 </feed>

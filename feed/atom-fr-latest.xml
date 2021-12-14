@@ -2,742 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="fr">
   <id>https://genshin.mihoyo.com/fr/news</id>
   <title>Genshin Impact FR - latest</title>
-  <updated>2021-09-09T16:12:13.181925+00:00</updated>
+  <updated>2021-12-14T10:11:36.530805+00:00</updated>
   <author>
     <name>Genshin Impact communication team</name>
   </author>
   <link href="https://genshin.mihoyo.com/fr/news" rel="self"/>
   <generator>Genshin-feed: https://github.com/themimitoof/genshin-feed</generator>
   <subtitle>latest feed of Genshin Impact in fr</subtitle>
-  <entry>
-    <id>13061</id>
-    <title>Détails de l'événement : « Mimi tomo »</title>
-    <updated>2021-05-26T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210526/2021052611040237447.jpg"><br/><br/>Il semble qu'un « Brutocollinus étrange » ait été récemment aperçu dans la nature en compagnie de ses semblables. Catherine de la Guilde des aventuriers vous a chargé d'enquêter sur cette mystérieuse créature. Avec l'aide d'Ella Musk, spécialiste des Brutocollinus, vous avez pour mission de trouver des Brutocollinus avec lesquels communiquer et de leur soutirer des informations sur les déplacements de ce Brutocollinus étrange.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13061">Détails de l'événement : « Mimi tomo »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13061" rel="alternate"/>
-    <summary>Il semble qu'un « Brutocollinus étrange » ait été récemment aperçu dans la nature en compagnie de ses semblables. Catherine de la Guilde des aventuriers vous a chargé d'enquêter sur cette mystérieuse créature. Avec l'aide d'Ella Musk, spécialiste des Brutocollinus, vous avez pour mission de trouver des Brutocollinus avec lesquels communiquer et de leur soutirer des informations sur les déplacements de ce Brutocollinus étrange.</summary>
-    <published>2021-05-26T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13138</id>
-    <title>Genshin Impact - Bande-annonce de la version 1.6 « Odyssée estivale dans les îles »</title>
-    <updated>2021-05-28T20:45:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210528/2021052820364384629.jpg"><br/><br/>Dans la chaleur de l'été, une mystérieuse lettre est retrouvée sur le rebord d'une fenêtre, alors qu'un étrange brouillard tournoie au loin.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13138">Genshin Impact - Bande-annonce de la version 1.6 « Odyssée estivale dans les îles »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13138" rel="alternate"/>
-    <summary>Dans la chaleur de l'été, une mystérieuse lettre est retrouvée sur le rebord d'une fenêtre, alors qu'un étrange brouillard tournoie au loin.</summary>
-    <published>2021-05-28T20:45:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13160</id>
-    <title>Mise à jour du système la Sérénithéière (version 1.6) : Séjour de compagnons</title>
-    <updated>2021-06-02T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210601/2021060116320838181.jpg"><br/><br/>Une nouvelle fonctionnalité sera ajoutée à la Sérénithéière : le séjour de compagnons. Nous allons donc vous la présenter aujourd'hui ~<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13160">Mise à jour du système la Sérénithéière (version 1.6) : Séjour de compagnons</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13160" rel="alternate"/>
-    <summary>Une nouvelle fonctionnalité sera ajoutée à la Sérénithéière : le séjour de compagnons. Nous allons donc vous la présenter aujourd'hui ~</summary>
-    <published>2021-06-02T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13206</id>
-    <title>L'aperçu de la version 1.6 « Odyssée estivale dans les îles » est disponible !</title>
-    <updated>2021-06-03T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210603/2021060312350553833.jpg"><br/><br/>La nouvelle version sera bientôt disponible ! De nombreuses nouveautés vous attendent : une nouvelle zone à explorer, de nouvelles énigmes et des tenues d'été. Rejoignez vite l'odyssée estivale !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13206">L'aperçu de la version 1.6 « Odyssée estivale dans les îles » est disponible !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13206" rel="alternate"/>
-    <summary>La nouvelle version sera bientôt disponible ! De nombreuses nouveautés vous attendent : une nouvelle zone à explorer, de nouvelles énigmes et des tenues d'été. Rejoignez vite l'odyssée estivale !</summary>
-    <published>2021-06-03T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13293</id>
-    <title>Notification de la mise à jour de version 1.6 « Odyssée estivale dans les îles »</title>
-    <updated>2021-06-07T10:52:58+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210607/2021060710564375645.jpg"><br/><br/>Afin de vous garantir une expérience optimale sur Genshin Impact, nous mettrons nos serveurs en maintenance pour procéder à la mise à jour vers la nouvelle version du jeu.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13293">Notification de la mise à jour de version 1.6 « Odyssée estivale dans les îles »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13293" rel="alternate"/>
-    <summary>Afin de vous garantir une expérience optimale sur Genshin Impact, nous mettrons nos serveurs en maintenance pour procéder à la mise à jour vers la nouvelle version du jeu.</summary>
-    <published>2021-06-07T10:52:58+02:00</published>
-  </entry>
-  <entry>
-    <id>13297</id>
-    <title>Le pré-téléchargement est disponible</title>
-    <updated>2021-06-07T11:05:52+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210607/2021060711122512501.jpg"><br/><br/>La fonctionnalité de pré-téléchargement est désormais disponible sur les plateformes mobile et PC.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13297">Le pré-téléchargement est disponible</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13297" rel="alternate"/>
-    <summary>La fonctionnalité de pré-téléchargement est désormais disponible sur les plateformes mobile et PC.</summary>
-    <published>2021-06-07T11:05:52+02:00</published>
-  </entry>
-  <entry>
-    <id>13315</id>
-    <title>« Rêve de la brise marine » : tenue de Jean à prix réduit</title>
-    <updated>2021-06-07T12:00:28+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210607/2021060715551169377.png"><br/><br/>La tenue de Jean « Rêve de la brise marine » est bientôt disponible dans la boutique à prix réduit pour une durée limitée !
- <br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13315">« Rêve de la brise marine » : tenue de Jean à prix réduit</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13315" rel="alternate"/>
-    <summary>La tenue de Jean « Rêve de la brise marine » est bientôt disponible dans la boutique à prix réduit pour une durée limitée !
- </summary>
-    <published>2021-06-07T12:00:28+02:00</published>
-  </entry>
-  <entry>
-    <id>13316</id>
-    <title>« Échos du passé » : participez pour obtenir la tenue de Barbara « Été radieux »</title>
-    <updated>2021-06-07T12:00:55+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210607/2021060715573574452.png"><br/><br/>Pendant l'événement, collectez le nombre requis de conques d'écho pour obtenir des récompenses, comme la tenue de Barbara « Été radieux » et des primo-gemmes.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13316">« Échos du passé » : participez pour obtenir la tenue de Barbara « Été radieux »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13316" rel="alternate"/>
-    <summary>Pendant l'événement, collectez le nombre requis de conques d'écho pour obtenir des récompenses, comme la tenue de Barbara « Été radieux » et des primo-gemmes.</summary>
-    <published>2021-06-07T12:00:55+02:00</published>
-  </entry>
-  <entry>
-    <id>13317</id>
-    <title>Vœux : « Incarnation divine » ! Taux d'obtention boosté pour L'origine des Quatre Vents (Catalyseur) et Fierté de la Voûte d'Azur (Épée à deux mains) !</title>
-    <updated>2021-06-07T12:01:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210607/2021060716021789608.png"><br/><br/>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes pour renforcer votre équipe par le biais des vœux « Incarnation divine » !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13317">Vœux : « Incarnation divine » ! Taux d'obtention boosté pour L'origine des Quatre Vents (Catalyseur) et Fierté de la Voûte d'Azur (Épée à deux mains) !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13317" rel="alternate"/>
-    <summary>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes pour renforcer votre équipe par le biais des vœux « Incarnation divine » !</summary>
-    <published>2021-06-07T12:01:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13309</id>
-    <title>Vœux : « Foulées étincelantes » ! Taux d'obtention boosté pour Klee · Soleil fuyant (Pyro) !</title>
-    <updated>2021-06-07T12:41:02+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210607/2021060712490952510.png"><br/><br/>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes afin d'agrandir et renforcer votre équipe !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13309">Vœux : « Foulées étincelantes » ! Taux d'obtention boosté pour Klee · Soleil fuyant (Pyro) !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13309" rel="alternate"/>
-    <summary>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes afin d'agrandir et renforcer votre équipe !</summary>
-    <published>2021-06-07T12:41:02+02:00</published>
-  </entry>
-  <entry>
-    <id>13322</id>
-    <title>Aperçu des nouveaux événements de la version 1.6 (Partie I)</title>
-    <updated>2021-06-07T18:01:15+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210607/2021060718021827690.png"><br/><br/>Les nouveaux événements de la version 1.6 sont sur le point de commencer ! Êtes-vous prêts, voyageurs ? Allez jeter un coup d'œil sur le résumé de ces événements dans l'image ci-dessous ~<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13322">Aperçu des nouveaux événements de la version 1.6 (Partie I)</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13322" rel="alternate"/>
-    <summary>Les nouveaux événements de la version 1.6 sont sur le point de commencer ! Êtes-vous prêts, voyageurs ? Allez jeter un coup d'œil sur le résumé de ces événements dans l'image ci-dessous ~</summary>
-    <published>2021-06-07T18:01:15+02:00</published>
-  </entry>
-  <entry>
-    <id>13345</id>
-    <title>Détails de l'événement « Échos du passé »</title>
-    <updated>2021-06-08T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210607/2021060721585267298.png"><br/><br/>Bonjour, chers voyageurs ! Voyons ensemble les détails de l'événement « Échos du passé » ~<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13345">Détails de l'événement « Échos du passé »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13345" rel="alternate"/>
-    <summary>Bonjour, chers voyageurs ! Voyons ensemble les détails de l'événement « Échos du passé » ~</summary>
-    <published>2021-06-08T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13346</id>
-    <title>Détails de l'événement « Odyssée estivale dans les îles »</title>
-    <updated>2021-06-08T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210607/2021060722122171270.jpg"><br/><br/>Nouvel événement « Odyssée estivale dans les îles » bientôt disponible !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13346">Détails de l'événement « Odyssée estivale dans les îles »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13346" rel="alternate"/>
-    <summary>Nouvel événement « Odyssée estivale dans les îles » bientôt disponible !</summary>
-    <published>2021-06-08T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13356</id>
-    <title>Genshin Impact - Aperçu de la mode de Teyvat : Chanson romantique de la plage</title>
-    <updated>2021-06-08T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210608/2021060810312074154.jpg"><br/><br/>Un jour d'été idéal, c'est une douce brise marine, un soleil rayonnant et le son d'une jolie mélodie qui joue dans nos oreilles. Et puis... du sable doré sur lequel on se promène, main dans la main en fredonnant une chanson.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13356">Genshin Impact - Aperçu de la mode de Teyvat : Chanson romantique de la plage</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13356" rel="alternate"/>
-    <summary>Un jour d'été idéal, c'est une douce brise marine, un soleil rayonnant et le son d'une jolie mélodie qui joue dans nos oreilles. Et puis... du sable doré sur lequel on se promène, main dans la main en fredonnant une chanson.</summary>
-    <published>2021-06-08T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13386</id>
-    <title>Présentation de tenue : « Rêve de la brise marine » | La nouvelle tenue de Jean sera bientôt disponible !</title>
-    <updated>2021-06-08T12:31:24+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210608/2021060812501546721.png"><br/><br/>La nouvelle tenue de Jean « Rêve de la brise marine » sera bientôt disponible. Vous pourrez vous la procurer dans la boutique !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13386">Présentation de tenue : « Rêve de la brise marine » | La nouvelle tenue de Jean sera bientôt disponible !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13386" rel="alternate"/>
-    <summary>La nouvelle tenue de Jean « Rêve de la brise marine » sera bientôt disponible. Vous pourrez vous la procurer dans la boutique !</summary>
-    <published>2021-06-08T12:31:24+02:00</published>
-  </entry>
-  <entry>
-    <id>13388</id>
-    <title>Présentation de tenue : « Été radieux » | La nouvelle tenue de Barbara sera bientôt disponible !</title>
-    <updated>2021-06-08T12:39:49+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210608/2021060812494467956.png"><br/><br/>La nouvelle tenue de Barbara « Été radieux » sera bientôt disponible ! Terminez l'événement « Échos du passé » pour l'obtenir gratuitement.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13388">Présentation de tenue : « Été radieux » | La nouvelle tenue de Barbara sera bientôt disponible !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13388" rel="alternate"/>
-    <summary>La nouvelle tenue de Barbara « Été radieux » sera bientôt disponible ! Terminez l'événement « Échos du passé » pour l'obtenir gratuitement.</summary>
-    <published>2021-06-08T12:39:49+02:00</published>
-  </entry>
-  <entry>
-    <id>13425</id>
-    <title>Détails de la mise à jour de version 1.6 « Odyssée estivale dans les îles »</title>
-    <updated>2021-06-09T07:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210608/2021060820090025001.jpg"><br/><br/>Chers voyageurs,
-Voici les détails de la mise à jour et de la compensation de la version 1.6 « Odyssée estivale dans les îles ».<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13425">Détails de la mise à jour de version 1.6 « Odyssée estivale dans les îles »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13425" rel="alternate"/>
-    <summary>Chers voyageurs,
-Voici les détails de la mise à jour et de la compensation de la version 1.6 « Odyssée estivale dans les îles ».</summary>
-    <published>2021-06-09T07:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13411</id>
-    <title>« Genshin Impact », la bande-son : Chasse au trésor sous le soleil ardent</title>
-    <updated>2021-06-09T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210608/2021060815433992924.jpg"><br/><br/>Le soleil flamboyant se faufile, il profite d'une escapade dans la nature en cette chaude journée d'été.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13411">« Genshin Impact », la bande-son : Chasse au trésor sous le soleil ardent</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13411" rel="alternate"/>
-    <summary>Le soleil flamboyant se faufile, il profite d'une escapade dans la nature en cette chaude journée d'été.</summary>
-    <published>2021-06-09T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13460</id>
-    <title>La page d'aperçu du contenu de la version 1.6 « Odyssée estivale dans les îles » est en ligne !</title>
-    <updated>2021-06-10T19:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210610/2021061017305431035.jpg"><br/><br/>Salutations, voyageurs ! \(^o^)/~ La page d'aperçu du contenu de la version 1.6 « Odyssée estivale dans les îles » est désormais en ligne !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13460">La page d'aperçu du contenu de la version 1.6 « Odyssée estivale dans les îles » est en ligne !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13460" rel="alternate"/>
-    <summary>Salutations, voyageurs ! \(^o^)/~ La page d'aperçu du contenu de la version 1.6 « Odyssée estivale dans les îles » est désormais en ligne !</summary>
-    <published>2021-06-10T19:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13556</id>
-    <title>Genshin Impact - Histoire de personnage | Kaedehara Kazuha : « Brise au clair de lune »</title>
-    <updated>2021-06-23T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[La traversée jusqu'à Inazuma s'annonce longue et semée d'embûches. Kazuha en a conscience.
-La lune est suspendue dans le ciel, la brise se lève. Une tempête approche, il la bravera une bouteille à la main et une chanson aux lèvres.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13556">Genshin Impact - Histoire de personnage | Kaedehara Kazuha : « Brise au clair de lune »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13556" rel="alternate"/>
-    <summary>La traversée jusqu'à Inazuma s'annonce longue et semée d'embûches. Kazuha en a conscience.
-La lune est suspendue dans le ciel, la brise se lève. Une tempête approche, il la bravera une bouteille à la main et une chanson aux lèvres.</summary>
-    <published>2021-06-23T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13571</id>
-    <title>"Mon nom est Kaedehara Kazuha, samouraï errant."</title>
-    <updated>2021-06-23T12:05:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210624/2021062412200876431.png"><br/><br/>Aujourd'hui nous vous présentons Kazuha, le samouraï errant d'Inazuma !
-
-Ce jeune homme au caractère paisible est un épéiste agile qui a combattu de nombreuses batailles. Nul ne sait si son attitude calme résulte des épreuves qu'il a traversées ou s'il dissimule le tranchant de sa vraie nature.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13571">"Mon nom est Kaedehara Kazuha, samouraï errant."</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13571" rel="alternate"/>
-    <summary>Aujourd'hui nous vous présentons Kazuha, le samouraï errant d'Inazuma !
-
-Ce jeune homme au caractère paisible est un épéiste agile qui a combattu de nombreuses batailles. Nul ne sait si son attitude calme résulte des épreuves qu'il a traversées ou s'il dissimule le tranchant de sa vraie nature.</summary>
-    <published>2021-06-23T12:05:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13611</id>
-    <title>Détails de l'événement « Légende martiale du vent »</title>
-    <updated>2021-06-24T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210623/2021062321592843939.jpg"><br/><br/>Les portes d'un donjon inconnu se sont ouvertes, derrière lesquelles vous attendent des monstres que nul n'a jamais vus.
-Affrontez-les avec l'intrépidité du vent et écrivez votre propre légende.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13611">Détails de l'événement « Légende martiale du vent »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13611" rel="alternate"/>
-    <summary>Les portes d'un donjon inconnu se sont ouvertes, derrière lesquelles vous attendent des monstres que nul n'a jamais vus.
-Affrontez-les avec l'intrépidité du vent et écrivez votre propre légende.</summary>
-    <published>2021-06-24T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13618</id>
-    <title>L'événement web « Long voyage » est désormais disponible.</title>
-    <updated>2021-06-24T13:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210624/2021062412213531531.jpg"><br/><br/>Un jeune homme joue de la flûte, une douce mélodie virevolte dans la brise...
-
-L'événement web « Long voyage » dédié à Kaedehara Kazuha, le nouveau personnage de Genshin Impact, est désormais disponible.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13618">L'événement web « Long voyage » est désormais disponible.</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13618" rel="alternate"/>
-    <summary>Un jeune homme joue de la flûte, une douce mélodie virevolte dans la brise...
-
-L'événement web « Long voyage » dédié à Kaedehara Kazuha, le nouveau personnage de Genshin Impact, est désormais disponible.</summary>
-    <published>2021-06-24T13:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13651</id>
-    <title>Vœux : « Feuilles dans le vent » ! Taux d'obtention boosté pour Kaedehara Kazuha · Tourbillon de feuilles écarlates (Anémo) !</title>
-    <updated>2021-06-27T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210625/2021062518411475479.png"><br/><br/>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes afin d'agrandir et renforcer votre équipe !
-<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13651">Vœux : « Feuilles dans le vent » ! Taux d'obtention boosté pour Kaedehara Kazuha · Tourbillon de feuilles écarlates (Anémo) !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13651" rel="alternate"/>
-    <summary>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes afin d'agrandir et renforcer votre équipe !
-</summary>
-    <published>2021-06-27T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13655</id>
-    <title>Vœux : « Incarnation divine » ! Taux d'obtention boosté pour Serment de la liberté (Épée à une main) et Atlas de la Voûte d'Azur (Catalyseur) !</title>
-    <updated>2021-06-27T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210625/2021062518342161562.png"><br/><br/>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes pour renforcer votre équipe par le biais des vœux « Incarnation divine » !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13655">Vœux : « Incarnation divine » ! Taux d'obtention boosté pour Serment de la liberté (Épée à une main) et Atlas de la Voûte d'Azur (Catalyseur) !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13655" rel="alternate"/>
-    <summary>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes pour renforcer votre équipe par le biais des vœux « Incarnation divine » !</summary>
-    <published>2021-06-27T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13675</id>
-    <title>Paimon vous présente un aperçu des nouveaux événements de la version 1.6 - Partie II</title>
-    <updated>2021-06-27T12:10:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210626/2021062613132152981.jpg"><br/><br/>Bonjour, chers voyageurs !
-L'événement « Légende martiale du vent » bat son plein, venez affronter de puissants ennemis inconnus !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13675">Paimon vous présente un aperçu des nouveaux événements de la version 1.6 - Partie II</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13675" rel="alternate"/>
-    <summary>Bonjour, chers voyageurs !
-L'événement « Légende martiale du vent » bat son plein, venez affronter de puissants ennemis inconnus !</summary>
-    <published>2021-06-27T12:10:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13723</id>
-    <title>Genshin Impact - Démo personnage : « Kaedehara Kazuha : Brise vagabonde »</title>
-    <updated>2021-06-28T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210628/2021062811434418748.jpg"><br/><br/>Les nuages flottent sur la cime des montagnes, le ciel est clair et les eaux sont calmes. Quelle belle journée pour s'adonner à la poésie.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13723">Genshin Impact - Démo personnage : « Kaedehara Kazuha : Brise vagabonde »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13723" rel="alternate"/>
-    <summary>Les nuages flottent sur la cime des montagnes, le ciel est clair et les eaux sont calmes. Quelle belle journée pour s'adonner à la poésie.</summary>
-    <published>2021-06-28T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13787</id>
-    <title>Genshin Impact - Kaedehara Kazuha : Esprit libre</title>
-    <updated>2021-06-29T18:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210629/2021062916030143323.jpg"><br/><br/>Le présage d'une tempête qui approche peut nous pousser à la fuir ou à l'affronter.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13787">Genshin Impact - Kaedehara Kazuha : Esprit libre</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13787" rel="alternate"/>
-    <summary>Le présage d'une tempête qui approche peut nous pousser à la fuir ou à l'affronter.</summary>
-    <published>2021-06-29T18:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13800</id>
-    <title>Discussion avec les développeurs (30/06) - Une décoration permettant de se télétransporter arrive !</title>
-    <updated>2021-06-30T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210629/2021062923131536486.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13800">Discussion avec les développeurs (30/06) - Une décoration permettant de se télétransporter arrive !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13800" rel="alternate"/>
-    <published>2021-06-30T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13802</id>
-    <title>Détails de l'événement « Combadaboum »</title>
-    <updated>2021-06-30T12:10:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210629/2021062923263737437.jpg"><br/><br/>La terrible et surprenante Forteresse Dodo lanceuse de balles s'est réveillée ! Utilisez votre bouclier Dodo pour renvoyer les balles badaboum et en venir à bout.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13802">Détails de l'événement « Combadaboum »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13802" rel="alternate"/>
-    <summary>La terrible et surprenante Forteresse Dodo lanceuse de balles s'est réveillée ! Utilisez votre bouclier Dodo pour renvoyer les balles badaboum et en venir à bout.</summary>
-    <published>2021-06-30T12:10:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13912</id>
-    <title>Événement web « Carnet de voyage » : terminez le coloriage pour obtenir le plan de décoration « Berceau de fleurs »</title>
-    <updated>2021-07-03T11:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210705/2021070511125114675.jpg"><br/><br/>Les souvenirs de voyage sont précieux, on ne peut les chérir que si l'on en garde une trace.
-Pendant l'événement, terminez le dessin du carnet de voyage pour obtenir des primo-gemmes, des plans de décorations et d'autres récompenses !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13912">Événement web « Carnet de voyage » : terminez le coloriage pour obtenir le plan de décoration « Berceau de fleurs »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13912" rel="alternate"/>
-    <summary>Les souvenirs de voyage sont précieux, on ne peut les chérir que si l'on en garde une trace.
-Pendant l'événement, terminez le dessin du carnet de voyage pour obtenir des primo-gemmes, des plans de décorations et d'autres récompenses !</summary>
-    <published>2021-07-03T11:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>13888</id>
-    <title>Genshin Impact - Aperçu de l'histoire : « Voyage solitaire et poursuite de l'éclair »</title>
-    <updated>2021-07-04T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210702/2021070219051799483.jpg"><br/><br/>« Il y aura toujours ceux qui oseront braver la lueur de l'éclair. »
-Avant de s'enfoncer dans l'orage sans fin, le samouraï vagabond se remémore le passé...<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/13888">Genshin Impact - Aperçu de l'histoire : « Voyage solitaire et poursuite de l'éclair »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/13888" rel="alternate"/>
-    <summary>« Il y aura toujours ceux qui oseront braver la lueur de l'éclair. »
-Avant de s'enfoncer dans l'orage sans fin, le samouraï vagabond se remémore le passé...</summary>
-    <published>2021-07-04T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14000</id>
-    <title>Détails de l'événement « Guerre sans fin »</title>
-    <updated>2021-07-08T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210708/2021070816194379054.jpg"><br/><br/>Bonjour, voyageurs ! L'événement « Guerre sans fin » est sur le point de commencer !
-
-Des monstres d'origine indéterminée ont débarqué sur l'Archipel de la pomme dorée avec la ferme intention de l'envahir.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14000">Détails de l'événement « Guerre sans fin »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14000" rel="alternate"/>
-    <summary>Bonjour, voyageurs ! L'événement « Guerre sans fin » est sur le point de commencer !
-
-Des monstres d'origine indéterminée ont débarqué sur l'Archipel de la pomme dorée avec la ferme intention de l'envahir.</summary>
-    <published>2021-07-08T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14009</id>
-    <title>Genshin Impact - Bande-annonce de la version 2.0 « Divinité impitoyable et euthymie éternelle »</title>
-    <updated>2021-07-09T21:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210709/2021070914160329596.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14009">Genshin Impact - Bande-annonce de la version 2.0 « Divinité impitoyable et euthymie éternelle »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14009" rel="alternate"/>
-    <summary/>
-    <published>2021-07-09T21:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14050</id>
-    <title>Nouveau système de vœux d'armes « Chemin divin »</title>
-    <updated>2021-07-09T22:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210709/2021070921093674906.jpg"><br/><br/>Après la mise à jour de version 2.0, un nouveau système de vœux d'armes sera disponible : le « Chemin divin ».<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14050">Nouveau système de vœux d'armes « Chemin divin »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14050" rel="alternate"/>
-    <summary>Après la mise à jour de version 2.0, un nouveau système de vœux d'armes sera disponible : le « Chemin divin ».</summary>
-    <published>2021-07-09T22:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14053</id>
-    <title>Avis sur la synchronisation entre compte PlayStation Network et Pass miHoYo</title>
-    <updated>2021-07-09T22:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210709/2021070921160011772.jpg"><br/><br/>La synchronisation entre compte PlayStation Network (PSN) et Pass miHoYo sera disponible dans la version 2.0. Nous allons répondre à vos questions concernant la synchronisation entre comptes, la recharge, les cadeaux exclusifs, le multijoueur PlayStation et les amis.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14053">Avis sur la synchronisation entre compte PlayStation Network et Pass miHoYo</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14053" rel="alternate"/>
-    <summary>La synchronisation entre compte PlayStation Network (PSN) et Pass miHoYo sera disponible dans la version 2.0. Nous allons répondre à vos questions concernant la synchronisation entre comptes, la recharge, les cadeaux exclusifs, le multijoueur PlayStation et les amis.</summary>
-    <published>2021-07-09T22:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14097</id>
-    <title>Mise à jour du système dans la version 2.0 : « Champs »</title>
-    <updated>2021-07-14T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210713/2021071316502519252.jpg"><br/><br/>Le nouveau système des champs arrive dans la Sérénithéière avec la version 2.0. Voyons cela ensemble~<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14097">Mise à jour du système dans la version 2.0 : « Champs »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14097" rel="alternate"/>
-    <summary>Le nouveau système des champs arrive dans la Sérénithéière avec la version 2.0. Voyons cela ensemble~</summary>
-    <published>2021-07-14T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14138</id>
-    <title>Les carnets d'Inazuma N° 1 : Le mystérieux élément Électro</title>
-    <updated>2021-07-15T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210714/2021071420084683183.jpg"><br/><br/>Quels mystères vous attendent dans cette nation étroitement liée à l'élément Électro ? Voyons un peu ensemble !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14138">Les carnets d'Inazuma N° 1 : Le mystérieux élément Électro</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14138" rel="alternate"/>
-    <summary>Quels mystères vous attendent dans cette nation étroitement liée à l'élément Électro ? Voyons un peu ensemble !</summary>
-    <published>2021-07-15T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14130</id>
-    <title>Genshin Impact - Histoire de personnage | Kamisato Ayaka : « Retour du Héron de givre »</title>
-    <updated>2021-07-15T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210714/2021071419494847166.jpg"><br/><br/>La Commission culturelle se charge des affaires spirituelles et culturelles d'Inazuma. La discrète et consciencieuse « Shirasagi Himegimi » est régulièrement occupée à y gérer toutes sortes d'affaires officielles.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14130">Genshin Impact - Histoire de personnage | Kamisato Ayaka : « Retour du Héron de givre »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14130" rel="alternate"/>
-    <summary>La Commission culturelle se charge des affaires spirituelles et culturelles d'Inazuma. La discrète et consciencieuse « Shirasagi Himegimi » est régulièrement occupée à y gérer toutes sortes d'affaires officielles.</summary>
-    <published>2021-07-15T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14158</id>
-    <title>L'aperçu de la version 2.0 « Divinité impitoyable et euthymie éternelle » est disponible !</title>
-    <updated>2021-07-15T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210715/2021071514303487484.jpg"><br/><br/>L'aperçu de la version 2.0 « Divinité impitoyable et euthymie éternelle » est disponible !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14158">L'aperçu de la version 2.0 « Divinité impitoyable et euthymie éternelle » est disponible !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14158" rel="alternate"/>
-    <summary>L'aperçu de la version 2.0 « Divinité impitoyable et euthymie éternelle » est disponible !</summary>
-    <published>2021-07-15T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14136</id>
-    <title>Kamisato Ayaka, maîtresse du Jutsu du tachi de l'école Kamisato d'Inazuma, à votre service !</title>
-    <updated>2021-07-15T12:10:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210714/2021071420021267034.jpg"><br/><br/>Aujourd'hui, nous vous présentons Kamisato Ayaka, fille du Clan Kamisato, de la Commission culturelle du Shogunat d'Inazuma.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14136">Kamisato Ayaka, maîtresse du Jutsu du tachi de l'école Kamisato d'Inazuma, à votre service !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14136" rel="alternate"/>
-    <summary>Aujourd'hui, nous vous présentons Kamisato Ayaka, fille du Clan Kamisato, de la Commission culturelle du Shogunat d'Inazuma.</summary>
-    <published>2021-07-15T12:10:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14219</id>
-    <title>Les carnets d'Inazuma N° 2 : Mécanismes et curieux dispositifs</title>
-    <updated>2021-07-16T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210716/2021071610195092200.jpg"><br/><br/>Durant votre voyage à Inazuma, vous tomberez souvent sur de curieux mécanismes. Comment les décoder ? Voyons un peu ensemble !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14219">Les carnets d'Inazuma N° 2 : Mécanismes et curieux dispositifs</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14219" rel="alternate"/>
-    <summary>Durant votre voyage à Inazuma, vous tomberez souvent sur de curieux mécanismes. Comment les décoder ? Voyons un peu ensemble !</summary>
-    <published>2021-07-16T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14226</id>
-    <title>Le pré-téléchargement sera bientôt disponible</title>
-    <updated>2021-07-16T11:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210716/2021071610281493902.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14226">Le pré-téléchargement sera bientôt disponible</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14226" rel="alternate"/>
-    <published>2021-07-16T11:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14230</id>
-    <title>Genshin Impact - Naissance d'un dragon : les coulisses de la création d'Azhdaha</title>
-    <updated>2021-07-16T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210716/2021071610323555432.jpg"><br/><br/>Gravé à jamais dans la roche, les montagnes témoignent de sa puissance. De tous les adversaires que les voyageurs ont pu affronter, Azhdaha demeure certainement l'un des plus mémorables ! Suivons l'équipe de Genshin Impact dans les coulisses de sa création !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14230">Genshin Impact - Naissance d'un dragon : les coulisses de la création d'Azhdaha</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14230" rel="alternate"/>
-    <summary>Gravé à jamais dans la roche, les montagnes témoignent de sa puissance. De tous les adversaires que les voyageurs ont pu affronter, Azhdaha demeure certainement l'un des plus mémorables ! Suivons l'équipe de Genshin Impact dans les coulisses de sa création !</summary>
-    <published>2021-07-16T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14261</id>
-    <title>Les carnets d'Inazuma N° 3 : découvrez les nouveaux monstres !</title>
-    <updated>2021-07-17T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210717/2021071712344816418.png"><br/><br/>Bonjour, voyageurs ! Nous allons cette fois-ci nous intéresser aux nouveaux monstres d'Inazuma.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14261">Les carnets d'Inazuma N° 3 : découvrez les nouveaux monstres !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14261" rel="alternate"/>
-    <summary>Bonjour, voyageurs ! Nous allons cette fois-ci nous intéresser aux nouveaux monstres d'Inazuma.</summary>
-    <published>2021-07-17T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14242</id>
-    <title>Les carnets d'Inazuma N° 4 : faune et flore locales !</title>
-    <updated>2021-07-18T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210716/2021071620330260722.jpg"><br/><br/>﻿Bonjour, voyageurs ! Faisons aujourd'hui un tour de l'environnement naturel d'Inazuma.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14242">Les carnets d'Inazuma N° 4 : faune et flore locales !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14242" rel="alternate"/>
-    <summary>﻿Bonjour, voyageurs ! Faisons aujourd'hui un tour de l'environnement naturel d'Inazuma.</summary>
-    <published>2021-07-18T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14285</id>
-    <title>Notification de la mise à jour de version 2.0 « Divinité impitoyable et euthymie éternelle »</title>
-    <updated>2021-07-19T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[Afin de vous garantir une expérience optimale sur Genshin Impact, nous mettrons nos serveurs en maintenance pour procéder à la mise à jour vers la nouvelle version du jeu.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14285">Notification de la mise à jour de version 2.0 « Divinité impitoyable et euthymie éternelle »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14285" rel="alternate"/>
-    <summary>Afin de vous garantir une expérience optimale sur Genshin Impact, nous mettrons nos serveurs en maintenance pour procéder à la mise à jour vers la nouvelle version du jeu.</summary>
-    <published>2021-07-19T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14286</id>
-    <title>Vœux « Prestance du héron » : taux d'obtention boosté pour Kamisato Ayaka · Héron de givre (Cryo) !</title>
-    <updated>2021-07-19T12:01:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210718/2021071816034479203.jpg"><br/><br/>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes afin d'agrandir et renforcer votre équipe !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14286">Vœux « Prestance du héron » : taux d'obtention boosté pour Kamisato Ayaka · Héron de givre (Cryo) !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14286" rel="alternate"/>
-    <summary>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes afin d'agrandir et renforcer votre équipe !</summary>
-    <published>2021-07-19T12:01:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14287</id>
-    <title>Vœux « Incarnation divine » : taux d'obtention boosté pour Reflet de tranche-brume (Épée à une main) et Berge de la Voûte d'Azur (Arme d'hast) !</title>
-    <updated>2021-07-19T12:01:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210720/2021072020264782735.jpg"><br/><br/>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes pour renforcer votre équipe par le biais des vœux « Incarnation divine » !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14287">Vœux « Incarnation divine » : taux d'obtention boosté pour Reflet de tranche-brume (Épée à une main) et Berge de la Voûte d'Azur (Arme d'hast) !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14287" rel="alternate"/>
-    <summary>Pendant la durée de l'événement, obtenez de nouveaux personnages et de nouvelles armes pour renforcer votre équipe par le biais des vœux « Incarnation divine » !</summary>
-    <published>2021-07-19T12:01:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14288</id>
-    <title>Aperçu des événements de la version 2.0 - Partie I</title>
-    <updated>2021-07-19T12:10:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210718/2021071816412635754.jpg"><br/><br/>En plus de lancer la région d'Inazuma, la version 2.0 apporte plusieurs événements. Cliquez sur l'image ci-dessous pour y jeter un œil !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14288">Aperçu des événements de la version 2.0 - Partie I</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14288" rel="alternate"/>
-    <summary>En plus de lancer la région d'Inazuma, la version 2.0 apporte plusieurs événements. Cliquez sur l'image ci-dessous pour y jeter un œil !</summary>
-    <published>2021-07-19T12:10:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14311</id>
-    <title>Bande-son de Genshin Impact: The Shimmering Voyage</title>
-    <updated>2021-07-19T14:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210719/2021071910064799130.jpg"><br/><br/>La bande originale de la version 1.0 de Genshin Impact, « The Shimmering » est désormais disponible. L'album est découpé en quatre parties : « Fairytale of the Isles », « Blazing Stars », « Roar of the Formidable » et « Stranger's Sojourn », et contient 68 créations originales pour Genshin Impact composées par Yu-Peng Chen, de l'équipe de HOYO-MIX, et produites par HOYO-MiX.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14311">Bande-son de Genshin Impact: The Shimmering Voyage</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14311" rel="alternate"/>
-    <summary>La bande originale de la version 1.0 de Genshin Impact, « The Shimmering » est désormais disponible. L'album est découpé en quatre parties : « Fairytale of the Isles », « Blazing Stars », « Roar of the Formidable » et « Stranger's Sojourn », et contient 68 créations originales pour Genshin Impact composées par Yu-Peng Chen, de l'équipe de HOYO-MIX, et produites par HOYO-MiX.</summary>
-    <published>2021-07-19T14:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14387</id>
-    <title>Genshin Impact - Démo personnage : « Kamisato Ayaka : Camélia dans la neige d'hiver »</title>
-    <updated>2021-07-20T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210719/2021071922304724319.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14387">Genshin Impact - Démo personnage : « Kamisato Ayaka : Camélia dans la neige d'hiver »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14387" rel="alternate"/>
-    <published>2021-07-20T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14448</id>
-    <title>Détails de la mise à jour de version 2.0 « Divinité impitoyable et euthymie éternelle »</title>
-    <updated>2021-07-21T07:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210720/2021072022454699576.jpg"><br/><br/>Voici les détails de la mise à jour et de la compensation de la version 2.0 « Divinité impitoyable et euthymie éternelle ».<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14448">Détails de la mise à jour de version 2.0 « Divinité impitoyable et euthymie éternelle »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14448" rel="alternate"/>
-    <summary>Voici les détails de la mise à jour et de la compensation de la version 2.0 « Divinité impitoyable et euthymie éternelle ».</summary>
-    <published>2021-07-21T07:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14451</id>
-    <title>Détails de l'événement « Fracas du tonnerre »</title>
-    <updated>2021-07-21T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210720/2021072023001734299.jpg"><br/><br/>L'événement « Fracas du tonnerre » sera bientôt disponible !
-
-Muzhen, la technicienne en chef de l'Alcor, poursuit un objectif important, et a besoin de l'aide d'un aventurier expérimenté...<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14451">Détails de l'événement « Fracas du tonnerre »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14451" rel="alternate"/>
-    <summary>L'événement « Fracas du tonnerre » sera bientôt disponible !
-
-Muzhen, la technicienne en chef de l'Alcor, poursuit un objectif important, et a besoin de l'aide d'un aventurier expérimenté...</summary>
-    <published>2021-07-21T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14452</id>
-    <title>Genshin Impact - Kamisato Ayaka : Grue dansante des neiges</title>
-    <updated>2021-07-21T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210720/2021072023052219353.jpg"><br/><br/>Alors qu'aux yeux du monde apparait une grue des neiges aux ailes gracieuses, personne ne se doute réellement de ce qui se cache derrière cette élégance : l'entraînement méticuleux d'Ayaka.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14452">Genshin Impact - Kamisato Ayaka : Grue dansante des neiges</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14452" rel="alternate"/>
-    <summary>Alors qu'aux yeux du monde apparait une grue des neiges aux ailes gracieuses, personne ne se doute réellement de ce qui se cache derrière cette élégance : l'entraînement méticuleux d'Ayaka.</summary>
-    <published>2021-07-21T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14504</id>
-    <title>L'événement web « L'invitation du héron » est désormais disponible</title>
-    <updated>2021-07-26T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210726/2021072611014298451.jpg"><br/><br/>« J'ai attendu longtemps de vous rencontrer. » « L'invitation du héron » - Nouveau personnage de Genshin Impact : l'événement web de Kamisato Ayaka est disponible.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14504">L'événement web « L'invitation du héron » est désormais disponible</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14504" rel="alternate"/>
-    <summary>« J'ai attendu longtemps de vous rencontrer. » « L'invitation du héron » - Nouveau personnage de Genshin Impact : l'événement web de Kamisato Ayaka est disponible.</summary>
-    <published>2021-07-26T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14658</id>
-    <title>Genshin Impact - Histoire de personnage | Yoimiya : « Symbole estival de l'Île de Narukami »</title>
-    <updated>2021-08-04T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210804/2021080410333140423.jpg"><br/><br/>Les touristes parcourent Hanamizaka, à la recherche du « symbole estival de l'Île de Narukami »...<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14658">Genshin Impact - Histoire de personnage | Yoimiya : « Symbole estival de l'Île de Narukami »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14658" rel="alternate"/>
-    <summary>Les touristes parcourent Hanamizaka, à la recherche du « symbole estival de l'Île de Narukami »...</summary>
-    <published>2021-08-04T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14660</id>
-    <title>« Les feux d'artifice sont éphémères, mais l'amitié est éternelle. » – Yoimiya · Flamme gambadante</title>
-    <updated>2021-08-04T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210804/2021080410471860522.jpg"><br/><br/>Voyageurs \ (^ o ^) / ~
-Aujourd'hui, nous vous présentons Yoimiya, la meilleure experte en feux d'artifice des « Feux de Naganohara ».<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14660">« Les feux d'artifice sont éphémères, mais l'amitié est éternelle. » – Yoimiya · Flamme gambadante</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14660" rel="alternate"/>
-    <summary>Voyageurs \ (^ o ^) / ~
-Aujourd'hui, nous vous présentons Yoimiya, la meilleure experte en feux d'artifice des « Feux de Naganohara ».</summary>
-    <published>2021-08-04T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14686</id>
-    <title>L'événement web « Souvenirs du festival d'été » est désormais disponible</title>
-    <updated>2021-08-05T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210805/2021080511174851922.jpg"><br/><br/>Le feu d'artifice détone dans le ciel et éclaire les yeux de la jeune fille à mes côtés...<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14686">L'événement web « Souvenirs du festival d'été » est désormais disponible</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14686" rel="alternate"/>
-    <summary>Le feu d'artifice détone dans le ciel et éclaire les yeux de la jeune fille à mes côtés...</summary>
-    <published>2021-08-05T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14731</id>
-    <title>Genshin Impact - Démo personnage : « Sayu : École Yoohoo, technique de la fuite du mujina »</title>
-    <updated>2021-08-07T18:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210807/2021080711062970680.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14731">Genshin Impact - Démo personnage : « Sayu : École Yoohoo, technique de la fuite du mujina »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14731" rel="alternate"/>
-    <published>2021-08-07T18:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14757</id>
-    <title>« Plutôt dormir que de travailler. » – Sayu · Mujina shinobi</title>
-    <updated>2021-08-07T18:15:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210807/2021080715593236025.jpg"><br/><br/>Voyageurs \ (^ o ^) / ~
-
-Aujourd'hui, nous vous présentons Sayu, la ninja rattachée au Shuumatsuban !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14757">« Plutôt dormir que de travailler. » – Sayu · Mujina shinobi</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14757" rel="alternate"/>
-    <summary>Voyageurs \ (^ o ^) / ~
-
-Aujourd'hui, nous vous présentons Sayu, la ninja rattachée au Shuumatsuban !</summary>
-    <published>2021-08-07T18:15:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14759</id>
-    <title>Vœux « Incarnation divine » : taux d'obtention boosté pour Pulsation du tonnerre (Arc) et Lame de la Voûte d'Azur (Épée à une main)</title>
-    <updated>2021-08-08T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210807/2021080716131810936.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14759">Vœux « Incarnation divine » : taux d'obtention boosté pour Pulsation du tonnerre (Arc) et Lame de la Voûte d'Azur (Épée à une main)</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14759" rel="alternate"/>
-    <published>2021-08-08T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14758</id>
-    <title>Vœux « Draperie d'étincelles dorées » : taux d'obtention boosté pour Yoimiya · Flamme gambadante (Pyro) !</title>
-    <updated>2021-08-08T12:01:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210807/2021080716094149718.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14758">Vœux « Draperie d'étincelles dorées » : taux d'obtention boosté pour Yoimiya · Flamme gambadante (Pyro) !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14758" rel="alternate"/>
-    <summary/>
-    <published>2021-08-08T12:01:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14760</id>
-    <title>Paimon vous présente un aperçu des événements de la version 2.0 - Partie II</title>
-    <updated>2021-08-08T12:10:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210807/2021080716321744926.jpg"><br/><br/>Bonjour voyageurs ~ Paimon vous présente les informations des prochains événements, cliquez sur l'image ci-dessous pour y jeter un coup d'œil !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14760">Paimon vous présente un aperçu des événements de la version 2.0 - Partie II</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14760" rel="alternate"/>
-    <summary>Bonjour voyageurs ~ Paimon vous présente les informations des prochains événements, cliquez sur l'image ci-dessous pour y jeter un coup d'œil !</summary>
-    <published>2021-08-08T12:10:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14788</id>
-    <title>Genshin Impact - Démo personnage : « Yoimiya : feux d'artifice dans la nuit d'été »</title>
-    <updated>2021-08-09T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210809/2021080910235115925.jpg"><br/><br/>Ceux qui possèdent un cœur joyeux et qui ont conservé leur âme d'enfant apprécieront sans aucun doute les feux d'artifice préparés avec soin par Yoimiya.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14788">Genshin Impact - Démo personnage : « Yoimiya : feux d'artifice dans la nuit d'été »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14788" rel="alternate"/>
-    <summary>Ceux qui possèdent un cœur joyeux et qui ont conservé leur âme d'enfant apprécieront sans aucun doute les feux d'artifice préparés avec soin par Yoimiya.</summary>
-    <published>2021-08-09T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14833</id>
-    <title>Genshin Impact - Yoimiya : Le langage des étincelles</title>
-    <updated>2021-08-10T18:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210810/2021081010335426035.jpg"><br/><br/>Les feux d'artifices qui renferment les souhaits des gens sont éternels, tels le soleil et la lune. 
-Tout comme les étoiles dans les yeux d'une jeune fille.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14833">Genshin Impact - Yoimiya : Le langage des étincelles</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14833" rel="alternate"/>
-    <summary>Les feux d'artifices qui renferment les souhaits des gens sont éternels, tels le soleil et la lune. 
-Tout comme les étoiles dans les yeux d'une jeune fille.</summary>
-    <published>2021-08-10T18:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14858</id>
-    <title>Détails de l'événement « Théâtre mécanique - Scène des merveilles »</title>
-    <updated>2021-08-11T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210810/2021081015152689111.jpg"><br/><br/>Grâce aux efforts de Komakata, la représentante du Théâtre mécanique, le jeu préféré de tout Liyue est enfin disponible à Inazuma ! Selon Komakata, cette toute nouvelle version du jeu a approfondi les règles originales pour créer un contenu encore plus unique...<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14858">Détails de l'événement « Théâtre mécanique - Scène des merveilles »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14858" rel="alternate"/>
-    <summary>Grâce aux efforts de Komakata, la représentante du Théâtre mécanique, le jeu préféré de tout Liyue est enfin disponible à Inazuma ! Selon Komakata, cette toute nouvelle version du jeu a approfondi les règles originales pour créer un contenu encore plus unique...</summary>
-    <published>2021-08-11T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>14873</id>
-    <title>Genshin Impact - Sayu : Roulade dans le vent</title>
-    <updated>2021-08-11T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210810/2021081017593647713.jpg"><br/><br/>Manger de la nourriture pleine d'énergie, mais travailler pour en consommer le moins possible, voilà le principe de vie de cette toute petite ninja.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/14873">Genshin Impact - Sayu : Roulade dans le vent</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/14873" rel="alternate"/>
-    <summary>Manger de la nourriture pleine d'énergie, mais travailler pour en consommer le moins possible, voilà le principe de vie de cette toute petite ninja.</summary>
-    <published>2021-08-11T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>15044</id>
-    <title>Détails de l'événement « Flux spectral »</title>
-    <updated>2021-08-19T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210819/2021081914211671932.jpg"><br/><br/>L'événement « Flux spectral » est sur le point de commencer !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15044">Détails de l'événement « Flux spectral »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/15044" rel="alternate"/>
-    <summary>L'événement « Flux spectral » est sur le point de commencer !</summary>
-    <published>2021-08-19T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>15092</id>
-    <title>Genshin Impact - Bande-annonce de la version 2.1 « Caresse sélénite sur les mortels »</title>
-    <updated>2021-08-20T22:45:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210820/2021082015592517974.jpg"><br/><br/>Les vœux de tous se rassemblent au clair de lune. Soyez témoins de la force du tonnerre, contemplez la beauté de la fumée qui s'échappe des cheminées et la lueur des lanternes.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15092">Genshin Impact - Bande-annonce de la version 2.1 « Caresse sélénite sur les mortels »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/15092" rel="alternate"/>
-    <summary>Les vœux de tous se rassemblent au clair de lune. Soyez témoins de la force du tonnerre, contemplez la beauté de la fumée qui s'échappe des cheminées et la lueur des lanternes.</summary>
-    <published>2021-08-20T22:45:00+02:00</published>
-  </entry>
-  <entry>
-    <id>15097</id>
-    <title>Genshin Impact : Réinitialisation du double bonus pour la première recharge</title>
-    <updated>2021-08-20T23:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210820/2021082018320794187.jpg"><br/><br/>Le double bonus pour la première recharge de cristaux primaires sera réinitialisé dans Genshin Impact lors de la mise à jour vers la version 2.1. Tous les produits de la page de recharge verront leurs bonus réinitialisés.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15097">Genshin Impact : Réinitialisation du double bonus pour la première recharge</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/15097" rel="alternate"/>
-    <summary>Le double bonus pour la première recharge de cristaux primaires sera réinitialisé dans Genshin Impact lors de la mise à jour vers la version 2.1. Tous les produits de la page de recharge verront leurs bonus réinitialisés.</summary>
-    <published>2021-08-20T23:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>15088</id>
-    <title>Genshin Impact - Performance de la symphonie d'Inazuma « Realm of Tranquil Eternity »</title>
-    <updated>2021-08-21T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210820/2021082015373227204.png"><br/><br/>Cette performance de la symphonie d'Inazuma a été enregistrée au Tokyo Opera City au Japon par l'orchestre philarmonique de Tokyo. Les plus grands artistes de la musique folklorique japonaise jouent ensemble la bande originale d'Inazuma, ainsi que la pièce « Overlord of the Thunderstorm ».<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15088">Genshin Impact - Performance de la symphonie d'Inazuma « Realm of Tranquil Eternity »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/15088" rel="alternate"/>
-    <summary>Cette performance de la symphonie d'Inazuma a été enregistrée au Tokyo Opera City au Japon par l'orchestre philarmonique de Tokyo. Les plus grands artistes de la musique folklorique japonaise jouent ensemble la bande originale d'Inazuma, ainsi que la pièce « Overlord of the Thunderstorm ».</summary>
-    <published>2021-08-21T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>15120</id>
-    <title>L'aperçu de la version 2.1 « Caresse sélénite sur les mortels » est enfin disponible !</title>
-    <updated>2021-08-21T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210821/2021082112042775399.jpg"><br/><br/>Chers voyageurs,
-L'aperçu de la version 2.1 « Caresse sélénite sur les mortels » est enfin disponible !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15120">L'aperçu de la version 2.1 « Caresse sélénite sur les mortels » est enfin disponible !</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/15120" rel="alternate"/>
-    <summary>Chers voyageurs,
-L'aperçu de la version 2.1 « Caresse sélénite sur les mortels » est enfin disponible !</summary>
-    <published>2021-08-21T12:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>15175</id>
-    <title>Aperçu de la mise à jour de version 2.1 : détails du système de pêche</title>
-    <updated>2021-08-24T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210824/2021082410132191810.png"><br/><br/>Bonjour, voyageurs ! Le nouveau système de pêche arrive dans la version 2.1. Voyons cela ensemble ~<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15175">Aperçu de la mise à jour de version 2.1 : détails du système de pêche</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/15175" rel="alternate"/>
-    <summary>Bonjour, voyageurs ! Le nouveau système de pêche arrive dans la version 2.1. Voyons cela ensemble ~</summary>
-    <published>2021-08-24T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>15236</id>
-    <title>GENSHIN CONCERT 2021 - Melodies of an Endless Journey (teaser 1)</title>
-    <updated>2021-08-26T04:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210825/2021082519452854366.jpg"><br/><br/>Le Maestro Dirk Bossé et le Flanders Company Orchestra nous entraînent dans une merveilleuse aventure musicale. Revivons tous ensemble nos souvenirs de Teyvat grâce à leurs mélodies.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15236">GENSHIN CONCERT 2021 - Melodies of an Endless Journey (teaser 1)</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/15236" rel="alternate"/>
-    <summary>Le Maestro Dirk Bossé et le Flanders Company Orchestra nous entraînent dans une merveilleuse aventure musicale. Revivons tous ensemble nos souvenirs de Teyvat grâce à leurs mélodies.</summary>
-    <published>2021-08-26T04:00:00+02:00</published>
-  </entry>
-  <entry>
-    <id>15235</id>
-    <title>Les carnets d'Inazuma : Île de Watatsumi et Île de Seirai</title>
-    <updated>2021-08-26T10:30:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210825/2021082518314437499.jpg"><br/><br/>Dans la version 2.1, deux nouvelles zones d'Inazuma seront disponibles : l'Île de Seirai et l'Île de Watatsumi. Ces deux îles possèdent des particularités qui leur sont propres, découvrons ensemble ces lieux mystérieux !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15235">Les carnets d'Inazuma : Île de Watatsumi et Île de Seirai</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/15235" rel="alternate"/>
-    <summary>Dans la version 2.1, deux nouvelles zones d'Inazuma seront disponibles : l'Île de Seirai et l'Île de Watatsumi. Ces deux îles possèdent des particularités qui leur sont propres, découvrons ensemble ces lieux mystérieux !</summary>
-    <published>2021-08-26T10:30:00+02:00</published>
-  </entry>
-  <entry>
-    <id>15247</id>
-    <title>Genshin Impact - Histoire de personnage | Shogun Raiden : « Cauchemar »</title>
-    <updated>2021-08-26T12:00:00+02:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210825/2021082519513895699.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15247">Genshin Impact - Histoire de personnage | Shogun Raiden : « Cauchemar »</a>]]></content>
-    <link href="https://genshin.mihoyo.com/fr/news/detail/15247" rel="alternate"/>
-    <published>2021-08-26T12:00:00+02:00</published>
-  </entry>
   <entry>
     <id>15291</id>
     <title>« Le monde demeure inchangé à travers les millénaires. La vie humaine est comme la rosée du matin ou une bulle à la surface de l'eau. »</title>
@@ -946,5 +217,651 @@ Voici les détails de la mise à jour et de la compensation de la version 2.1 «
     <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210908/2021090819265467136.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15766">Détails de l'événement « Royaume lunaire »</a>]]></content>
     <link href="https://genshin.mihoyo.com/fr/news/detail/15766" rel="alternate"/>
     <published>2021-09-09T10:30:00+02:00</published>
+  </entry>
+  <entry>
+    <id>15799</id>
+    <title>GENSHIN CONCERT 2021 - Mélodies d'un voyage sans fin (Bande-annonce n°2)</title>
+    <updated>2021-09-10T18:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210910/2021091017341162220.png"><br/><br/>Genshin Impact et un groupe de musique pop sud-coréen s'associent pour livrer une interprétation unique en son genre dans cet aperçu du concert qui se tiendra en ligne.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15799">GENSHIN CONCERT 2021 - Mélodies d'un voyage sans fin (Bande-annonce n°2)</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/15799" rel="alternate"/>
+    <summary>Genshin Impact et un groupe de musique pop sud-coréen s'associent pour livrer une interprétation unique en son genre dans cet aperçu du concert qui se tiendra en ligne.</summary>
+    <published>2021-09-10T18:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>15829</id>
+    <title>Genshin Impact - Histoire de personnage | Sangonomiya Kokomi : « Volonté de l'océan »</title>
+    <updated>2021-09-15T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210914/2021091417123186656.png"><br/><br/>Descendante de la lignée des Sangonomiya, Kokomi était prédestinée à écouter les souhaits des habitants de l'Île Watatsumi.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15829">Genshin Impact - Histoire de personnage | Sangonomiya Kokomi : « Volonté de l'océan »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/15829" rel="alternate"/>
+    <summary>Descendante de la lignée des Sangonomiya, Kokomi était prédestinée à écouter les souhaits des habitants de l'Île Watatsumi.</summary>
+    <published>2021-09-15T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>15842</id>
+    <title>« Pour surmonter l'adversité, il faut s'y préparer. » – Sangonomiya Kokomi · Perle de connaissance</title>
+    <updated>2021-09-15T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210914/2021091417311394529.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15842">« Pour surmonter l'adversité, il faut s'y préparer. » – Sangonomiya Kokomi · Perle de connaissance</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/15842" rel="alternate"/>
+    <published>2021-09-15T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>15901</id>
+    <title>Genshin Impact - Vidéo commémorative : « Une année d'aventures en Teyvat »</title>
+    <updated>2021-09-16T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210915/2021091518181732431.jpg"><br/><br/>Nous avons parcouru un long chemin ensemble, à travers montagnes, mers et rivières tout en écoutant les mélodies de la nature.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15901">Genshin Impact - Vidéo commémorative : « Une année d'aventures en Teyvat »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/15901" rel="alternate"/>
+    <summary>Nous avons parcouru un long chemin ensemble, à travers montagnes, mers et rivières tout en écoutant les mélodies de la nature.</summary>
+    <published>2021-09-16T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16039</id>
+    <title>Présentation de la quête d'histoire « Dracaena Somnolenta »</title>
+    <updated>2021-09-19T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210918/2021091819282653706.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16039">Présentation de la quête d'histoire « Dracaena Somnolenta »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16039" rel="alternate"/>
+    <published>2021-09-19T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16040</id>
+    <title>Vœux « Incarnation divine » : taux d'obtention boosté pour Lueur de la lune éternelle (Catalyseur) et Coupeur de jade primordial (Épée à une main) !</title>
+    <updated>2021-09-19T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210918/2021091819305272613.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16040">Vœux « Incarnation divine » : taux d'obtention boosté pour Lueur de la lune éternelle (Catalyseur) et Coupeur de jade primordial (Épée à une main) !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16040" rel="alternate"/>
+    <published>2021-09-19T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16041</id>
+    <title>Vœux « Luminescence à la dérive » : taux d'obtention boosté pour Sangonomiya Kokomi · Perle de connaissance (Hydro) !</title>
+    <updated>2021-09-19T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210918/2021091819333893227.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16041">Vœux « Luminescence à la dérive » : taux d'obtention boosté pour Sangonomiya Kokomi · Perle de connaissance (Hydro) !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16041" rel="alternate"/>
+    <published>2021-09-19T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>15943</id>
+    <title>Paimon vous présente un aperçu des événements de la version 2.1 - Partie II</title>
+    <updated>2021-09-19T12:10:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210917/2021091715591426241.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15943">Paimon vous présente un aperçu des événements de la version 2.1 - Partie II</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/15943" rel="alternate"/>
+    <published>2021-09-19T12:10:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16049</id>
+    <title>Genshin Impact - Démo personnage : « Sangonomiya Kokomi : Vagues et sentiments au clair de lune »</title>
+    <updated>2021-09-20T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210919/2021091912063243676.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16049">Genshin Impact - Démo personnage : « Sangonomiya Kokomi : Vagues et sentiments au clair de lune »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16049" rel="alternate"/>
+    <published>2021-09-20T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16042</id>
+    <title>Gensin Impact - Aperçu des récompenses des événements d'anniversaire de la communauté</title>
+    <updated>2021-09-20T18:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210918/2021091819433425698.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16042">Gensin Impact - Aperçu des récompenses des événements d'anniversaire de la communauté</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16042" rel="alternate"/>
+    <summary/>
+    <published>2021-09-20T18:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16029</id>
+    <title>Genshin Impact : « Duel in the Mist » - Clip de la bande originale des combats à Inazuma</title>
+    <updated>2021-09-21T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210918/2021091819135283247.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16029">Genshin Impact : « Duel in the Mist » - Clip de la bande originale des combats à Inazuma</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16029" rel="alternate"/>
+    <published>2021-09-21T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>15967</id>
+    <title>Genshin Impact - Sangonomiya Kokomi : Marée ondulante</title>
+    <updated>2021-09-21T18:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210917/2021091719515236528.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/15967">Genshin Impact - Sangonomiya Kokomi : Marée ondulante</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/15967" rel="alternate"/>
+    <published>2021-09-21T18:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16085</id>
+    <title>Bande-son de Genshin Impact: Realm of Tranquil Eternity</title>
+    <updated>2021-09-22T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210920/2021092018204057885.jpg"><br/><br/>La bande originale d'Inazuma de Genshin Impact « Realm of Tranquil Eternity » est désormais disponible.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16085">Bande-son de Genshin Impact: Realm of Tranquil Eternity</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16085" rel="alternate"/>
+    <summary>La bande originale d'Inazuma de Genshin Impact « Realm of Tranquil Eternity » est désormais disponible.</summary>
+    <published>2021-09-22T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16154</id>
+    <title>Rêveries du voyageur | Genshin Impact - Dans les coulisses de la bande originale d'Inazuma</title>
+    <updated>2021-09-24T18:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210924/2021092416431653350.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16154">Rêveries du voyageur | Genshin Impact - Dans les coulisses de la bande originale d'Inazuma</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16154" rel="alternate"/>
+    <published>2021-09-24T18:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16134</id>
+    <title>Détails de l'événement « Liesse au clair de lune »</title>
+    <updated>2021-09-26T10:30:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210924/2021092414050317358.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16134">Détails de l'événement « Liesse au clair de lune »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16134" rel="alternate"/>
+    <summary/>
+    <published>2021-09-26T10:30:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16188</id>
+    <title>GENSHIN CONCERT 2021 - Melodies of an Endless Journey  (Teaser 3)</title>
+    <updated>2021-09-26T19:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210926/2021092618574752785.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16188">GENSHIN CONCERT 2021 - Melodies of an Endless Journey  (Teaser 3)</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16188" rel="alternate"/>
+    <published>2021-09-26T19:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16244</id>
+    <title>L'événement web anniversaire « Un voyage inoubliable » est disponible - Visionnez votre théâtre d'anniversaire personnalisé pour obtenir des primo-gemmes et d'autres récompenses</title>
+    <updated>2021-09-28T11:30:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210928/2021092811231269455.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16244">L'événement web anniversaire « Un voyage inoubliable » est disponible - Visionnez votre théâtre d'anniversaire personnalisé pour obtenir des primo-gemmes et d'autres récompenses</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16244" rel="alternate"/>
+    <published>2021-09-28T11:30:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16221</id>
+    <title>Genshin Impact - Bande-annonce : Ensemble pour ce long voyage</title>
+    <updated>2021-09-28T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210927/2021092722312628953.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16221">Genshin Impact - Bande-annonce : Ensemble pour ce long voyage</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16221" rel="alternate"/>
+    <published>2021-09-28T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16266</id>
+    <title>Genshin Impact - Aperçu de l'histoire : « Saveurs du monde »</title>
+    <updated>2021-10-02T18:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210928/2021092822273742705.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16266">Genshin Impact - Aperçu de l'histoire : « Saveurs du monde »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16266" rel="alternate"/>
+    <published>2021-10-02T18:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16310</id>
+    <title>Genshin Impact - Bande-annonce de la version 2.2 « Dans les méandres de la brume »</title>
+    <updated>2021-10-03T22:30:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210930/2021093017360017556.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16310">Genshin Impact - Bande-annonce de la version 2.2 « Dans les méandres de la brume »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16310" rel="alternate"/>
+    <published>2021-10-03T22:30:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16286</id>
+    <title>L'aperçu de nouvelle version 2.2 « Dans les méandres de la brume » est disponible !</title>
+    <updated>2021-10-04T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210930/2021093015172476583.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16286">L'aperçu de nouvelle version 2.2 « Dans les méandres de la brume » est disponible !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16286" rel="alternate"/>
+    <published>2021-10-04T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16282</id>
+    <title>Les carnets d'Inazuma : Île de Tsurumi</title>
+    <updated>2021-10-06T10:30:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210930/2021093014411973413.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16282">Les carnets d'Inazuma : Île de Tsurumi</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16282" rel="alternate"/>
+    <published>2021-10-06T10:30:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16320</id>
+    <title>Discussion avec les développeurs (06/10) : retour du gadget « Lyre de la brise » !</title>
+    <updated>2021-10-06T10:30:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211001/2021100109575298538.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16320">Discussion avec les développeurs (06/10) : retour du gadget « Lyre de la brise » !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16320" rel="alternate"/>
+    <published>2021-10-06T10:30:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16411</id>
+    <title>Notification de la mise à jour de version 2.2 « Dans les méandres de la brume »</title>
+    <updated>2021-10-11T10:30:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101111020821310.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16411">Notification de la mise à jour de version 2.2 « Dans les méandres de la brume »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16411" rel="alternate"/>
+    <published>2021-10-11T10:30:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16417</id>
+    <title>Le pré-téléchargement est disponible</title>
+    <updated>2021-10-11T11:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101111102616982.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16417">Le pré-téléchargement est disponible</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16417" rel="alternate"/>
+    <published>2021-10-11T11:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16422</id>
+    <title>Escapades - Partie III : présentation des quêtes d'histoire</title>
+    <updated>2021-10-11T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101111125376996.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16422">Escapades - Partie III : présentation des quêtes d'histoire</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16422" rel="alternate"/>
+    <published>2021-10-11T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16425</id>
+    <title>Vœux « Adieux au Nord » : tentez d'obtenir Tartaglia · Jeune Sire (Hydro) !</title>
+    <updated>2021-10-11T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101111224567595.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16425">Vœux « Adieux au Nord » : tentez d'obtenir Tartaglia · Jeune Sire (Hydro) !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16425" rel="alternate"/>
+    <published>2021-10-11T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16426</id>
+    <title>Vœux « Incarnation divine » : taux d'obtention boosté pour Étoile polaire (Arc) et Chaînes mortelles (Catalyseur) !</title>
+    <updated>2021-10-11T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101111242767467.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16426">Vœux « Incarnation divine » : taux d'obtention boosté pour Étoile polaire (Arc) et Chaînes mortelles (Catalyseur) !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16426" rel="alternate"/>
+    <published>2021-10-11T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16497</id>
+    <title>Détails de la mise à jour de version 2.2 « Dans les méandres de la brume »</title>
+    <updated>2021-10-13T07:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101220100216236.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16497">Détails de la mise à jour de version 2.2 « Dans les méandres de la brume »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16497" rel="alternate"/>
+    <published>2021-10-13T07:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16505</id>
+    <title>L'événement web « Journal d'exploration d'Aloy » est désormais disponible : partez explorer Teyvat en compagnie d'Aloy et obtenez des récompenses !</title>
+    <updated>2021-10-13T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101221215839502.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16505">L'événement web « Journal d'exploration d'Aloy » est désormais disponible : partez explorer Teyvat en compagnie d'Aloy et obtenez des récompenses !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16505" rel="alternate"/>
+    <published>2021-10-13T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16507</id>
+    <title>Genshin Impact, la bande-son : Invité désinvolte</title>
+    <updated>2021-10-13T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101221285444945.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16507">Genshin Impact, la bande-son : Invité désinvolte</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16507" rel="alternate"/>
+    <published>2021-10-13T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16504</id>
+    <title>Détails de l'événement « À l'écoute des sons du monde »</title>
+    <updated>2021-10-14T10:30:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101221151163054.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16504">Détails de l'événement « À l'écoute des sons du monde »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16504" rel="alternate"/>
+    <summary/>
+    <published>2021-10-14T10:30:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16530</id>
+    <title>[Annonce des gagnants] Genshin Impact loterie</title>
+    <updated>2021-10-14T18:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211014/2021101414571947662.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16530">[Annonce des gagnants] Genshin Impact loterie</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16530" rel="alternate"/>
+    <summary/>
+    <published>2021-10-14T18:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16547</id>
+    <title>La campagne de recrutement de streamers sur Twitch</title>
+    <updated>2021-10-15T18:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211015/2021101516480763764.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16547">La campagne de recrutement de streamers sur Twitch</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16547" rel="alternate"/>
+    <summary/>
+    <published>2021-10-15T18:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16574</id>
+    <title>Événement « Guerriers du labyrinthe » : participez pour inviter Xinyan · Mélodie ardente (Pyro) dans votre équipe</title>
+    <updated>2021-10-19T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211019/2021101911221219285.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16574">Événement « Guerriers du labyrinthe » : participez pour inviter Xinyan · Mélodie ardente (Pyro) dans votre équipe</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16574" rel="alternate"/>
+    <published>2021-10-19T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16596</id>
+    <title>Informations sur les produits dérivés du concert hors ligne de Genshin Impact - Partie II</title>
+    <updated>2021-10-19T18:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211019/2021101920151233268.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16596">Informations sur les produits dérivés du concert hors ligne de Genshin Impact - Partie II</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16596" rel="alternate"/>
+    <published>2021-10-19T18:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16597</id>
+    <title>Détails de l'événement « Guerriers du labyrinthe »</title>
+    <updated>2021-10-20T10:30:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211019/2021101920235969964.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16597">Détails de l'événement « Guerriers du labyrinthe »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16597" rel="alternate"/>
+    <summary/>
+    <published>2021-10-20T10:30:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16708</id>
+    <title>Concours de photos en mode multijoueur « Rencontre entre ombres et lumières »</title>
+    <updated>2021-10-25T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211025/2021102512092786867.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16708">Concours de photos en mode multijoueur « Rencontre entre ombres et lumières »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16708" rel="alternate"/>
+    <published>2021-10-25T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16785</id>
+    <title>Genshin Impact - Démo personnage : « Thomas : Protection ardente »</title>
+    <updated>2021-10-29T12:00:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211029/2021102910313321498.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16785">Genshin Impact - Démo personnage : « Thomas : Protection ardente »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16785" rel="alternate"/>
+    <published>2021-10-29T12:00:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16737</id>
+    <title>« Je suis là si vous avez besoin d'aide. » - Thomas · Protecteur venu de loin</title>
+    <updated>2021-10-29T12:10:00+02:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211027/2021102716493268566.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16737">« Je suis là si vous avez besoin d'aide. » - Thomas · Protecteur venu de loin</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16737" rel="alternate"/>
+    <summary/>
+    <published>2021-10-29T12:10:00+02:00</published>
+  </entry>
+  <entry>
+    <id>16844</id>
+    <title>Vœux « Floraison écarlate » ! Taux d'obtention boosté pour Hu Tao · Fragrance nivale (Pyro) !</title>
+    <updated>2021-10-31T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211029/2021102922093028327.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16844">Vœux « Floraison écarlate » ! Taux d'obtention boosté pour Hu Tao · Fragrance nivale (Pyro) !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16844" rel="alternate"/>
+    <published>2021-10-31T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>16845</id>
+    <title>Vœux « Incarnation divine » ! Taux d'obtention boosté pour Bâton de Homa (Arme d'hast) et Ultime soupir (Arc) !</title>
+    <updated>2021-10-31T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211029/2021102922105447753.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16845">Vœux « Incarnation divine » ! Taux d'obtention boosté pour Bâton de Homa (Arme d'hast) et Ultime soupir (Arc) !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16845" rel="alternate"/>
+    <published>2021-10-31T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>16843</id>
+    <title>Paimon vous présente un aperçu des événements de la version 2.2 - Partie II</title>
+    <updated>2021-10-31T12:10:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211029/2021102922074279975.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16843">Paimon vous présente un aperçu des événements de la version 2.2 - Partie II</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16843" rel="alternate"/>
+    <summary/>
+    <published>2021-10-31T12:10:00+01:00</published>
+  </entry>
+  <entry>
+    <id>16848</id>
+    <title>« Genshin Impact », la bande-son : Là où les papillons dispersent leur parfum</title>
+    <updated>2021-11-01T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211029/2021102922162722111.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16848">« Genshin Impact », la bande-son : Là où les papillons dispersent leur parfum</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16848" rel="alternate"/>
+    <published>2021-11-01T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>16877</id>
+    <title>L'événement web « Grillades nocturnes ! » est disponible ! Faites griller du poisson avec Shiki Taishou pour obtenir des primo-gemmes et d'autres récompenses !</title>
+    <updated>2021-11-01T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211101/2021110110434772367.jpg"><br/><br/>Profitons du feu de camp le soir en bord de mer et partageons ensemble de délicieuses grillades de poissons, voyageurs !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16877">L'événement web « Grillades nocturnes ! » est disponible ! Faites griller du poisson avec Shiki Taishou pour obtenir des primo-gemmes et d'autres récompenses !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16877" rel="alternate"/>
+    <summary>Profitons du feu de camp le soir en bord de mer et partageons ensemble de délicieuses grillades de poissons, voyageurs !</summary>
+    <published>2021-11-01T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>16919</id>
+    <title>Genshin Impact - Thomas : Cœur ardent et armure écarlate</title>
+    <updated>2021-11-02T18:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211102/2021110216494343799.jpg"><br/><br/>Thomas protège énormément de choses, comme la confiance de ses amis proches, la profonde connaissance mutuelle avec ses compagnons ou encore ces petites créatures à la douce fourrure.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16919">Genshin Impact - Thomas : Cœur ardent et armure écarlate</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16919" rel="alternate"/>
+    <summary>Thomas protège énormément de choses, comme la confiance de ses amis proches, la profonde connaissance mutuelle avec ses compagnons ou encore ces petites créatures à la douce fourrure.</summary>
+    <published>2021-11-02T18:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>16969</id>
+    <title>Détails de l'événement « Ombre des anciens »</title>
+    <updated>2021-11-04T10:30:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211103/2021110316434053106.png"><br/><br/>Catherine, de la Guilde des aventuriers, semble avoir du mal à gérer une mission d'investigation. L'aider pourrait bien venir avec ses avantages...<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/16969">Détails de l'événement « Ombre des anciens »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/16969" rel="alternate"/>
+    <summary>Catherine, de la Guilde des aventuriers, semble avoir du mal à gérer une mission d'investigation. L'aider pourrait bien venir avec ses avantages...</summary>
+    <published>2021-11-04T10:30:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17040</id>
+    <title>Détails de l'événement « Rêves de floraison »</title>
+    <updated>2021-11-11T10:30:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211111/2021111110145942125.jpg"><br/><br/>Sakuya, la fleuriste d'Inazuma, souhaite faire la promotion de sa boutique, « Aux jardins de Sakuya ». Elle a donc décidé d'organiser une nouvelle activité promotionnelle...<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17040">Détails de l'événement « Rêves de floraison »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17040" rel="alternate"/>
+    <summary>Sakuya, la fleuriste d'Inazuma, souhaite faire la promotion de sa boutique, « Aux jardins de Sakuya ». Elle a donc décidé d'organiser une nouvelle activité promotionnelle...</summary>
+    <published>2021-11-11T10:30:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17066</id>
+    <title>Genshin Impact - Bande-annonce de la version 2.3 « Ombres au cœur du blizzard »</title>
+    <updated>2021-11-12T20:45:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211112/2021111211165920072.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17066">Genshin Impact - Bande-annonce de la version 2.3 « Ombres au cœur du blizzard »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17066" rel="alternate"/>
+    <published>2021-11-12T20:45:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17075</id>
+    <title>Détails des Vœux événements de personnage - 2 (nouveau format)</title>
+    <updated>2021-11-12T21:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211112/2021111211400929330.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17075">Détails des Vœux événements de personnage - 2 (nouveau format)</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17075" rel="alternate"/>
+    <summary/>
+    <published>2021-11-12T21:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17120</id>
+    <title>Lancement de l'événement « Les mille questions de Paimon »</title>
+    <updated>2021-11-19T17:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211116/2021111614083231577.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17120">Lancement de l'événement « Les mille questions de Paimon »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17120" rel="alternate"/>
+    <published>2021-11-19T17:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17167</id>
+    <title>Vœux « Nouvelles mystérieuses » : taux d'obtention boosté pour Albedo · Kreideprinz (Géo) !</title>
+    <updated>2021-11-22T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112323315589689.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17167">Vœux « Nouvelles mystérieuses » : taux d'obtention boosté pour Albedo · Kreideprinz (Géo) !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17167" rel="alternate"/>
+    <summary/>
+    <published>2021-11-22T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17168</id>
+    <title>Vœux « Flots dansants » : taux d'obtention boosté pour Eula · Vague déferlante (Cryo) !</title>
+    <updated>2021-11-22T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112323381037337.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17168">Vœux « Flots dansants » : taux d'obtention boosté pour Eula · Vague déferlante (Cryo) !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17168" rel="alternate"/>
+    <summary/>
+    <published>2021-11-22T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17169</id>
+    <title>Vœux « Incarnation divine » : taux d'obtention boosté pour Serment de la liberté (Épée à une main) et Ode au chant du vent (Épée à deux mains) !</title>
+    <updated>2021-11-22T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112323423524327.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17169">Vœux « Incarnation divine » : taux d'obtention boosté pour Serment de la liberté (Épée à une main) et Ode au chant du vent (Épée à deux mains) !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17169" rel="alternate"/>
+    <summary/>
+    <published>2021-11-22T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17217</id>
+    <title>Annonce de maintenance du système</title>
+    <updated>2021-11-22T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211122/2021112212105271936.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17217">Annonce de maintenance du système</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17217" rel="alternate"/>
+    <published>2021-11-22T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17219</id>
+    <title>Annonce d'interruption temporaire de certains canaux de paiement</title>
+    <updated>2021-11-22T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211122/2021112212121395456.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17219">Annonce d'interruption temporaire de certains canaux de paiement</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17219" rel="alternate"/>
+    <published>2021-11-22T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17139</id>
+    <title>Paimon vous présente un aperçu des nouveaux événements de la version 2.3 - Partie I</title>
+    <updated>2021-11-22T12:10:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211119/2021111914423518847.jpg"><br/><br/>Bonjour, voyageurs ! L'arrivée de la version 2.3 approche. Regardons ensemble ce que les nouveaux événements vous réservent !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17139">Paimon vous présente un aperçu des nouveaux événements de la version 2.3 - Partie I</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17139" rel="alternate"/>
+    <summary>Bonjour, voyageurs ! L'arrivée de la version 2.3 approche. Regardons ensemble ce que les nouveaux événements vous réservent !</summary>
+    <published>2021-11-22T12:10:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17291</id>
+    <title>Détails de la mise à jour de la version 2.3 « Ombres au cœur du blizzard »</title>
+    <updated>2021-11-24T07:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112321411075552.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17291">Détails de la mise à jour de la version 2.3 « Ombres au cœur du blizzard »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17291" rel="alternate"/>
+    <published>2021-11-24T07:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17292</id>
+    <title>Événement « Ombres au cœur du blizzard » : obtenez l'épée à une main exclusive « Fuseau de cinabre »</title>
+    <updated>2021-11-24T07:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112323032344886.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17292">Événement « Ombres au cœur du blizzard » : obtenez l'épée à une main exclusive « Fuseau de cinabre »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17292" rel="alternate"/>
+    <published>2021-11-24T07:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17258</id>
+    <title>Détails de l'événement « Ombres au cœur du blizzard »</title>
+    <updated>2021-11-24T10:30:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112316224226458.jpg"><br/><br/>L'événement « Ombres au cœur du blizzard » commence bientôt !<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17258">Détails de l'événement « Ombres au cœur du blizzard »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17258" rel="alternate"/>
+    <summary>L'événement « Ombres au cœur du blizzard » commence bientôt !</summary>
+    <published>2021-11-24T10:30:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17267</id>
+    <title>Genshin Impact, la bande-son : Tableau d'une douce neige et de sommets glacés</title>
+    <updated>2021-11-24T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112317574471103.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17267">Genshin Impact, la bande-son : Tableau d'une douce neige et de sommets glacés</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17267" rel="alternate"/>
+    <published>2021-11-24T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17337</id>
+    <title>La campagne de recrutement de streamers sur Twitch</title>
+    <updated>2021-11-24T20:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17337">La campagne de recrutement de streamers sur Twitch</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17337" rel="alternate"/>
+    <summary/>
+    <published>2021-11-24T20:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17325</id>
+    <title>Genshin Impact, la bande-son : Douces vagues de froid</title>
+    <updated>2021-11-25T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211124/2021112416583568570.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17325">Genshin Impact, la bande-son : Douces vagues de froid</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17325" rel="alternate"/>
+    <published>2021-11-25T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17377</id>
+    <title>[Annonce des résultats] Rencontre entre ombres et lumières</title>
+    <updated>2021-12-01T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211201/2021120110114052210.png"><br/><br/>Salut les voyageurs !
+Cet événement est terminé, merci à tous pour votre participation. Jetons un œil à la liste des gagnants ~ (•̀ᴗ•́)و<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17377">[Annonce des résultats] Rencontre entre ombres et lumières</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17377" rel="alternate"/>
+    <summary>Salut les voyageurs !
+Cet événement est terminé, merci à tous pour votre participation. Jetons un œil à la liste des gagnants ~ (•̀ᴗ•́)و</summary>
+    <published>2021-12-01T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17461</id>
+    <title>Un grand merci à tous les voyageurs</title>
+    <updated>2021-12-03T20:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17461">Un grand merci à tous les voyageurs</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17461" rel="alternate"/>
+    <published>2021-12-03T20:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17508</id>
+    <title>Détails de l'événement « L'affaire du Bantan Sango : Le chien guerrier »</title>
+    <updated>2021-12-06T10:30:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211203/2021120317341646290.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17508">Détails de l'événement « L'affaire du Bantan Sango : Le chien guerrier »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17508" rel="alternate"/>
+    <published>2021-12-06T10:30:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17527</id>
+    <title>Genshin Impact - Histoire de personnage | Arataki Itto : « En voilà du spectacle ! »</title>
+    <updated>2021-12-08T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211206/2021120618191942501.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17527">Genshin Impact - Histoire de personnage | Arataki Itto : « En voilà du spectacle ! »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17527" rel="alternate"/>
+    <published>2021-12-08T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17552</id>
+    <title>Et me voilà, Arataki Itto, le « numéro un », en chair et en os ! Héhéhé... *tousse*...</title>
+    <updated>2021-12-08T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211207/2021120723425093410.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17552">Et me voilà, Arataki Itto, le « numéro un », en chair et en os ! Héhéhé... *tousse*...</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17552" rel="alternate"/>
+    <published>2021-12-08T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17567</id>
+    <title>L'événement web « Lever de rideau sur le gang Arataki ! » est disponible !</title>
+    <updated>2021-12-09T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211209/2021120910203467987.png"><br/><br/>« Vite, le patron va organiser un grand événement, allons lui donner un coup de main ! Ne le laissons pas tomber ! »<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17567">L'événement web « Lever de rideau sur le gang Arataki ! » est disponible !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17567" rel="alternate"/>
+    <summary>« Vite, le patron va organiser un grand événement, allons lui donner un coup de main ! Ne le laissons pas tomber ! »</summary>
+    <published>2021-12-09T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17673</id>
+    <title>Vidéo de participation de Genshin Impact à TGA 2021</title>
+    <updated>2021-12-10T20:30:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211210/2021121020175575989.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17673">Vidéo de participation de Genshin Impact à TGA 2021</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17673" rel="alternate"/>
+    <published>2021-12-10T20:30:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17601</id>
+    <title>Genshin Impact - Démo personnage : « Gorou : Général victorieux aux oreilles pointues »</title>
+    <updated>2021-12-11T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211209/2021120918424912342.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17601">Genshin Impact - Démo personnage : « Gorou : Général victorieux aux oreilles pointues »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17601" rel="alternate"/>
+    <published>2021-12-11T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17649</id>
+    <title>« C'est l'heure de la séance d'entraînement matinale. On va escalader une montagne ? »</title>
+    <updated>2021-12-11T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211210/2021121019113175706.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17649">« C'est l'heure de la séance d'entraînement matinale. On va escalader une montagne ? »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17649" rel="alternate"/>
+    <published>2021-12-11T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17695</id>
+    <title>Vœux « Baroud d'Oni » : taux d'obtention boosté pour « Arataki Itto · Héros de Hanamizaka (Géo) » !</title>
+    <updated>2021-12-11T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211211/2021121105245138722.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17695">Vœux « Baroud d'Oni » : taux d'obtention boosté pour « Arataki Itto · Héros de Hanamizaka (Géo) » !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17695" rel="alternate"/>
+    <published>2021-12-11T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17696</id>
+    <title>Vœux « Incarnation divine » : taux d'obtention boosté pour Brise-pierre de corne rouge (Épée à deux mains) et Ailes de la Voûte d'Azur (Arc) !</title>
+    <updated>2021-12-11T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211211/2021121105411930414.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17696">Vœux « Incarnation divine » : taux d'obtention boosté pour Brise-pierre de corne rouge (Épée à deux mains) et Ailes de la Voûte d'Azur (Arc) !</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17696" rel="alternate"/>
+    <published>2021-12-11T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17562</id>
+    <title>Paimon vous présente un aperçu des événements de la version 2.3 - Partie II</title>
+    <updated>2021-12-11T12:10:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211208/2021120817173122362.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17562">Paimon vous présente un aperçu des événements de la version 2.3 - Partie II</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17562" rel="alternate"/>
+    <summary/>
+    <published>2021-12-11T12:10:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17634</id>
+    <title>Genshin Impact - Démo personnage : « Arataki Itto : Toujours avec panache ! »</title>
+    <updated>2021-12-12T12:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211210/2021121017303240846.jpg"><br/><br/>Cet œil divin, qui était souvent poli avec soin, a autrefois été arraché à Arataki Itto.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17634">Genshin Impact - Démo personnage : « Arataki Itto : Toujours avec panache ! »</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17634" rel="alternate"/>
+    <summary>Cet œil divin, qui était souvent poli avec soin, a autrefois été arraché à Arataki Itto.</summary>
+    <published>2021-12-12T12:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>17719</id>
+    <title>Genshin Impact - Arataki Itto : Étrange Oni</title>
+    <updated>2021-12-14T18:00:00+01:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211213/2021121319155428772.jpg"><br/><br/>Aux yeux d'Arataki Itto, se battre à l'épée n'est pas bien différent d'une partie de jeu de cartes ou d'un combat de scarabées avec les enfants du quartier.<br><br>Read more on <a href="https://genshin.mihoyo.com/fr/news/detail/17719">Genshin Impact - Arataki Itto : Étrange Oni</a>]]></content>
+    <link href="https://genshin.mihoyo.com/fr/news/detail/17719" rel="alternate"/>
+    <summary>Aux yeux d'Arataki Itto, se battre à l'épée n'est pas bien différent d'une partie de jeu de cartes ou d'un combat de scarabées avec les enfants du quartier.</summary>
+    <published>2021-12-14T18:00:00+01:00</published>
   </entry>
 </feed>

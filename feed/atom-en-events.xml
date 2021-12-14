@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://genshin.mihoyo.com/en/news</id>
   <title>Genshin Impact EN - events</title>
-  <updated>2021-09-09T16:12:12.728894+00:00</updated>
+  <updated>2021-12-14T10:11:35.229533+00:00</updated>
   <author>
     <name>Genshin Impact communication team</name>
   </author>
@@ -100,5 +100,106 @@ The web event "Wish Upon a Lantern" has begun!</summary>
     <link href="https://genshin.mihoyo.com/en/news/detail/15731" rel="alternate"/>
     <summary>The first anniversary of Genshin Impact is approaching. Click the link below to send your Wishes and you will have the opportunity to engrave your own message on Paimon's blocks.</summary>
     <published>2021-09-07T12:00:00-04:00</published>
+  </entry>
+  <entry>
+    <id>16164</id>
+    <title>Genshin Impact Raffle Event</title>
+    <updated>2021-10-03T22:30:00-04:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210926/2021092617320491058.jpg"><br/><br/>To thank everyone for their constant support and companionship, Paimon has specially prepared a raffle event that you can take part in by sharing posts. During the event, share this post for a chance to win great rewards~<br><br>Read more on <a href="https://genshin.mihoyo.com/en/news/detail/16164">Genshin Impact Raffle Event</a>]]></content>
+    <link href="https://genshin.mihoyo.com/en/news/detail/16164" rel="alternate"/>
+    <summary>To thank everyone for their constant support and companionship, Paimon has specially prepared a raffle event that you can take part in by sharing posts. During the event, share this post for a chance to win great rewards~</summary>
+    <published>2021-10-03T22:30:00-04:00</published>
+  </entry>
+  <entry>
+    <id>16485</id>
+    <title>The "Aloy's Exploration Journal" Web Event has begun, explore the land of Teyvat together with Aloy to obtain rewards!</title>
+    <updated>2021-10-13T12:00:00-04:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101218224686034.jpg"><br/><br/>When Aloy sets foot on Teyvat, what kind of adventure will this Savior from Another World experience?
+Dear Traveler, please open "Aloy's Exploration Journal" to start the adventure!<br><br>Read more on <a href="https://genshin.mihoyo.com/en/news/detail/16485">The "Aloy's Exploration Journal" Web Event has begun, explore the land of Teyvat together with Aloy to obtain rewards!</a>]]></content>
+    <link href="https://genshin.mihoyo.com/en/news/detail/16485" rel="alternate"/>
+    <summary>When Aloy sets foot on Teyvat, what kind of adventure will this Savior from Another World experience?
+Dear Traveler, please open "Aloy's Exploration Journal" to start the adventure!</summary>
+    <published>2021-10-13T12:00:00-04:00</published>
+  </entry>
+  <entry>
+    <id>16531</id>
+    <title>[Event Result Announcement] Genshin Impact Raffle Event</title>
+    <updated>2021-10-14T18:00:00-04:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211014/2021101415130920097.jpg"><br/><br/>Thank you very much for taking part in the Genshin Impact Raffle Event. Congratulations to the lucky winners! Hurry up and check out the list of winners, because the brightest star might be you ～(•̀ᴗ•́)و ̑̑<br><br>Read more on <a href="https://genshin.mihoyo.com/en/news/detail/16531">[Event Result Announcement] Genshin Impact Raffle Event</a>]]></content>
+    <link href="https://genshin.mihoyo.com/en/news/detail/16531" rel="alternate"/>
+    <summary>Thank you very much for taking part in the Genshin Impact Raffle Event. Congratulations to the lucky winners! Hurry up and check out the list of winners, because the brightest star might be you ～(•̀ᴗ•́)و ̑̑</summary>
+    <published>2021-10-14T18:00:00-04:00</published>
+  </entry>
+  <entry>
+    <id>16544</id>
+    <title>Genshin Impact Streamer Recruitment Event on Twitch</title>
+    <updated>2021-10-15T18:00:00-04:00</updated>
+    <content type="CDATA"><![CDATA[The Genshin Impact Version 2.2 "Into the Perilous Labyrinth of Fog" update arrived on October 13. The Genshin Impact Streamer Recruitment Event on Twitch has also started. Live stream your content, complete missions and earn Primogems!<br><br>Read more on <a href="https://genshin.mihoyo.com/en/news/detail/16544">Genshin Impact Streamer Recruitment Event on Twitch</a>]]></content>
+    <link href="https://genshin.mihoyo.com/en/news/detail/16544" rel="alternate"/>
+    <summary>The Genshin Impact Version 2.2 "Into the Perilous Labyrinth of Fog" update arrived on October 13. The Genshin Impact Streamer Recruitment Event on Twitch has also started. Live stream your content, complete missions and earn Primogems!</summary>
+    <published>2021-10-15T18:00:00-04:00</published>
+  </entry>
+  <entry>
+    <id>16629</id>
+    <title>"Meeting of Light and Shadow" Co-Op Photo Submission Contest</title>
+    <updated>2021-10-25T12:00:00-04:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211021/2021102115281469819.png"><br/><br/>During the event, you can post your original Co-Op photographs that meet the event submission criteria on Twitter, and you will be considered a successful participant.<br><br>Read more on <a href="https://genshin.mihoyo.com/en/news/detail/16629">"Meeting of Light and Shadow" Co-Op Photo Submission Contest</a>]]></content>
+    <link href="https://genshin.mihoyo.com/en/news/detail/16629" rel="alternate"/>
+    <summary>During the event, you can post your original Co-Op photographs that meet the event submission criteria on Twitter, and you will be considered a successful participant.</summary>
+    <published>2021-10-25T12:00:00-04:00</published>
+  </entry>
+  <entry>
+    <id>16867</id>
+    <title>Web Event "Yummy! Barbecue Under the Stars" Now Online: Grill fish with Shiki Taishou to earn Primogems and other rewards</title>
+    <updated>2021-11-01T12:00:00-04:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211101/2021110110302540268.jpg"><br/><br/>A dancing campfire by the seaside at night~ Hurry and come grill some fish with Shiki Taishou, Traveler!<br><br>Read more on <a href="https://genshin.mihoyo.com/en/news/detail/16867">Web Event "Yummy! Barbecue Under the Stars" Now Online: Grill fish with Shiki Taishou to earn Primogems and other rewards</a>]]></content>
+    <link href="https://genshin.mihoyo.com/en/news/detail/16867" rel="alternate"/>
+    <summary>A dancing campfire by the seaside at night~ Hurry and come grill some fish with Shiki Taishou, Traveler!</summary>
+    <published>2021-11-01T12:00:00-04:00</published>
+  </entry>
+  <entry>
+    <id>17113</id>
+    <title>"A Thousand Questions With Paimon" Quiz Event Now Open!</title>
+    <updated>2021-11-19T17:00:00-05:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211116/2021111610383166620.jpg"><br/><br/>A new challenge with new goals! Take part in the Paimon Quiz Event from HoYoLAB each day and answer questions correctly to win Mora!<br><br>Read more on <a href="https://genshin.mihoyo.com/en/news/detail/17113">"A Thousand Questions With Paimon" Quiz Event Now Open!</a>]]></content>
+    <link href="https://genshin.mihoyo.com/en/news/detail/17113" rel="alternate"/>
+    <summary>A new challenge with new goals! Take part in the Paimon Quiz Event from HoYoLAB each day and answer questions correctly to win Mora!</summary>
+    <published>2021-11-19T17:00:00-05:00</published>
+  </entry>
+  <entry>
+    <id>17151</id>
+    <title>[HoYo FEST FAQ] Singapore &amp; Malaysia &amp; Philippines </title>
+    <updated>2021-11-19T20:10:00-05:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211119/2021111920100698991.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/en/news/detail/17151">[HoYo FEST FAQ] Singapore & Malaysia & Philippines </a>]]></content>
+    <link href="https://genshin.mihoyo.com/en/news/detail/17151" rel="alternate"/>
+    <summary/>
+    <published>2021-11-19T20:10:00-05:00</published>
+  </entry>
+  <entry>
+    <id>17329</id>
+    <title>Genshin Impact Streamer Recruitment Event on Twitch</title>
+    <updated>2021-11-24T19:00:00-05:00</updated>
+    <content type="CDATA"><![CDATA[The Genshin Impact Version 2.3 "Shadows Amidst Snowstorms" update is here. The Genshin Impact Streamer Recruitment Event on Twitch has also started. Live stream your content, complete missions and earn Primogems!<br><br>Read more on <a href="https://genshin.mihoyo.com/en/news/detail/17329">Genshin Impact Streamer Recruitment Event on Twitch</a>]]></content>
+    <link href="https://genshin.mihoyo.com/en/news/detail/17329" rel="alternate"/>
+    <summary>The Genshin Impact Version 2.3 "Shadows Amidst Snowstorms" update is here. The Genshin Impact Streamer Recruitment Event on Twitch has also started. Live stream your content, complete missions and earn Primogems!</summary>
+    <published>2021-11-24T19:00:00-05:00</published>
+  </entry>
+  <entry>
+    <id>17376</id>
+    <title>"Meeting of Light and Shadow" Results</title>
+    <updated>2021-12-01T12:00:00-05:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211201/2021120110461911191.png"><br/><br/>This event has ended, thank you for your participation. Let's see who the lucky winners are~ (•̀ᴗ•́)و"<br><br>Read more on <a href="https://genshin.mihoyo.com/en/news/detail/17376">"Meeting of Light and Shadow" Results</a>]]></content>
+    <link href="https://genshin.mihoyo.com/en/news/detail/17376" rel="alternate"/>
+    <summary>This event has ended, thank you for your participation. Let's see who the lucky winners are~ (•̀ᴗ•́)و"</summary>
+    <published>2021-12-01T12:00:00-05:00</published>
+  </entry>
+  <entry>
+    <id>17569</id>
+    <title>The "Let the Arataki Gang Show Begin!" Web Event Has Begun</title>
+    <updated>2021-12-09T12:00:00-05:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211209/2021120910291463472.png"><br/><br/>"Quickly now, the Boss has a big plan coming up recently. We have to help him and not get in his way!"<br><br>Read more on <a href="https://genshin.mihoyo.com/en/news/detail/17569">The "Let the Arataki Gang Show Begin!" Web Event Has Begun</a>]]></content>
+    <link href="https://genshin.mihoyo.com/en/news/detail/17569" rel="alternate"/>
+    <summary>"Quickly now, the Boss has a big plan coming up recently. We have to help him and not get in his way!"</summary>
+    <published>2021-12-09T12:00:00-05:00</published>
   </entry>
 </feed>
