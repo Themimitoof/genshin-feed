@@ -2,354 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
   <id>https://genshin.mihoyo.com/ja/news</id>
   <title>Genshin Impact JA - all-articles</title>
-  <updated>2021-09-09T16:12:15.941514+00:00</updated>
+  <updated>2022-01-31T18:11:59.640300+00:00</updated>
   <author>
     <name>Genshin Impact communication team</name>
   </author>
   <link href="https://genshin.mihoyo.com/ja/news" rel="self"/>
   <generator>Genshin-feed: https://github.com/themimitoof/genshin-feed</generator>
   <subtitle>all-articles feed of Genshin Impact in ja</subtitle>
-  <entry>
-    <id>6712</id>
-    <title>Webイベント・「岩港珍奇行紀」開始！</title>
-    <updated>2020-11-13T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201113/2020111311003536642.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/6712">Webイベント・「岩港珍奇行紀」開始！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/6712" rel="alternate"/>
-    <summary/>
-    <published>2020-11-13T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>6755</id>
-    <title>「帰らぬ熄星」イベント予告</title>
-    <updated>2020-11-14T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201114/2020111411214881421.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/6755">「帰らぬ熄星」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/6755" rel="alternate"/>
-    <summary/>
-    <published>2020-11-14T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>6765</id>
-    <title>「帰らぬ熄星」イベント紹介</title>
-    <updated>2020-11-16T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201116/2020111612491727856.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/6765">「帰らぬ熄星」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/6765" rel="alternate"/>
-    <summary/>
-    <published>2020-11-16T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>6838</id>
-    <title>「冒険者・集結」キャンペーン終了の予告</title>
-    <updated>2020-11-20T19:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201120/2020112018021018324.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/6838">「冒険者・集結」キャンペーン終了の予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/6838" rel="alternate"/>
-    <summary/>
-    <published>2020-11-20T19:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>7038</id>
-    <title>累計ログイン＆キャラクターお試しイベント紹介</title>
-    <updated>2020-11-29T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201129/2020112912553764088.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/7038">累計ログイン＆キャラクターお試しイベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/7038" rel="alternate"/>
-    <summary/>
-    <published>2020-11-29T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>7122</id>
-    <title>「飛行挑戦」イベント予告</title>
-    <updated>2020-12-02T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201202/2020120210101965208.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/7122">「飛行挑戦」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/7122" rel="alternate"/>
-    <summary/>
-    <published>2020-12-02T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>7169</id>
-    <title>「飛行挑戦」イベント紹介</title>
-    <updated>2020-12-04T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201204/2020120410154186251.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/7169">「飛行挑戦」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/7169" rel="alternate"/>
-    <summary/>
-    <published>2020-12-04T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>7229</id>
-    <title>「グルメは冷めないうちに」イベント予告</title>
-    <updated>2020-12-09T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201209/2020120911240079148.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/7229">「グルメは冷めないうちに」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/7229" rel="alternate"/>
-    <summary/>
-    <published>2020-12-09T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>7256</id>
-    <title>「グルメは冷めないうちに」イベント紹介</title>
-    <updated>2020-12-11T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201211/2020121110095522995.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/7256">「グルメは冷めないうちに」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/7256" rel="alternate"/>
-    <summary/>
-    <published>2020-12-11T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>7590</id>
-    <title>Ver.1.2「白亜と黒龍」イベント予告</title>
-    <updated>2020-12-21T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201221/2020122112584119867.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/7590">Ver.1.2「白亜と黒龍」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/7590" rel="alternate"/>
-    <summary/>
-    <published>2020-12-21T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>7644</id>
-    <title>「白亜と黒龍」イベント紹介</title>
-    <updated>2020-12-23T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201223/2020122311025212862.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/7644">「白亜と黒龍」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/7644" rel="alternate"/>
-    <summary/>
-    <published>2020-12-23T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>7795</id>
-    <title>「秘宝の行方」イベント予告</title>
-    <updated>2021-01-06T13:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210105/2021010519064844757.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/7795">「秘宝の行方」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/7795" rel="alternate"/>
-    <summary/>
-    <published>2021-01-06T13:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>7853</id>
-    <title>「秘宝の行方」イベント紹介</title>
-    <updated>2021-01-08T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210107/2021010719030316183.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/7853">「秘宝の行方」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/7853" rel="alternate"/>
-    <summary/>
-    <published>2021-01-08T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>7880</id>
-    <title>「仙麟の章」 任務紹介</title>
-    <updated>2021-01-10T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210110/2021011013553451719.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/7880">「仙麟の章」 任務紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/7880" rel="alternate"/>
-    <summary/>
-    <published>2021-01-10T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>7977</id>
-    <title>「無相の交響詩」イベント予告</title>
-    <updated>2021-01-14T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210113/2021011316482056317.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/7977">「無相の交響詩」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/7977" rel="alternate"/>
-    <summary/>
-    <published>2021-01-14T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8009</id>
-    <title>「無相の交響詩」イベント紹介</title>
-    <updated>2021-01-15T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210114/2021011418333611423.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8009">「無相の交響詩」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8009" rel="alternate"/>
-    <summary/>
-    <published>2021-01-15T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8020</id>
-    <title>「無相の交響詩　協奏曲・紫電の光」イベント紹介</title>
-    <updated>2021-01-16T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210115/2021011514172897313.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8020">「無相の交響詩　協奏曲・紫電の光」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8020" rel="alternate"/>
-    <summary/>
-    <published>2021-01-16T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8021</id>
-    <title>「無相の交響詩　間奏曲・暴風の蝶」イベント紹介</title>
-    <updated>2021-01-17T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210115/2021011514334449866.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8021">「無相の交響詩　間奏曲・暴風の蝶」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8021" rel="alternate"/>
-    <published>2021-01-17T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8022</id>
-    <title>「無相の交響詩　奏鳴曲・盤石の心」イベント紹介</title>
-    <updated>2021-01-18T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210115/2021011514433981900.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8022">「無相の交響詩　奏鳴曲・盤石の心」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8022" rel="alternate"/>
-    <summary/>
-    <published>2021-01-18T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8195</id>
-    <title>「百貨珍品」イベント予告</title>
-    <updated>2021-01-21T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210122/2021012220404542530.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8195">「百貨珍品」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8195" rel="alternate"/>
-    <summary/>
-    <published>2021-01-21T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8255</id>
-    <title>「スライムランド」イベント紹介</title>
-    <updated>2021-01-22T13:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210122/2021012211553941976.jpg"><br/><br/>「Webイベント」スライムたちの飼育員になりましょう——「スライムランド」正式開業！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8255">「スライムランド」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8255" rel="alternate"/>
-    <summary>「Webイベント」スライムたちの飼育員になりましょう——「スライムランド」正式開業！</summary>
-    <published>2021-01-22T13:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8277</id>
-    <title>「百貨珍品」イベント紹介</title>
-    <updated>2021-01-23T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210122/2021012220382624298.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8277">「百貨珍品」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8277" rel="alternate"/>
-    <summary/>
-    <published>2021-01-23T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8433</id>
-    <title>Ver.1.3「明霄、海に昇りて」イベント予告</title>
-    <updated>2021-02-01T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210202/2021020219424232338.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8433">Ver.1.3「明霄、海に昇りて」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8433" rel="alternate"/>
-    <summary/>
-    <published>2021-02-01T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8493</id>
-    <title>「五彩招福」イベント紹介</title>
-    <updated>2021-02-03T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210202/2021020215411188057.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8493">「五彩招福」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8493" rel="alternate"/>
-    <summary/>
-    <published>2021-02-03T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8594</id>
-    <title>「海灯祭」イベント紹介</title>
-    <updated>2021-02-09T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210209/2021020910062172511.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8594">「海灯祭」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8594" rel="alternate"/>
-    <summary/>
-    <published>2021-02-09T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8595</id>
-    <title>「機関棋譚」イベント紹介</title>
-    <updated>2021-02-09T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210208/2021020820552811812.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8595">「機関棋譚」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8595" rel="alternate"/>
-    <summary/>
-    <published>2021-02-09T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8728</id>
-    <title>「明霄の灯を貴方へ」イベント紹介</title>
-    <updated>2021-02-19T13:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210219/2021021911175273332.jpg"><br/><br/>Webイベント・「明霄の灯を貴方へ」：5種の霄灯を灯し、10億原石報酬を共に分け合おう！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8728">「明霄の灯を貴方へ」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8728" rel="alternate"/>
-    <summary>Webイベント・「明霄の灯を貴方へ」：5種の霄灯を灯し、10億原石報酬を共に分け合おう！</summary>
-    <published>2021-02-19T13:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8793</id>
-    <title>「地脈の奔流」イベント予告</title>
-    <updated>2021-02-24T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210223/2021022315090551017.jpg"><br/><br/>イベント・「地脈の奔流」：「蔵金の花」「啓示の花」2倍ドロップ！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8793">「地脈の奔流」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8793" rel="alternate"/>
-    <summary>イベント・「地脈の奔流」：「蔵金の花」「啓示の花」2倍ドロップ！</summary>
-    <published>2021-02-24T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8831</id>
-    <title>「彼岸蝶の章」任務予告</title>
-    <updated>2021-02-28T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210224/2021022417235290085.jpg"><br/><br/>「彼岸蝶の章」伝説任務<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8831">「彼岸蝶の章」任務予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8831" rel="alternate"/>
-    <summary>「彼岸蝶の章」伝説任務</summary>
-    <published>2021-02-28T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>8953</id>
-    <title>「ヴィシャップ追跡」イベント予告</title>
-    <updated>2021-03-03T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210301/2021030114544370547.jpg"><br/><br/>イベント・「ヴィシャップ追跡」：派遣を完了し、原石を獲得！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/8953">「ヴィシャップ追跡」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/8953" rel="alternate"/>
-    <summary>イベント・「ヴィシャップ追跡」：派遣を完了し、原石を獲得！</summary>
-    <published>2021-03-03T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>9060</id>
-    <title>「ヴィシャップ追跡」イベント紹介</title>
-    <updated>2021-03-04T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210303/2021030315222973749.jpg"><br/><br/>イベントに参加し、豪華な報酬を獲得！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/9060">「ヴィシャップ追跡」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/9060" rel="alternate"/>
-    <summary>イベントに参加し、豪華な報酬を獲得！</summary>
-    <published>2021-03-04T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>9309</id>
-    <title>「異国のグルメ」イベント予告</title>
-    <updated>2021-03-15T12:20:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210315/2021031511540958443.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/9309">「異国のグルメ」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/9309" rel="alternate"/>
-    <summary/>
-    <published>2021-03-15T12:20:00+09:00</published>
-  </entry>
-  <entry>
-    <id>9313</id>
-    <title>「デートイベント・1」任務予告</title>
-    <updated>2021-03-15T12:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210315/2021031511481485339.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/9313">「デートイベント・1」任務予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/9313" rel="alternate"/>
-    <summary/>
-    <published>2021-03-15T12:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>9323</id>
-    <title>海灯祭動画投稿キャンペーン結果発表</title>
-    <updated>2021-03-16T11:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210315/2021031516130737412.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/9323">海灯祭動画投稿キャンペーン結果発表</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/9323" rel="alternate"/>
-    <summary/>
-    <published>2021-03-16T11:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>9362</id>
-    <title>「ようこそ万民堂へ！」イベント紹介</title>
-    <updated>2021-03-16T13:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210316/2021031611495588995.png"><br/><br/>Webイベント・「ようこそ万民堂へ！」に参加し、原石を獲得！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/9362">「ようこそ万民堂へ！」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/9362" rel="alternate"/>
-    <summary>Webイベント・「ようこそ万民堂へ！」に参加し、原石を獲得！</summary>
-    <published>2021-03-16T13:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>9383</id>
-    <title>「風花の招待」イベント予告</title>
-    <updated>2021-03-17T12:15:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210316/2021031619234826410.jpg"><br/><br/>イベント・「風花の招待」：限定武器「弓・風花の頌歌」を獲得！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/9383">「風花の招待」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/9383" rel="alternate"/>
-    <summary>イベント・「風花の招待」：限定武器「弓・風花の頌歌」を獲得！</summary>
-    <published>2021-03-17T12:15:00+09:00</published>
-  </entry>
-  <entry>
-    <id>9430</id>
-    <title>「風花の招待」イベント紹介</title>
-    <updated>2021-03-18T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210317/2021031716582547484.jpg"><br/><br/>イベントに参加し、豪華な報酬を獲得！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/9430">「風花の招待」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/9430" rel="alternate"/>
-    <summary>イベントに参加し、豪華な報酬を獲得！</summary>
-    <published>2021-03-18T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>9501</id>
-    <title>「闘争の潮流」イベント予告</title>
-    <updated>2021-03-31T12:14:30+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210329/2021032916395648896.jpg"><br/><br/>演武台挑戦で原石を獲得！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/9501">「闘争の潮流」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/9501" rel="alternate"/>
-    <summary>演武台挑戦で原石を獲得！</summary>
-    <published>2021-03-31T12:14:30+09:00</published>
-  </entry>
   <entry>
     <id>9504</id>
     <title>「純水の願い」イベント予告</title>
@@ -799,15 +458,6 @@
     <published>2021-08-24T10:30:00+09:00</published>
   </entry>
   <entry>
-    <id>15340</id>
-    <title>Ver2.1事前ダウンロード開始</title>
-    <updated>2021-08-30T11:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210827/2021082715044865081.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/15340">Ver2.1事前ダウンロード開始</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/15340" rel="alternate"/>
-    <summary/>
-    <published>2021-08-30T11:00:00+09:00</published>
-  </entry>
-  <entry>
     <id>15445</id>
     <title>Ver2.1イベント予告</title>
     <updated>2021-08-30T12:10:00+09:00</updated>
@@ -861,156 +511,376 @@
     <published>2021-09-09T10:30:00+09:00</published>
   </entry>
   <entry>
-    <id>5861</id>
-    <title>補給パック「空月の祝福」が抽選で当たるキャンペーン開催！</title>
-    <updated>2020-10-03T00:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201003/2020100316094713561.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/5861">補給パック「空月の祝福」が抽選で当たるキャンペーン開催！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/5861" rel="alternate"/>
-    <summary/>
-    <published>2020-10-03T00:00:00+09:00</published>
+    <id>15968</id>
+    <title>「睡竜の章」任務予告</title>
+    <updated>2021-09-19T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210918/2021091810421085512.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/15968">「睡竜の章」任務予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/15968" rel="alternate"/>
+    <published>2021-09-19T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>5876</id>
-    <title>事前登録フレンド招待キャンペーン・抽選結果のお知らせ</title>
-    <updated>2020-10-08T00:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/5876">事前登録フレンド招待キャンペーン・抽選結果のお知らせ</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/5876" rel="alternate"/>
-    <summary/>
-    <published>2020-10-08T00:00:00+09:00</published>
+    <id>16136</id>
+    <title>「韶光撫月」イベント紹介</title>
+    <updated>2021-09-26T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210924/2021092414393330960.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16136">「韶光撫月」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16136" rel="alternate"/>
+    <published>2021-09-26T10:30:00+09:00</published>
   </entry>
   <entry>
-    <id>5883</id>
-    <title>「刻晴（雷）」、「モナ（水）」 元素爆発スキルの効果異常について</title>
-    <updated>2020-10-09T00:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201009/2020100920150357972.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/5883">「刻晴（雷）」、「モナ（水）」 元素爆発スキルの効果異常について</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/5883" rel="alternate"/>
-    <summary/>
-    <published>2020-10-09T00:00:00+09:00</published>
+    <id>16199</id>
+    <title>「忘れがたき旅」イベント紹介</title>
+    <updated>2021-09-28T11:10:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210927/2021092714502162789.jpg"><br/><br/>1周年Webイベント「忘れがたき旅」——自分の1周年劇場を鑑賞して、原石などの報酬を獲得しましょう<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16199">「忘れがたき旅」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16199" rel="alternate"/>
+    <summary>1周年Webイベント「忘れがたき旅」——自分の1周年劇場を鑑賞して、原石などの報酬を獲得しましょう</summary>
+    <published>2021-09-28T11:10:00+09:00</published>
   </entry>
   <entry>
-    <id>5884</id>
-    <title>今後のイベント開催計画について</title>
-    <updated>2020-10-09T00:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201009/2020100921042835703.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/5884">今後のイベント開催計画について</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/5884" rel="alternate"/>
-    <published>2020-10-09T00:00:00+09:00</published>
+    <id>16268</id>
+    <title>「時の手紙」イベント紹介</title>
+    <updated>2021-09-29T12:23:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210929/2021092910141123084.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16268">「時の手紙」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16268" rel="alternate"/>
+    <summary/>
+    <published>2021-09-29T12:23:00+09:00</published>
   </entry>
   <entry>
-    <id>5917</id>
-    <title>ゲーム内一部のテキストの修正および調整について</title>
-    <updated>2020-10-10T17:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/5917">ゲーム内一部のテキストの修正および調整について</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/5917" rel="alternate"/>
-    <summary/>
-    <published>2020-10-10T17:00:00+09:00</published>
+    <id>15870</id>
+    <title>原神 Ver.2.2アップデート記念キャンペーン 参加規約</title>
+    <updated>2021-09-30T23:50:00+09:00</updated>
+    <content type="CDATA"><![CDATA[None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/15870">原神 Ver.2.2アップデート記念キャンペーン 参加規約</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/15870" rel="alternate"/>
+    <published>2021-09-30T23:50:00+09:00</published>
   </entry>
   <entry>
-    <id>5910</id>
-    <title>マルチプレイチャレンジイベント「元素クルーシブル」開催のお知らせ</title>
-    <updated>2020-10-10T19:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201010/2020101018393684947.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/5910">マルチプレイチャレンジイベント「元素クルーシブル」開催のお知らせ</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/5910" rel="alternate"/>
+    <id>16383</id>
+    <title>「デートイベント・3」任務予告</title>
+    <updated>2021-10-11T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101110341263715.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16383">「デートイベント・3」任務予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16383" rel="alternate"/>
     <summary/>
-    <published>2020-10-10T19:00:00+09:00</published>
+    <published>2021-10-11T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>5929</id>
-    <title>「元素クルーシブル」イベント紹介</title>
-    <updated>2020-10-12T00:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201012/2020101214200714125.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/5929">「元素クルーシブル」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/5929" rel="alternate"/>
+    <id>16441</id>
+    <title>「鏡花聴世」イベント予告</title>
+    <updated>2021-10-13T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101210232429461.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16441">「鏡花聴世」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16441" rel="alternate"/>
     <summary/>
-    <published>2020-10-12T00:00:00+09:00</published>
+    <published>2021-10-13T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>5928</id>
-    <title>『原神』公式Twitter50万フォロワー突破記念！Twitterアイコン配布開始！</title>
-    <updated>2020-10-12T01:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201012/2020101211330195446.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/5928">『原神』公式Twitter50万フォロワー突破記念！Twitterアイコン配布開始！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/5928" rel="alternate"/>
-    <summary/>
-    <published>2020-10-12T01:00:00+09:00</published>
+    <id>16452</id>
+    <title>「アーロイの探索日記」イベント紹介</title>
+    <updated>2021-10-13T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101215151376957.jpg"><br/><br/>Webイベント・「アーロイの探索日記」が開催されています。アーロイと一緒にテイワット大陸を探索し、報酬を獲得しよう！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16452">「アーロイの探索日記」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16452" rel="alternate"/>
+    <summary>Webイベント・「アーロイの探索日記」が開催されています。アーロイと一緒にテイワット大陸を探索し、報酬を獲得しよう！</summary>
+    <published>2021-10-13T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>5839</id>
-    <title>原神リリース記念キャンペーン第2弾〜第7弾 詳細（※追記内容あり）</title>
-    <updated>2020-10-14T07:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20200929/2020092917432173258.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/5839">原神リリース記念キャンペーン第2弾〜第7弾 詳細（※追記内容あり）</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/5839" rel="alternate"/>
-    <summary/>
-    <published>2020-10-14T07:30:00+09:00</published>
+    <id>16450</id>
+    <title>「鏡花聴世」イベント紹介</title>
+    <updated>2021-10-14T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101214404222164.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16450">「鏡花聴世」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16450" rel="alternate"/>
+    <published>2021-10-14T10:30:00+09:00</published>
   </entry>
   <entry>
-    <id>6013</id>
-    <title>10月22日メンテナンスのお知らせ（更新済み）</title>
-    <updated>2020-10-20T19:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201022/2020102219095912610.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/6013">10月22日メンテナンスのお知らせ（更新済み）</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/6013" rel="alternate"/>
+    <id>16552</id>
+    <title>「謎境一騎」イベント予告</title>
+    <updated>2021-10-19T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211018/2021101811455058143.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16552">「謎境一騎」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16552" rel="alternate"/>
     <summary/>
-    <published>2020-10-20T19:00:00+09:00</published>
+    <published>2021-10-19T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>6058</id>
-    <title>「冒険者・集結」イベント予告</title>
-    <updated>2020-10-22T21:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201022/2020102219070838480.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/6058">「冒険者・集結」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/6058" rel="alternate"/>
+    <id>16565</id>
+    <title>「謎境一騎」イベント紹介</title>
+    <updated>2021-10-20T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211019/2021101910591716263.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16565">「謎境一騎」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16565" rel="alternate"/>
     <summary/>
-    <published>2020-10-22T21:00:00+09:00</published>
+    <published>2021-10-20T10:30:00+09:00</published>
   </entry>
   <entry>
-    <id>6112</id>
-    <title>「原神」×中国四川省「⻩龍」コラボ写真公開！</title>
-    <updated>2020-10-23T00:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201027/2020102716325984816.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/6112">「原神」×中国四川省「⻩龍」コラボ写真公開！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/6112" rel="alternate"/>
+    <id>16651</id>
+    <title>「光と影の招待」マルチプレイ写真募集コンテスト</title>
+    <updated>2021-10-25T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211022/2021102214202014635.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16651">「光と影の招待」マルチプレイ写真募集コンテスト</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16651" rel="alternate"/>
     <summary/>
-    <published>2020-10-23T00:00:00+09:00</published>
+    <published>2021-10-25T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>6120</id>
-    <title>「映天の章」任務紹介</title>
-    <updated>2020-10-23T21:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201023/2020102321055119272.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/6120">「映天の章」任務紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/6120" rel="alternate"/>
-    <summary/>
-    <published>2020-10-23T21:00:00+09:00</published>
+    <id>16887</id>
+    <title>「激ウマ！BBQの夜」イベント紹介</title>
+    <updated>2021-11-01T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211101/2021110111250469324.jpg"><br/><br/>Webイベント・「激ウマ！BBQの夜」——式大将と一緒に魚を焼いて、原石などの報酬を獲得しよう！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16887">「激ウマ！BBQの夜」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16887" rel="alternate"/>
+    <summary>Webイベント・「激ウマ！BBQの夜」——式大将と一緒に魚を焼いて、原石などの報酬を獲得しよう！</summary>
+    <published>2021-11-01T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>6121</id>
-    <title>「百貨珍品」イベント紹介</title>
-    <updated>2020-10-23T21:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201023/2020102321025554237.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/6121">「百貨珍品」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/6121" rel="alternate"/>
+    <id>16921</id>
+    <title>「古の孤影」イベント予告</title>
+    <updated>2021-11-03T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211102/2021110219125772218.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16921">「古の孤影」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16921" rel="alternate"/>
     <summary/>
-    <published>2020-10-23T21:00:00+09:00</published>
+    <published>2021-11-03T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>5885</id>
-    <title>キャラクター3Dモデル無料配布中！</title>
-    <updated>2020-10-28T00:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/5885">キャラクター3Dモデル無料配布中！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/5885" rel="alternate"/>
-    <summary/>
-    <published>2020-10-28T00:00:00+09:00</published>
+    <id>16934</id>
+    <title>「古の孤影」イベント紹介</title>
+    <updated>2021-11-04T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211103/2021110311301352733.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16934">「古の孤影」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16934" rel="alternate"/>
+    <published>2021-11-04T10:30:00+09:00</published>
   </entry>
   <entry>
-    <id>6208</id>
-    <title>「原神」×中国湖南省「張家界」コラボ写真公開！</title>
-    <updated>2020-10-28T00:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201027/2020102716312938996.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/6208">「原神」×中国湖南省「張家界」コラボ写真公開！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/6208" rel="alternate"/>
+    <id>17038</id>
+    <title>「花咲きし夢」イベント予告</title>
+    <updated>2021-11-10T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211110/2021111017555012463.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17038">「花咲きし夢」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17038" rel="alternate"/>
     <summary/>
-    <published>2020-10-28T00:00:00+09:00</published>
+    <published>2021-11-10T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>6226</id>
-    <title>キャンペーン「冒険者・集結」開催！</title>
-    <updated>2020-10-28T00:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20201028/2020102815340222327.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/6226">キャンペーン「冒険者・集結」開催！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/6226" rel="alternate"/>
+    <id>17037</id>
+    <title>「花咲きし夢」イベント紹介</title>
+    <updated>2021-11-11T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211110/2021111011295432352.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17037">「花咲きし夢」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17037" rel="alternate"/>
     <summary/>
-    <published>2020-10-28T00:00:00+09:00</published>
+    <published>2021-11-11T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17108</id>
+    <title>「地脈の奔流」イベント予告</title>
+    <updated>2021-11-13T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211113/2021111311414129528.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17108">「地脈の奔流」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17108" rel="alternate"/>
+    <published>2021-11-13T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17122</id>
+    <title>「パイモンのクイズタイム？」イベント紹介</title>
+    <updated>2021-11-19T17:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211116/2021111614471826450.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17122">「パイモンのクイズタイム？」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17122" rel="alternate"/>
+    <summary/>
+    <published>2021-11-19T17:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17144</id>
+    <title>「デートイベント・4」任務予告</title>
+    <updated>2021-11-22T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211119/2021111919401075999.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17144">「デートイベント・4」任務予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17144" rel="alternate"/>
+    <summary/>
+    <published>2021-11-22T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17228</id>
+    <title>「白雪に潜みし影」イベント予告</title>
+    <updated>2021-11-23T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112310092024370.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17228">「白雪に潜みし影」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17228" rel="alternate"/>
+    <summary/>
+    <published>2021-11-23T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17230</id>
+    <title>「白雪に潜みし影」イベント紹介</title>
+    <updated>2021-11-24T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112311352334333.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17230">「白雪に潜みし影」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17230" rel="alternate"/>
+    <summary/>
+    <published>2021-11-24T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17453</id>
+    <title>「旅の絵本」イベント紹介</title>
+    <updated>2021-12-03T11:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211202/2021120218001813119.jpg"><br/><br/>Webイベント・「旅の絵本」：イラストを完成させて、原石を獲得しよう！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17453">「旅の絵本」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17453" rel="alternate"/>
+    <summary>Webイベント・「旅の絵本」：イラストを完成させて、原石を獲得しよう！</summary>
+    <published>2021-12-03T11:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17507</id>
+    <title>「万端珊瑚事件簿・犬武者」イベント予告</title>
+    <updated>2021-12-05T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211203/2021120317283248485.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17507">「万端珊瑚事件簿・犬武者」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17507" rel="alternate"/>
+    <published>2021-12-05T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17509</id>
+    <title>「万端珊瑚事件簿・犬武者」イベント紹介</title>
+    <updated>2021-12-06T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211203/2021120317595037662.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17509">「万端珊瑚事件簿・犬武者」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17509" rel="alternate"/>
+    <published>2021-12-06T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17565</id>
+    <title>「開幕！荒瀧派劇場！」イベント紹介</title>
+    <updated>2021-12-09T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211209/2021120910092345768.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17565">「開幕！荒瀧派劇場！」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17565" rel="alternate"/>
+    <summary/>
+    <published>2021-12-09T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17674</id>
+    <title>「天ノ牛の章」任務予告</title>
+    <updated>2021-12-11T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211210/2021121020183711784.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17674">「天ノ牛の章」任務予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17674" rel="alternate"/>
+    <summary/>
+    <published>2021-12-11T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17758</id>
+    <title>「迷城戦線・光界編」イベント予告</title>
+    <updated>2021-12-15T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211215/2021121511002195685.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17758">「迷城戦線・光界編」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17758" rel="alternate"/>
+    <summary/>
+    <published>2021-12-15T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17759</id>
+    <title>「迷城戦線・光界編」イベント紹介</title>
+    <updated>2021-12-16T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211215/2021121511095949654.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17759">「迷城戦線・光界編」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17759" rel="alternate"/>
+    <published>2021-12-16T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17826</id>
+    <title>「エネルギー原盤・後序」イベント予告</title>
+    <updated>2021-12-22T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211221/2021122118530590519.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17826">「エネルギー原盤・後序」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17826" rel="alternate"/>
+    <published>2021-12-22T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17831</id>
+    <title>「エネルギー原盤・後序」イベント紹介</title>
+    <updated>2021-12-23T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211222/2021122214304228659.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17831">「エネルギー原盤・後序」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17831" rel="alternate"/>
+    <published>2021-12-23T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18069</id>
+    <title>「護法夜叉」魈イラスト募集コンテスト</title>
+    <updated>2021-12-28T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211228/2021122810010811561.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18069">「護法夜叉」魈イラスト募集コンテスト</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18069" rel="alternate"/>
+    <summary/>
+    <published>2021-12-28T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18089</id>
+    <title>「壮大なる銀嶺、星に照らされし旅」イベント紹介</title>
+    <updated>2021-12-29T14:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211229/2021122910240338025.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18089">「壮大なる銀嶺、星に照らされし旅」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18089" rel="alternate"/>
+    <summary/>
+    <published>2021-12-29T14:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18095</id>
+    <title>Ver.2.4祈願予告</title>
+    <updated>2021-12-31T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211229/2021122911591364802.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18095">Ver.2.4祈願予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18095" rel="alternate"/>
+    <summary/>
+    <published>2021-12-31T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18166</id>
+    <title>Ver.2.4イベント予告</title>
+    <updated>2021-12-31T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211229/2021122918530333441.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18166">Ver.2.4イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18166" rel="alternate"/>
+    <summary/>
+    <published>2021-12-31T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18263</id>
+    <title>「雲中白鶴」イベント紹介</title>
+    <updated>2021-12-31T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211230/2021123011535929052.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18263">「雲中白鶴」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18263" rel="alternate"/>
+    <summary/>
+    <published>2021-12-31T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18495</id>
+    <title>「ポーションスタディー」イベント紹介</title>
+    <updated>2022-01-06T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220105/2022010515160446064.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18495">「ポーションスタディー」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18495" rel="alternate"/>
+    <published>2022-01-06T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18600</id>
+    <title>Ver.2.4「風の行方」イベント紹介</title>
+    <updated>2022-01-12T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220111/2022011115152748147.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18600">Ver.2.4「風の行方」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18600" rel="alternate"/>
+    <summary/>
+    <published>2022-01-12T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18747</id>
+    <title>「浮世閑歩」鍾離イラスト募集コンテスト</title>
+    <updated>2022-01-18T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220118/2022011810584271211.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18747">「浮世閑歩」鍾離イラスト募集コンテスト</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18747" rel="alternate"/>
+    <summary/>
+    <published>2022-01-18T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18748</id>
+    <title>「循々守月」甘雨イラスト募集コンテスト</title>
+    <updated>2022-01-18T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220118/2022011811024963463.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18748">「循々守月」甘雨イラスト募集コンテスト</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18748" rel="alternate"/>
+    <published>2022-01-18T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18791</id>
+    <title>「華々しき流年」イベント紹介</title>
+    <updated>2022-01-24T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220121/2022012111014185603.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18791">「華々しき流年」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18791" rel="alternate"/>
+    <published>2022-01-24T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>19007</id>
+    <title>「塵歌に仙を招く」イベント紹介</title>
+    <updated>2022-01-28T11:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220127/2022012717193464918.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/19007">「塵歌に仙を招く」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/19007" rel="alternate"/>
+    <summary/>
+    <published>2022-01-28T11:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>19151</id>
+    <title>「佳節に輝く流彩」イベント紹介</title>
+    <updated>2022-01-29T11:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220129/2022012908432634446.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/19151">「佳節に輝く流彩」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/19151" rel="alternate"/>
+    <published>2022-01-29T11:00:00+09:00</published>
   </entry>
   <entry>
     <id>6182</id>
@@ -1732,6 +1602,15 @@
     <published>2021-08-30T10:30:00+09:00</published>
   </entry>
   <entry>
+    <id>15340</id>
+    <title>Ver2.1事前ダウンロード開始</title>
+    <updated>2021-08-30T11:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101110135383611.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/15340">Ver2.1事前ダウンロード開始</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/15340" rel="alternate"/>
+    <summary/>
+    <published>2021-08-30T11:00:00+09:00</published>
+  </entry>
+  <entry>
     <id>15455</id>
     <title>稲妻キャラクタースタンプ配布</title>
     <updated>2021-08-31T16:57:00+09:00</updated>
@@ -1748,6 +1627,146 @@
     <link href="https://genshin.mihoyo.com/ja/news/detail/15488" rel="alternate"/>
     <summary/>
     <published>2021-09-01T07:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16371</id>
+    <title>Ver.2.2「霧の海と謎の秘境」バージョンアップのお知らせ</title>
+    <updated>2021-10-11T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101109584367921.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16371">Ver.2.2「霧の海と謎の秘境」バージョンアップのお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16371" rel="alternate"/>
+    <summary/>
+    <published>2021-10-11T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16375</id>
+    <title>Ver2.2事前ダウンロード開始</title>
+    <updated>2021-10-11T11:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101110164789254.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16375">Ver2.2事前ダウンロード開始</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16375" rel="alternate"/>
+    <published>2021-10-11T11:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16451</id>
+    <title>Ver.2.2「霧の海と謎の秘境」更新内容について</title>
+    <updated>2021-10-13T07:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101214491557998.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16451">Ver.2.2「霧の海と謎の秘境」更新内容について</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16451" rel="alternate"/>
+    <summary/>
+    <published>2021-10-13T07:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17181</id>
+    <title>Ver.2.3「白雪に潜みし影」バージョンアップのお知らせ</title>
+    <updated>2021-11-22T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211122/2021112210054366059.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17181">Ver.2.3「白雪に潜みし影」バージョンアップのお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17181" rel="alternate"/>
+    <published>2021-11-22T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17142</id>
+    <title>Ver2.3事前ダウンロード開始</title>
+    <updated>2021-11-22T11:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211119/2021111916174783977.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17142">Ver2.3事前ダウンロード開始</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17142" rel="alternate"/>
+    <summary/>
+    <published>2021-11-22T11:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17279</id>
+    <title>Ver.2.3「白雪に潜みし影」更新内容について</title>
+    <updated>2021-11-24T07:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112316453058528.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17279">Ver.2.3「白雪に潜みし影」更新内容について</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17279" rel="alternate"/>
+    <published>2021-11-24T07:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17287</id>
+    <title>Epic Games Storeがサポートするお支払方法について</title>
+    <updated>2021-11-24T10:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[Epic Games Storeをご利用の旅人さんは、今後Epic Games Storeがサポートするお支払い方法を選択できるようになりました<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17287">Epic Games Storeがサポートするお支払方法について</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17287" rel="alternate"/>
+    <summary>Epic Games Storeをご利用の旅人さんは、今後Epic Games Storeがサポートするお支払い方法を選択できるようになりました</summary>
+    <published>2021-11-24T10:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17915</id>
+    <title>コスチューム公開・刻晴「霓裾の舞」</title>
+    <updated>2021-12-27T12:05:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211224/2021122418482260749.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17915">コスチューム公開・刻晴「霓裾の舞」</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17915" rel="alternate"/>
+    <summary/>
+    <published>2021-12-27T12:05:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17914</id>
+    <title>コスチューム公開・凝光「紗の幽蘭」</title>
+    <updated>2021-12-27T12:10:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211224/2021122418475588513.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17914">コスチューム公開・凝光「紗の幽蘭」</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17914" rel="alternate"/>
+    <summary/>
+    <published>2021-12-27T12:10:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17983</id>
+    <title>年末年始期間中のサポートメールについてのご連絡</title>
+    <updated>2021-12-27T12:15:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17983">年末年始期間中のサポートメールについてのご連絡</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17983" rel="alternate"/>
+    <summary/>
+    <published>2021-12-27T12:15:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18187</id>
+    <title>Ver.2.4「流るる星霜、華咲きて」バージョンアップのお知らせ</title>
+    <updated>2021-12-31T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211229/2021122919113432446.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18187">Ver.2.4「流るる星霜、華咲きて」バージョンアップのお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18187" rel="alternate"/>
+    <summary/>
+    <published>2021-12-31T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18090</id>
+    <title>Ver2.4事前ダウンロード開始</title>
+    <updated>2021-12-31T11:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211229/2021122911022467150.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18090">Ver2.4事前ダウンロード開始</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18090" rel="alternate"/>
+    <published>2021-12-31T11:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18463</id>
+    <title>「オルタコスチューム」についてのお知らせ</title>
+    <updated>2022-01-05T06:52:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18463">「オルタコスチューム」についてのお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18463" rel="alternate"/>
+    <summary/>
+    <published>2022-01-05T06:52:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18431</id>
+    <title>Ver.2.4「流るる星霜、華咲きて」更新内容について</title>
+    <updated>2022-01-05T07:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220104/2022010415320120403.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18431">Ver.2.4「流るる星霜、華咲きて」更新内容について</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18431" rel="alternate"/>
+    <summary/>
+    <published>2022-01-05T07:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18429</id>
+    <title>Appleアカウントにおけるシステムメンテナンスのお知らせ</title>
+    <updated>2022-01-05T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220104/2022010412011837535.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18429">Appleアカウントにおけるシステムメンテナンスのお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18429" rel="alternate"/>
+    <summary/>
+    <published>2022-01-05T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>19001</id>
+    <title>オルタコスチューム配布説明</title>
+    <updated>2022-01-27T18:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220127/2022012716282437571.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/19001">オルタコスチューム配布説明</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/19001" rel="alternate"/>
+    <summary/>
+    <published>2022-01-27T18:00:00+09:00</published>
   </entry>
   <entry>
     <id>3061</id>
@@ -1849,687 +1868,163 @@
     <published>2021-06-30T10:30:00+09:00</published>
   </entry>
   <entry>
-    <id>11985</id>
-    <title>原神キャラクターTwitterアイコン第二弾配布開始！</title>
-    <updated>2021-04-19T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210419/2021041914562959624.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/11985">原神キャラクターTwitterアイコン第二弾配布開始！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/11985" rel="alternate"/>
+    <id>16335</id>
+    <title>原神xRazerコラボレーション情報</title>
+    <updated>2021-10-03T21:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211003/2021100318380575235.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16335">原神xRazerコラボレーション情報</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16335" rel="alternate"/>
     <summary/>
-    <published>2021-04-19T12:00:00+09:00</published>
+    <published>2021-10-03T21:00:00+09:00</published>
   </entry>
   <entry>
-    <id>11686</id>
-    <title>原神Ver.1.5アップデート記念 パイモンを探せ！キャンペーン 詳細</title>
-    <updated>2021-04-20T22:45:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210412/2021041218270816416.png"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/11686">原神Ver.1.5アップデート記念 パイモンを探せ！キャンペーン 詳細</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/11686" rel="alternate"/>
-    <published>2021-04-20T22:45:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12144</id>
-    <title>Ver.1.5事前ダウンロードが間もなく開始</title>
-    <updated>2021-04-23T11:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210421/2021042117461431802.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12144">Ver.1.5事前ダウンロードが間もなく開始</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12144" rel="alternate"/>
+    <id>16336</id>
+    <title>『原神』オンラインコンサート グッズセット期間限定予約開始</title>
+    <updated>2021-10-03T22:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211003/2021100318370593566.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16336">『原神』オンラインコンサート グッズセット期間限定予約開始</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16336" rel="alternate"/>
     <summary/>
-    <published>2021-04-23T11:00:00+09:00</published>
+    <published>2021-10-03T22:30:00+09:00</published>
   </entry>
   <entry>
-    <id>12250</id>
-    <title>Ver.1.5「塵歌を纏いし扉」バージョンアップのお知らせ</title>
-    <updated>2021-04-25T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210425/2021042510222022332.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12250">Ver.1.5「塵歌を纏いし扉」バージョンアップのお知らせ</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12250" rel="alternate"/>
+    <id>16337</id>
+    <title>Ver.2.2「霧の海と謎の秘境」特設ページ</title>
+    <updated>2021-10-04T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211003/2021100318395267157.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16337">Ver.2.2「霧の海と謎の秘境」特設ページ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16337" rel="alternate"/>
     <summary/>
-    <published>2021-04-25T10:30:00+09:00</published>
+    <published>2021-10-04T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>12254</id>
-    <title>Ver.1.5新魔物紹介</title>
-    <updated>2021-04-25T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210715/2021071513284540636.jpg"><br/><br/>Ver.1.5より登場予定の新魔物を紹介します！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12254">Ver.1.5新魔物紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12254" rel="alternate"/>
-    <summary>Ver.1.5より登場予定の新魔物を紹介します！</summary>
-    <published>2021-04-25T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12151</id>
-    <title>Ver.1.5事前ダウンロード開始</title>
-    <updated>2021-04-26T11:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210421/2021042118315058280.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12151">Ver.1.5事前ダウンロード開始</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12151" rel="alternate"/>
-    <summary/>
-    <published>2021-04-26T11:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12256</id>
-    <title>Ver.1.5伝説任務予告</title>
-    <updated>2021-04-26T12:20:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210425/2021042514422722420.jpg"><br/><br/>伝説任務「デートイベント・2」「古聞の章・第二幕」がまもなく開催されます！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12256">Ver.1.5伝説任務予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12256" rel="alternate"/>
-    <summary>伝説任務「デートイベント・2」「古聞の章・第二幕」がまもなく開催されます！</summary>
-    <published>2021-04-26T12:20:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12357</id>
-    <title>Ver.1.5「塵歌を纏いし扉」更新内容について</title>
-    <updated>2021-04-28T07:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210427/2021042718311670791.jpg"><br/><br/>「塵歌を纏いし扉」へようこそ！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12357">Ver.1.5「塵歌を纏いし扉」更新内容について</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12357" rel="alternate"/>
-    <summary>「塵歌を纏いし扉」へようこそ！</summary>
-    <published>2021-04-28T07:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12374</id>
-    <title>ヒルチャール百科事典001期</title>
-    <updated>2021-04-28T11:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210715/2021071513223881868.jpg"><br/><br/>塵歌壺基本操作篇<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12374">ヒルチャール百科事典001期</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12374" rel="alternate"/>
-    <summary>塵歌壺基本操作篇</summary>
-    <published>2021-04-28T11:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12354</id>
-    <title>「星と深淵を再び」イベント紹介</title>
-    <updated>2021-04-28T11:10:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210428/2021042810282769420.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12354">「星と深淵を再び」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12354" rel="alternate"/>
-    <summary/>
-    <published>2021-04-28T11:10:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12258</id>
-    <title>「エネルギー原盤・序論」イベント予告</title>
-    <updated>2021-04-28T12:15:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210425/2021042514573245377.jpg"><br/><br/>イベントに参加し、「キャッツテールスペシャル・ディオナ（氷）」などの報酬と交換できます！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12258">「エネルギー原盤・序論」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12258" rel="alternate"/>
-    <summary>イベントに参加し、「キャッツテールスペシャル・ディオナ（氷）」などの報酬と交換できます！</summary>
-    <published>2021-04-28T12:15:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12330</id>
-    <title>Ver.1.5の更新に伴う一部不具合の修正について</title>
-    <updated>2021-04-28T12:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210426/2021042619292721793.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12330">Ver.1.5の更新に伴う一部不具合の修正について</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12330" rel="alternate"/>
-    <summary/>
-    <published>2021-04-28T12:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12459</id>
-    <title>GW期間のサポートメールについてのご連絡</title>
-    <updated>2021-04-28T19:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210428/2021042818455693534.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12459">GW期間のサポートメールについてのご連絡</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12459" rel="alternate"/>
-    <summary/>
-    <published>2021-04-28T19:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12455</id>
-    <title>ヒルチャール百科事典002期</title>
-    <updated>2021-04-29T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210715/2021071513231488766.jpg"><br/><br/>信頼ランク篇<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12455">ヒルチャール百科事典002期</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12455" rel="alternate"/>
-    <summary>信頼ランク篇</summary>
-    <published>2021-04-29T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12479</id>
-    <title>PS5版に関するFAQ</title>
-    <updated>2021-04-29T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210429/2021042910392827931.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12479">PS5版に関するFAQ</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12479" rel="alternate"/>
-    <summary/>
-    <published>2021-04-29T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12458</id>
-    <title>「エネルギー原盤・序論」イベント紹介</title>
-    <updated>2021-04-29T10:45:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210428/2021042816480255390.jpg"><br/><br/>イベントに参加し、豪華な報酬を獲得！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12458">「エネルギー原盤・序論」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12458" rel="alternate"/>
-    <summary>イベントに参加し、豪華な報酬を獲得！</summary>
-    <published>2021-04-29T10:45:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12462</id>
+    <id>16341</id>
     <title>運営チームからの手紙</title>
-    <updated>2021-04-29T12:10:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210428/2021042819220610434.jpg"><br/><br/>【04.29】開発チームQ&A<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12462">運営チームからの手紙</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12462" rel="alternate"/>
-    <summary>【04.29】開発チームQ&amp;A</summary>
-    <published>2021-04-29T12:10:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12456</id>
-    <title>ヒルチャール百科事典003期</title>
-    <updated>2021-04-29T18:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210715/2021071513234572437.jpg"><br/><br/>周遊する壺の精霊篇<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12456">ヒルチャール百科事典003期</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12456" rel="alternate"/>
-    <summary>周遊する壺の精霊篇</summary>
-    <published>2021-04-29T18:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12507</id>
-    <title>ヒルチャールからのTips・「詭爆の境」</title>
-    <updated>2021-04-30T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210429/2021042915095446323.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12507">ヒルチャールからのTips・「詭爆の境」</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12507" rel="alternate"/>
+    <updated>2021-10-06T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211004/2021100416580684358.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16341">運営チームからの手紙</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16341" rel="alternate"/>
     <summary/>
-    <published>2021-04-30T10:30:00+09:00</published>
+    <published>2021-10-06T10:30:00+09:00</published>
   </entry>
   <entry>
-    <id>12530</id>
-    <title>Ver.1.5鍾離壁紙公開！</title>
-    <updated>2021-05-02T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210502/2021050210393928401.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12530">Ver.1.5鍾離壁紙公開！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12530" rel="alternate"/>
+    <id>16551</id>
+    <title>「原神オフラインオーケストラコンサート」グッズ情報第1期</title>
+    <updated>2021-10-15T18:50:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211015/2021101518493973214.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16551">「原神オフラインオーケストラコンサート」グッズ情報第1期</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16551" rel="alternate"/>
+    <published>2021-10-15T18:50:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16587</id>
+    <title>「原神オフラインオーケストラコンサート」グッズ情報第2期</title>
+    <updated>2021-10-19T18:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211019/2021101915190555298.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16587">「原神オフラインオーケストラコンサート」グッズ情報第2期</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16587" rel="alternate"/>
+    <published>2021-10-19T18:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16792</id>
+    <title>Google Playギフトカードコラボお知らせ</title>
+    <updated>2021-10-31T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211029/2021102914512734006.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16792">Google Playギフトカードコラボお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16792" rel="alternate"/>
     <summary/>
-    <published>2021-05-02T12:00:00+09:00</published>
+    <published>2021-10-31T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>12531</id>
-    <title>ヒルチャールからのTips・「怒雷の境」</title>
-    <updated>2021-05-03T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210430/2021043016533461337.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12531">ヒルチャールからのTips・「怒雷の境」</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12531" rel="alternate"/>
+    <id>16987</id>
+    <title>Ver.2.1とVer.2.2キービジュアル壁紙公開！（11月10日更新済み）</title>
+    <updated>2021-11-08T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16987">Ver.2.1とVer.2.2キービジュアル壁紙公開！（11月10日更新済み）</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16987" rel="alternate"/>
     <summary/>
-    <published>2021-05-03T10:30:00+09:00</published>
+    <published>2021-11-08T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>12559</id>
-    <title>原神4コマ漫画コンテスト開催！</title>
-    <updated>2021-05-06T00:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210506/2021050610525991570.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12559">原神4コマ漫画コンテスト開催！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12559" rel="alternate"/>
+    <id>17048</id>
+    <title>「イベント祈願・キャラクター 2」新規仕様に関する説明</title>
+    <updated>2021-11-12T21:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211111/2021111118444826418.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17048">「イベント祈願・キャラクター 2」新規仕様に関する説明</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17048" rel="alternate"/>
     <summary/>
-    <published>2021-05-06T00:00:00+09:00</published>
+    <published>2021-11-12T21:00:00+09:00</published>
   </entry>
   <entry>
-    <id>12532</id>
-    <title>ヒルチャールからのTips・「混沌の境」</title>
-    <updated>2021-05-06T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210430/2021043016531192382.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12532">ヒルチャールからのTips・「混沌の境」</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12532" rel="alternate"/>
+    <id>17109</id>
+    <title>Ver.2.3「白雪に潜みし影」特設ページ</title>
+    <updated>2021-11-15T00:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211115/2021111511090826208.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17109">Ver.2.3「白雪に潜みし影」特設ページ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17109" rel="alternate"/>
     <summary/>
-    <published>2021-05-06T10:30:00+09:00</published>
+    <published>2021-11-15T00:00:00+09:00</published>
   </entry>
   <entry>
-    <id>12590</id>
-    <title>ヒルチャールからのTips・「異端の境」</title>
-    <updated>2021-05-09T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210507/2021050715064883325.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12590">ヒルチャールからのTips・「異端の境」</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12590" rel="alternate"/>
-    <published>2021-05-09T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12630</id>
-    <title>「風の行方」イベント予告</title>
-    <updated>2021-05-11T13:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210510/2021051010492222127.jpg"><br/><br/>イベントに参加し、原石を獲得！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12630">「風の行方」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12630" rel="alternate"/>
-    <summary>イベントに参加し、原石を獲得！</summary>
-    <published>2021-05-11T13:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12697</id>
-    <title>アカウント安全性に関するお知らせ</title>
-    <updated>2021-05-11T18:59:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210511/2021051118234995594.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12697">アカウント安全性に関するお知らせ</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12697" rel="alternate"/>
+    <id>17111</id>
+    <title>Ver.2.2スタンプ配布</title>
+    <updated>2021-11-16T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211115/2021111518590648517.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17111">Ver.2.2スタンプ配布</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17111" rel="alternate"/>
     <summary/>
-    <published>2021-05-11T18:59:00+09:00</published>
+    <published>2021-11-16T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>12714</id>
-    <title>「風の行方」イベント紹介</title>
-    <updated>2021-05-13T10:28:30+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210512/2021051217514261381.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12714">「風の行方」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12714" rel="alternate"/>
+    <id>16916</id>
+    <title>原神 Ver.2.3アップデート記念キャンペーン 参加規約</title>
+    <updated>2021-11-16T22:50:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16916">原神 Ver.2.3アップデート記念キャンペーン 参加規約</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16916" rel="alternate"/>
     <summary/>
-    <published>2021-05-13T10:28:30+09:00</published>
+    <published>2021-11-16T22:50:00+09:00</published>
   </entry>
   <entry>
-    <id>12753</id>
-    <title>「波沫の章」任務予告</title>
-    <updated>2021-05-16T12:59:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210514/2021051417081311016.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12753">「波沫の章」任務予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12753" rel="alternate"/>
+    <id>17825</id>
+    <title>Ver.2.3スタンプ配布</title>
+    <updated>2021-12-22T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211221/2021122115593522371.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17825">Ver.2.3スタンプ配布</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17825" rel="alternate"/>
     <summary/>
-    <published>2021-05-16T12:59:00+09:00</published>
+    <published>2021-12-22T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>12873</id>
-    <title>「迷城戦線」イベント予告</title>
-    <updated>2021-05-19T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210518/2021051814151156650.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12873">「迷城戦線」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12873" rel="alternate"/>
-    <published>2021-05-19T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12882</id>
-    <title>「迷城戦線」イベント紹介</title>
-    <updated>2021-05-20T10:28:30+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210519/2021051915102388495.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12882">「迷城戦線」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12882" rel="alternate"/>
-    <published>2021-05-20T10:28:30+09:00</published>
-  </entry>
-  <entry>
-    <id>12898</id>
-    <title>原神キービジュアル壁紙第二弾公開！</title>
-    <updated>2021-05-21T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210526/2021052618154387262.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12898">原神キービジュアル壁紙第二弾公開！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12898" rel="alternate"/>
-    <summary/>
-    <published>2021-05-21T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12945</id>
+    <id>17849</id>
     <title>運営チームからの手紙</title>
-    <updated>2021-05-24T10:29:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210521/2021052114462438207.jpg"><br/><br/>【05.24】 開発チームQ&A<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12945">運営チームからの手紙</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12945" rel="alternate"/>
-    <summary>【05.24】 開発チームQ&amp;A</summary>
-    <published>2021-05-24T10:29:00+09:00</published>
+    <updated>2021-12-24T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211223/2021122311383521856.jpg"><br/><br/>塵歌壺にて刺激的で緊迫感のあるゲームを楽しみましょう！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17849">運営チームからの手紙</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17849" rel="alternate"/>
+    <summary>塵歌壺にて刺激的で緊迫感のあるゲームを楽しみましょう！</summary>
+    <published>2021-12-24T10:30:00+09:00</published>
   </entry>
   <entry>
-    <id>13010</id>
-    <title>「三矢の結盟」イベント予告</title>
-    <updated>2021-05-25T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210524/2021052415333368263.jpg"><br/><br/>イベントに参加し、調度品設計図を獲得！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13010">「三矢の結盟」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13010" rel="alternate"/>
-    <summary>イベントに参加し、調度品設計図を獲得！</summary>
-    <published>2021-05-25T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13038</id>
-    <title>「三矢の結盟」イベント紹介</title>
-    <updated>2021-05-26T10:29:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210525/2021052516455646978.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13038">「三矢の結盟」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13038" rel="alternate"/>
+    <id>17994</id>
+    <title>Ver.2.4「流るる星霜、華咲きて」特設ページ</title>
+    <updated>2021-12-27T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211227/2021122711564898426.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17994">Ver.2.4「流るる星霜、華咲きて」特設ページ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17994" rel="alternate"/>
     <summary/>
-    <published>2021-05-26T10:29:00+09:00</published>
+    <published>2021-12-27T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>13089</id>
-    <title>原神４コマコンテスト結果発表</title>
-    <updated>2021-05-27T17:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210527/2021052712032211762.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13089">原神４コマコンテスト結果発表</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13089" rel="alternate"/>
+    <id>17783</id>
+    <title>原神 Ver.2.4アップデート記念キャンペーン 参加規約</title>
+    <updated>2021-12-29T22:50:00+09:00</updated>
+    <content type="CDATA"><![CDATA[None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17783">原神 Ver.2.4アップデート記念キャンペーン 参加規約</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17783" rel="alternate"/>
+    <published>2021-12-29T22:50:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18689</id>
+    <title>淵下宮エリアの壁紙配布</title>
+    <updated>2022-01-16T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18689">淵下宮エリアの壁紙配布</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18689" rel="alternate"/>
     <summary/>
-    <published>2021-05-27T17:00:00+09:00</published>
+    <published>2022-01-16T12:00:00+09:00</published>
   </entry>
   <entry>
-    <id>13115</id>
-    <title>「熟知の奔流」イベント予告</title>
-    <updated>2021-05-29T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210528/2021052815275612188.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13115">「熟知の奔流」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13115" rel="alternate"/>
-    <published>2021-05-29T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>12877</id>
-    <title>原神Ver.1.6アップデート記念 クレーの爆弾はどこ？キャンペーン&amp;万葉ピックアップ記念キャンペーン 詳細</title>
-    <updated>2021-06-05T00:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/12877">原神Ver.1.6アップデート記念 クレーの爆弾はどこ？キャンペーン&万葉ピックアップ記念キャンペーン 詳細</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/12877" rel="alternate"/>
-    <published>2021-06-05T00:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13222</id>
-    <title>Ver.1.6「真夏！島？大冒険！」バージョンアップのお知らせ</title>
-    <updated>2021-06-07T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210604/2021060415130096892.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13222">Ver.1.6「真夏！島？大冒険！」バージョンアップのお知らせ</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13222" rel="alternate"/>
+    <id>18971</id>
+    <title>『輝く星々Vol. 2 The Stellar Moments Vol. 2』配信中！</title>
+    <updated>2022-01-27T00:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220127/2022012714575418147.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18971">『輝く星々Vol. 2 The Stellar Moments Vol. 2』配信中！</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18971" rel="alternate"/>
     <summary/>
-    <published>2021-06-07T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13223</id>
-    <title>Ver1.6事前ダウンロード開始</title>
-    <updated>2021-06-07T11:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210604/2021060415305164040.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13223">Ver1.6事前ダウンロード開始</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13223" rel="alternate"/>
-    <summary/>
-    <published>2021-06-07T11:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13225</id>
-    <title>Ver1.6イベント予告</title>
-    <updated>2021-06-07T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210604/2021060417344529652.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13225">Ver1.6イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13225" rel="alternate"/>
-    <summary/>
-    <published>2021-06-07T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13329</id>
-    <title>「真夏！島？大冒険！」イベント紹介</title>
-    <updated>2021-06-08T10:44:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210607/2021060719072929281.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13329">「真夏！島？大冒険！」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13329" rel="alternate"/>
-    <summary/>
-    <published>2021-06-08T10:44:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13337</id>
-    <title>コスチューム公開・ジン「海風の夢」</title>
-    <updated>2021-06-08T12:15:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210715/2021071513203472511.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13337">コスチューム公開・ジン「海風の夢」</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13337" rel="alternate"/>
-    <summary/>
-    <published>2021-06-08T12:15:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13339</id>
-    <title>コスチューム公開・バーバラ「サマータイムスパークル」</title>
-    <updated>2021-06-08T12:15:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210715/2021071513200411200.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13339">コスチューム公開・バーバラ「サマータイムスパークル」</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13339" rel="alternate"/>
-    <summary/>
-    <published>2021-06-08T12:15:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13416</id>
-    <title>Ver.1.6「真夏！島？大冒険！」更新内容について</title>
-    <updated>2021-06-09T07:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210608/2021060819583827667.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13416">Ver.1.6「真夏！島？大冒険！」更新内容について</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13416" rel="alternate"/>
-    <summary/>
-    <published>2021-06-09T07:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13415</id>
-    <title>「真夏！島？大冒険！」Tips・第001期</title>
-    <updated>2021-06-09T10:29:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210608/2021060817313945243.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13415">「真夏！島？大冒険！」Tips・第001期</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13415" rel="alternate"/>
-    <summary/>
-    <published>2021-06-09T10:29:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13456</id>
-    <title>「真夏！島？大冒険！」Tips・第002期</title>
-    <updated>2021-06-11T10:29:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210610/2021061014521775739.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13456">「真夏！島？大冒険！」Tips・第002期</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13456" rel="alternate"/>
-    <summary/>
-    <published>2021-06-11T10:29:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13471</id>
-    <title>「真夏！島？大冒険！」Tips・第003期</title>
-    <updated>2021-06-14T10:29:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210611/2021061116112567805.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13471">「真夏！島？大冒険！」Tips・第003期</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13471" rel="alternate"/>
-    <published>2021-06-14T10:29:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13484</id>
-    <title>「真夏！島？大冒険！」Tips・第004期</title>
-    <updated>2021-06-17T10:29:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210616/2021061611462549289.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13484">「真夏！島？大冒険！」Tips・第004期</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13484" rel="alternate"/>
-    <published>2021-06-17T10:29:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13519</id>
-    <title>Ver.1.6「真夏！島？大冒険！」キービジュアル壁紙公開！</title>
-    <updated>2021-06-19T11:59:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210618/2021061819582994909.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13519">Ver.1.6「真夏！島？大冒険！」キービジュアル壁紙公開！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13519" rel="alternate"/>
-    <summary/>
-    <published>2021-06-19T11:59:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13502</id>
-    <title>ヒルチャールスタンプ配布</title>
-    <updated>2021-06-20T10:29:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13502">ヒルチャールスタンプ配布</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13502" rel="alternate"/>
-    <summary/>
-    <published>2021-06-20T10:29:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13529</id>
-    <title>「風来の剣闘奇譚」イベント予告</title>
-    <updated>2021-06-23T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210622/2021062216211319551.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13529">「風来の剣闘奇譚」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13529" rel="alternate"/>
-    <summary/>
-    <published>2021-06-23T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13575</id>
-    <title>「風来の剣闘奇譚」イベント説明</title>
-    <updated>2021-06-24T10:29:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210623/2021062314312310345.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13575">「風来の剣闘奇譚」イベント説明</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13575" rel="alternate"/>
-    <summary/>
-    <published>2021-06-24T10:29:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13610</id>
-    <title>「長い旅路」イベント紹介</title>
-    <updated>2021-06-24T13:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210623/2021062319520985668.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13610">「長い旅路」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13610" rel="alternate"/>
-    <summary/>
-    <published>2021-06-24T13:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13701</id>
-    <title>「秋風に舞いし紅葉」任務予告</title>
-    <updated>2021-06-27T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210628/2021062810445974359.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13701">「秋風に舞いし紅葉」任務予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13701" rel="alternate"/>
-    <published>2021-06-27T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13768</id>
-    <title>運営チームからの手紙</title>
-    <updated>2021-06-30T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210715/2021071513121383002.jpg"><br/><br/>ワープ機能を持つ調度品がやってきます！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13768">運営チームからの手紙</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13768" rel="alternate"/>
-    <summary>ワープ機能を持つ調度品がやってきます！</summary>
-    <published>2021-06-30T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13782</id>
-    <title>「ボンボン魔球大合戦」イベント予告</title>
-    <updated>2021-06-30T11:59:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210629/2021062914423235744.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13782">「ボンボン魔球大合戦」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13782" rel="alternate"/>
-    <summary/>
-    <published>2021-06-30T11:59:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13769</id>
-    <title>「ボンボン魔球大合戦」イベント紹介</title>
-    <updated>2021-06-30T16:58:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210629/2021062911424331246.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13769">「ボンボン魔球大合戦」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13769" rel="alternate"/>
-    <summary/>
-    <published>2021-06-30T16:58:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13854</id>
-    <title>楓原万葉エピソード動画の壁紙公開！</title>
-    <updated>2021-07-02T11:59:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210701/2021070119554049185.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13854">楓原万葉エピソード動画の壁紙公開！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13854" rel="alternate"/>
-    <summary/>
-    <published>2021-07-02T11:59:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13864</id>
-    <title>「旅の絵本」イベント紹介</title>
-    <updated>2021-07-03T11:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210702/2021070217501127170.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13864">「旅の絵本」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13864" rel="alternate"/>
-    <summary/>
-    <published>2021-07-03T11:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13920</id>
-    <title>「終わらぬ戦い」イベント予告</title>
-    <updated>2021-07-06T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210705/2021070520191383641.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13920">「終わらぬ戦い」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13920" rel="alternate"/>
-    <summary/>
-    <published>2021-07-06T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13965</id>
-    <title>「終わらぬ戦い」イベント紹介</title>
-    <updated>2021-07-08T10:29:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210707/2021070717403724162.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13965">「終わらぬ戦い」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13965" rel="alternate"/>
-    <summary/>
-    <published>2021-07-08T10:29:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13998</id>
-    <title>武器祈願の新しい仕様「神鋳軌定」について（7月9日24:40にテキスト調整）</title>
-    <updated>2021-07-09T21:59:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210708/2021070810474760168.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13998">武器祈願の新しい仕様「神鋳軌定」について（7月9日24:40にテキスト調整）</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13998" rel="alternate"/>
-    <summary/>
-    <published>2021-07-09T21:59:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14022</id>
-    <title>PSNアカウントとmiHoYo通行証の連携について（8月6日18:10にテキスト調整）</title>
-    <updated>2021-07-09T21:59:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210709/2021070914482924583.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14022">PSNアカウントとmiHoYo通行証の連携について（8月6日18:10にテキスト調整）</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14022" rel="alternate"/>
-    <summary/>
-    <published>2021-07-09T21:59:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14093</id>
-    <title>「未知への航路」イベント紹介</title>
-    <updated>2021-07-13T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210713/2021071310321378980.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14093">「未知への航路」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14093" rel="alternate"/>
-    <summary/>
-    <published>2021-07-13T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14094</id>
-    <title>イベント「旅の絵本」の壁紙公開！</title>
-    <updated>2021-07-13T18:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210713/2021071315215884735.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14094">イベント「旅の絵本」の壁紙公開！</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14094" rel="alternate"/>
-    <summary/>
-    <published>2021-07-13T18:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>13786</id>
-    <title>原神Ver.2.0稲妻エリア実装記念！稲妻到達チャレンジ！参加規約</title>
-    <updated>2021-07-13T22:50:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/13786">原神Ver.2.0稲妻エリア実装記念！稲妻到達チャレンジ！参加規約</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/13786" rel="alternate"/>
-    <summary/>
-    <published>2021-07-13T22:50:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14095</id>
-    <title>Ver.2.0「塵歌壺」システム更新速報：「栽培」システム</title>
-    <updated>2021-07-14T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210715/2021071513132823360.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14095">Ver.2.0「塵歌壺」システム更新速報：「栽培」システム</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14095" rel="alternate"/>
-    <summary/>
-    <published>2021-07-14T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14171</id>
-    <title>Ver.2.0「鳴神不動、泡影を滅す」特設ページ</title>
-    <updated>2021-07-15T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210715/2021071512562944819.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14171">Ver.2.0「鳴神不動、泡影を滅す」特設ページ</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14171" rel="alternate"/>
-    <summary/>
-    <published>2021-07-15T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14235</id>
-    <title>Ver.2.0新魔物紹介</title>
-    <updated>2021-07-17T11:59:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14235">Ver.2.0新魔物紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14235" rel="alternate"/>
-    <summary/>
-    <published>2021-07-17T11:59:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14277</id>
-    <title>Ver.2.0「鳴神不動、泡影を滅す」バージョンアップのお知らせ</title>
-    <updated>2021-07-19T10:29:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210717/2021071716590877558.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14277">Ver.2.0「鳴神不動、泡影を滅す」バージョンアップのお知らせ</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14277" rel="alternate"/>
-    <summary/>
-    <published>2021-07-19T10:29:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14236</id>
-    <title>Ver2.0事前ダウンロード開始</title>
-    <updated>2021-07-19T10:59:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210716/2021071619001511587.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14236">Ver2.0事前ダウンロード開始</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14236" rel="alternate"/>
-    <summary/>
-    <published>2021-07-19T10:59:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14238</id>
-    <title>Ver.2.0任務予告</title>
-    <updated>2021-07-19T12:29:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210717/2021071712403272106.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14238">Ver.2.0任務予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14238" rel="alternate"/>
-    <summary/>
-    <published>2021-07-19T12:29:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14370</id>
-    <title>「雷痕を求めて」イベント予告</title>
-    <updated>2021-07-20T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210719/2021071920185887458.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14370">「雷痕を求めて」イベント予告</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14370" rel="alternate"/>
-    <summary/>
-    <published>2021-07-20T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14405</id>
-    <title>Ver.2.0「鳴神不動、泡影を滅す」更新内容について</title>
-    <updated>2021-07-21T07:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210720/2021072016161010277.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14405">Ver.2.0「鳴神不動、泡影を滅す」更新内容について</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14405" rel="alternate"/>
-    <summary/>
-    <published>2021-07-21T07:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14404</id>
-    <title>「雷痕を求めて」イベント紹介</title>
-    <updated>2021-07-21T10:30:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210720/2021072015451458198.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14404">「雷痕を求めて」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14404" rel="alternate"/>
-    <summary/>
-    <published>2021-07-21T10:30:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14498</id>
-    <title>「白鷺の招き」イベント紹介</title>
-    <updated>2021-07-26T12:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210726/2021072611500715649.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14498">「白鷺の招き」イベント紹介</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14498" rel="alternate"/>
-    <summary/>
-    <published>2021-07-26T12:00:00+09:00</published>
-  </entry>
-  <entry>
-    <id>14234</id>
-    <title>原神Twitter夏祭りキャンペーン参加規約</title>
-    <updated>2021-08-01T22:50:00+09:00</updated>
-    <content type="CDATA"><![CDATA[None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/14234">原神Twitter夏祭りキャンペーン参加規約</a>]]></content>
-    <link href="https://genshin.mihoyo.com/ja/news/detail/14234" rel="alternate"/>
-    <published>2021-08-01T22:50:00+09:00</published>
+    <published>2022-01-27T00:00:00+09:00</published>
   </entry>
   <entry>
     <id>14623</id>
@@ -2655,7 +2150,7 @@
     <id>15340</id>
     <title>Ver2.1事前ダウンロード開始</title>
     <updated>2021-08-30T11:00:00+09:00</updated>
-    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210827/2021082715044865081.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/15340">Ver2.1事前ダウンロード開始</a>]]></content>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101110135383611.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/15340">Ver2.1事前ダウンロード開始</a>]]></content>
     <link href="https://genshin.mihoyo.com/ja/news/detail/15340" rel="alternate"/>
     <summary/>
     <published>2021-08-30T11:00:00+09:00</published>
@@ -2730,5 +2225,676 @@
     <link href="https://genshin.mihoyo.com/ja/news/detail/15761" rel="alternate"/>
     <summary/>
     <published>2021-09-09T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>15968</id>
+    <title>「睡竜の章」任務予告</title>
+    <updated>2021-09-19T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210918/2021091810421085512.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/15968">「睡竜の章」任務予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/15968" rel="alternate"/>
+    <published>2021-09-19T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16136</id>
+    <title>「韶光撫月」イベント紹介</title>
+    <updated>2021-09-26T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210924/2021092414393330960.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16136">「韶光撫月」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16136" rel="alternate"/>
+    <published>2021-09-26T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16199</id>
+    <title>「忘れがたき旅」イベント紹介</title>
+    <updated>2021-09-28T11:10:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210927/2021092714502162789.jpg"><br/><br/>1周年Webイベント「忘れがたき旅」——自分の1周年劇場を鑑賞して、原石などの報酬を獲得しましょう<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16199">「忘れがたき旅」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16199" rel="alternate"/>
+    <summary>1周年Webイベント「忘れがたき旅」——自分の1周年劇場を鑑賞して、原石などの報酬を獲得しましょう</summary>
+    <published>2021-09-28T11:10:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16268</id>
+    <title>「時の手紙」イベント紹介</title>
+    <updated>2021-09-29T12:23:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20210929/2021092910141123084.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16268">「時の手紙」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16268" rel="alternate"/>
+    <summary/>
+    <published>2021-09-29T12:23:00+09:00</published>
+  </entry>
+  <entry>
+    <id>15870</id>
+    <title>原神 Ver.2.2アップデート記念キャンペーン 参加規約</title>
+    <updated>2021-09-30T23:50:00+09:00</updated>
+    <content type="CDATA"><![CDATA[None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/15870">原神 Ver.2.2アップデート記念キャンペーン 参加規約</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/15870" rel="alternate"/>
+    <published>2021-09-30T23:50:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16335</id>
+    <title>原神xRazerコラボレーション情報</title>
+    <updated>2021-10-03T21:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211003/2021100318380575235.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16335">原神xRazerコラボレーション情報</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16335" rel="alternate"/>
+    <summary/>
+    <published>2021-10-03T21:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16336</id>
+    <title>『原神』オンラインコンサート グッズセット期間限定予約開始</title>
+    <updated>2021-10-03T22:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211003/2021100318370593566.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16336">『原神』オンラインコンサート グッズセット期間限定予約開始</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16336" rel="alternate"/>
+    <summary/>
+    <published>2021-10-03T22:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16337</id>
+    <title>Ver.2.2「霧の海と謎の秘境」特設ページ</title>
+    <updated>2021-10-04T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211003/2021100318395267157.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16337">Ver.2.2「霧の海と謎の秘境」特設ページ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16337" rel="alternate"/>
+    <summary/>
+    <published>2021-10-04T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16341</id>
+    <title>運営チームからの手紙</title>
+    <updated>2021-10-06T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211004/2021100416580684358.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16341">運営チームからの手紙</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16341" rel="alternate"/>
+    <summary/>
+    <published>2021-10-06T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16371</id>
+    <title>Ver.2.2「霧の海と謎の秘境」バージョンアップのお知らせ</title>
+    <updated>2021-10-11T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101109584367921.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16371">Ver.2.2「霧の海と謎の秘境」バージョンアップのお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16371" rel="alternate"/>
+    <summary/>
+    <published>2021-10-11T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16375</id>
+    <title>Ver2.2事前ダウンロード開始</title>
+    <updated>2021-10-11T11:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101110164789254.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16375">Ver2.2事前ダウンロード開始</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16375" rel="alternate"/>
+    <published>2021-10-11T11:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16383</id>
+    <title>「デートイベント・3」任務予告</title>
+    <updated>2021-10-11T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211011/2021101110341263715.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16383">「デートイベント・3」任務予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16383" rel="alternate"/>
+    <summary/>
+    <published>2021-10-11T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16451</id>
+    <title>Ver.2.2「霧の海と謎の秘境」更新内容について</title>
+    <updated>2021-10-13T07:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101214491557998.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16451">Ver.2.2「霧の海と謎の秘境」更新内容について</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16451" rel="alternate"/>
+    <summary/>
+    <published>2021-10-13T07:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16441</id>
+    <title>「鏡花聴世」イベント予告</title>
+    <updated>2021-10-13T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101210232429461.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16441">「鏡花聴世」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16441" rel="alternate"/>
+    <summary/>
+    <published>2021-10-13T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16452</id>
+    <title>「アーロイの探索日記」イベント紹介</title>
+    <updated>2021-10-13T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101215151376957.jpg"><br/><br/>Webイベント・「アーロイの探索日記」が開催されています。アーロイと一緒にテイワット大陸を探索し、報酬を獲得しよう！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16452">「アーロイの探索日記」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16452" rel="alternate"/>
+    <summary>Webイベント・「アーロイの探索日記」が開催されています。アーロイと一緒にテイワット大陸を探索し、報酬を獲得しよう！</summary>
+    <published>2021-10-13T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16450</id>
+    <title>「鏡花聴世」イベント紹介</title>
+    <updated>2021-10-14T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211012/2021101214404222164.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16450">「鏡花聴世」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16450" rel="alternate"/>
+    <published>2021-10-14T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16551</id>
+    <title>「原神オフラインオーケストラコンサート」グッズ情報第1期</title>
+    <updated>2021-10-15T18:50:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211015/2021101518493973214.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16551">「原神オフラインオーケストラコンサート」グッズ情報第1期</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16551" rel="alternate"/>
+    <published>2021-10-15T18:50:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16552</id>
+    <title>「謎境一騎」イベント予告</title>
+    <updated>2021-10-19T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211018/2021101811455058143.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16552">「謎境一騎」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16552" rel="alternate"/>
+    <summary/>
+    <published>2021-10-19T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16587</id>
+    <title>「原神オフラインオーケストラコンサート」グッズ情報第2期</title>
+    <updated>2021-10-19T18:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211019/2021101915190555298.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16587">「原神オフラインオーケストラコンサート」グッズ情報第2期</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16587" rel="alternate"/>
+    <published>2021-10-19T18:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16565</id>
+    <title>「謎境一騎」イベント紹介</title>
+    <updated>2021-10-20T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211019/2021101910591716263.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16565">「謎境一騎」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16565" rel="alternate"/>
+    <summary/>
+    <published>2021-10-20T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16651</id>
+    <title>「光と影の招待」マルチプレイ写真募集コンテスト</title>
+    <updated>2021-10-25T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211022/2021102214202014635.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16651">「光と影の招待」マルチプレイ写真募集コンテスト</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16651" rel="alternate"/>
+    <summary/>
+    <published>2021-10-25T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16792</id>
+    <title>Google Playギフトカードコラボお知らせ</title>
+    <updated>2021-10-31T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211029/2021102914512734006.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16792">Google Playギフトカードコラボお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16792" rel="alternate"/>
+    <summary/>
+    <published>2021-10-31T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16887</id>
+    <title>「激ウマ！BBQの夜」イベント紹介</title>
+    <updated>2021-11-01T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211101/2021110111250469324.jpg"><br/><br/>Webイベント・「激ウマ！BBQの夜」——式大将と一緒に魚を焼いて、原石などの報酬を獲得しよう！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16887">「激ウマ！BBQの夜」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16887" rel="alternate"/>
+    <summary>Webイベント・「激ウマ！BBQの夜」——式大将と一緒に魚を焼いて、原石などの報酬を獲得しよう！</summary>
+    <published>2021-11-01T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16921</id>
+    <title>「古の孤影」イベント予告</title>
+    <updated>2021-11-03T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211102/2021110219125772218.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16921">「古の孤影」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16921" rel="alternate"/>
+    <summary/>
+    <published>2021-11-03T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16934</id>
+    <title>「古の孤影」イベント紹介</title>
+    <updated>2021-11-04T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211103/2021110311301352733.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16934">「古の孤影」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16934" rel="alternate"/>
+    <published>2021-11-04T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16987</id>
+    <title>Ver.2.1とVer.2.2キービジュアル壁紙公開！（11月10日更新済み）</title>
+    <updated>2021-11-08T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16987">Ver.2.1とVer.2.2キービジュアル壁紙公開！（11月10日更新済み）</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16987" rel="alternate"/>
+    <summary/>
+    <published>2021-11-08T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17038</id>
+    <title>「花咲きし夢」イベント予告</title>
+    <updated>2021-11-10T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211110/2021111017555012463.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17038">「花咲きし夢」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17038" rel="alternate"/>
+    <summary/>
+    <published>2021-11-10T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17037</id>
+    <title>「花咲きし夢」イベント紹介</title>
+    <updated>2021-11-11T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211110/2021111011295432352.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17037">「花咲きし夢」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17037" rel="alternate"/>
+    <summary/>
+    <published>2021-11-11T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17048</id>
+    <title>「イベント祈願・キャラクター 2」新規仕様に関する説明</title>
+    <updated>2021-11-12T21:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211111/2021111118444826418.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17048">「イベント祈願・キャラクター 2」新規仕様に関する説明</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17048" rel="alternate"/>
+    <summary/>
+    <published>2021-11-12T21:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17108</id>
+    <title>「地脈の奔流」イベント予告</title>
+    <updated>2021-11-13T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211113/2021111311414129528.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17108">「地脈の奔流」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17108" rel="alternate"/>
+    <published>2021-11-13T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17109</id>
+    <title>Ver.2.3「白雪に潜みし影」特設ページ</title>
+    <updated>2021-11-15T00:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211115/2021111511090826208.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17109">Ver.2.3「白雪に潜みし影」特設ページ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17109" rel="alternate"/>
+    <summary/>
+    <published>2021-11-15T00:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17111</id>
+    <title>Ver.2.2スタンプ配布</title>
+    <updated>2021-11-16T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211115/2021111518590648517.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17111">Ver.2.2スタンプ配布</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17111" rel="alternate"/>
+    <summary/>
+    <published>2021-11-16T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>16916</id>
+    <title>原神 Ver.2.3アップデート記念キャンペーン 参加規約</title>
+    <updated>2021-11-16T22:50:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/16916">原神 Ver.2.3アップデート記念キャンペーン 参加規約</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/16916" rel="alternate"/>
+    <summary/>
+    <published>2021-11-16T22:50:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17122</id>
+    <title>「パイモンのクイズタイム？」イベント紹介</title>
+    <updated>2021-11-19T17:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211116/2021111614471826450.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17122">「パイモンのクイズタイム？」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17122" rel="alternate"/>
+    <summary/>
+    <published>2021-11-19T17:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17181</id>
+    <title>Ver.2.3「白雪に潜みし影」バージョンアップのお知らせ</title>
+    <updated>2021-11-22T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211122/2021112210054366059.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17181">Ver.2.3「白雪に潜みし影」バージョンアップのお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17181" rel="alternate"/>
+    <published>2021-11-22T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17142</id>
+    <title>Ver2.3事前ダウンロード開始</title>
+    <updated>2021-11-22T11:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211119/2021111916174783977.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17142">Ver2.3事前ダウンロード開始</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17142" rel="alternate"/>
+    <summary/>
+    <published>2021-11-22T11:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17144</id>
+    <title>「デートイベント・4」任務予告</title>
+    <updated>2021-11-22T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211119/2021111919401075999.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17144">「デートイベント・4」任務予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17144" rel="alternate"/>
+    <summary/>
+    <published>2021-11-22T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17228</id>
+    <title>「白雪に潜みし影」イベント予告</title>
+    <updated>2021-11-23T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112310092024370.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17228">「白雪に潜みし影」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17228" rel="alternate"/>
+    <summary/>
+    <published>2021-11-23T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17279</id>
+    <title>Ver.2.3「白雪に潜みし影」更新内容について</title>
+    <updated>2021-11-24T07:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112316453058528.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17279">Ver.2.3「白雪に潜みし影」更新内容について</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17279" rel="alternate"/>
+    <published>2021-11-24T07:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17287</id>
+    <title>Epic Games Storeがサポートするお支払方法について</title>
+    <updated>2021-11-24T10:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[Epic Games Storeをご利用の旅人さんは、今後Epic Games Storeがサポートするお支払い方法を選択できるようになりました<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17287">Epic Games Storeがサポートするお支払方法について</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17287" rel="alternate"/>
+    <summary>Epic Games Storeをご利用の旅人さんは、今後Epic Games Storeがサポートするお支払い方法を選択できるようになりました</summary>
+    <published>2021-11-24T10:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17230</id>
+    <title>「白雪に潜みし影」イベント紹介</title>
+    <updated>2021-11-24T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211123/2021112311352334333.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17230">「白雪に潜みし影」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17230" rel="alternate"/>
+    <summary/>
+    <published>2021-11-24T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17453</id>
+    <title>「旅の絵本」イベント紹介</title>
+    <updated>2021-12-03T11:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211202/2021120218001813119.jpg"><br/><br/>Webイベント・「旅の絵本」：イラストを完成させて、原石を獲得しよう！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17453">「旅の絵本」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17453" rel="alternate"/>
+    <summary>Webイベント・「旅の絵本」：イラストを完成させて、原石を獲得しよう！</summary>
+    <published>2021-12-03T11:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17507</id>
+    <title>「万端珊瑚事件簿・犬武者」イベント予告</title>
+    <updated>2021-12-05T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211203/2021120317283248485.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17507">「万端珊瑚事件簿・犬武者」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17507" rel="alternate"/>
+    <published>2021-12-05T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17509</id>
+    <title>「万端珊瑚事件簿・犬武者」イベント紹介</title>
+    <updated>2021-12-06T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211203/2021120317595037662.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17509">「万端珊瑚事件簿・犬武者」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17509" rel="alternate"/>
+    <published>2021-12-06T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17565</id>
+    <title>「開幕！荒瀧派劇場！」イベント紹介</title>
+    <updated>2021-12-09T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211209/2021120910092345768.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17565">「開幕！荒瀧派劇場！」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17565" rel="alternate"/>
+    <summary/>
+    <published>2021-12-09T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17674</id>
+    <title>「天ノ牛の章」任務予告</title>
+    <updated>2021-12-11T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211210/2021121020183711784.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17674">「天ノ牛の章」任務予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17674" rel="alternate"/>
+    <summary/>
+    <published>2021-12-11T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17758</id>
+    <title>「迷城戦線・光界編」イベント予告</title>
+    <updated>2021-12-15T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211215/2021121511002195685.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17758">「迷城戦線・光界編」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17758" rel="alternate"/>
+    <summary/>
+    <published>2021-12-15T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17759</id>
+    <title>「迷城戦線・光界編」イベント紹介</title>
+    <updated>2021-12-16T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211215/2021121511095949654.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17759">「迷城戦線・光界編」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17759" rel="alternate"/>
+    <published>2021-12-16T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17825</id>
+    <title>Ver.2.3スタンプ配布</title>
+    <updated>2021-12-22T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211221/2021122115593522371.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17825">Ver.2.3スタンプ配布</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17825" rel="alternate"/>
+    <summary/>
+    <published>2021-12-22T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17826</id>
+    <title>「エネルギー原盤・後序」イベント予告</title>
+    <updated>2021-12-22T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211221/2021122118530590519.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17826">「エネルギー原盤・後序」イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17826" rel="alternate"/>
+    <published>2021-12-22T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17831</id>
+    <title>「エネルギー原盤・後序」イベント紹介</title>
+    <updated>2021-12-23T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211222/2021122214304228659.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17831">「エネルギー原盤・後序」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17831" rel="alternate"/>
+    <published>2021-12-23T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17849</id>
+    <title>運営チームからの手紙</title>
+    <updated>2021-12-24T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211223/2021122311383521856.jpg"><br/><br/>塵歌壺にて刺激的で緊迫感のあるゲームを楽しみましょう！<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17849">運営チームからの手紙</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17849" rel="alternate"/>
+    <summary>塵歌壺にて刺激的で緊迫感のあるゲームを楽しみましょう！</summary>
+    <published>2021-12-24T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17994</id>
+    <title>Ver.2.4「流るる星霜、華咲きて」特設ページ</title>
+    <updated>2021-12-27T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211227/2021122711564898426.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17994">Ver.2.4「流るる星霜、華咲きて」特設ページ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17994" rel="alternate"/>
+    <summary/>
+    <published>2021-12-27T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17915</id>
+    <title>コスチューム公開・刻晴「霓裾の舞」</title>
+    <updated>2021-12-27T12:05:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211224/2021122418482260749.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17915">コスチューム公開・刻晴「霓裾の舞」</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17915" rel="alternate"/>
+    <summary/>
+    <published>2021-12-27T12:05:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17914</id>
+    <title>コスチューム公開・凝光「紗の幽蘭」</title>
+    <updated>2021-12-27T12:10:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211224/2021122418475588513.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17914">コスチューム公開・凝光「紗の幽蘭」</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17914" rel="alternate"/>
+    <summary/>
+    <published>2021-12-27T12:10:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17983</id>
+    <title>年末年始期間中のサポートメールについてのご連絡</title>
+    <updated>2021-12-27T12:15:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17983">年末年始期間中のサポートメールについてのご連絡</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17983" rel="alternate"/>
+    <summary/>
+    <published>2021-12-27T12:15:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18069</id>
+    <title>「護法夜叉」魈イラスト募集コンテスト</title>
+    <updated>2021-12-28T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211228/2021122810010811561.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18069">「護法夜叉」魈イラスト募集コンテスト</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18069" rel="alternate"/>
+    <summary/>
+    <published>2021-12-28T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18089</id>
+    <title>「壮大なる銀嶺、星に照らされし旅」イベント紹介</title>
+    <updated>2021-12-29T14:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211229/2021122910240338025.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18089">「壮大なる銀嶺、星に照らされし旅」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18089" rel="alternate"/>
+    <summary/>
+    <published>2021-12-29T14:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>17783</id>
+    <title>原神 Ver.2.4アップデート記念キャンペーン 参加規約</title>
+    <updated>2021-12-29T22:50:00+09:00</updated>
+    <content type="CDATA"><![CDATA[None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/17783">原神 Ver.2.4アップデート記念キャンペーン 参加規約</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/17783" rel="alternate"/>
+    <published>2021-12-29T22:50:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18187</id>
+    <title>Ver.2.4「流るる星霜、華咲きて」バージョンアップのお知らせ</title>
+    <updated>2021-12-31T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211229/2021122919113432446.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18187">Ver.2.4「流るる星霜、華咲きて」バージョンアップのお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18187" rel="alternate"/>
+    <summary/>
+    <published>2021-12-31T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18090</id>
+    <title>Ver2.4事前ダウンロード開始</title>
+    <updated>2021-12-31T11:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211229/2021122911022467150.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18090">Ver2.4事前ダウンロード開始</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18090" rel="alternate"/>
+    <published>2021-12-31T11:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18095</id>
+    <title>Ver.2.4祈願予告</title>
+    <updated>2021-12-31T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211229/2021122911591364802.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18095">Ver.2.4祈願予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18095" rel="alternate"/>
+    <summary/>
+    <published>2021-12-31T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18166</id>
+    <title>Ver.2.4イベント予告</title>
+    <updated>2021-12-31T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211229/2021122918530333441.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18166">Ver.2.4イベント予告</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18166" rel="alternate"/>
+    <summary/>
+    <published>2021-12-31T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18263</id>
+    <title>「雲中白鶴」イベント紹介</title>
+    <updated>2021-12-31T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20211230/2021123011535929052.png"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18263">「雲中白鶴」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18263" rel="alternate"/>
+    <summary/>
+    <published>2021-12-31T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18463</id>
+    <title>「オルタコスチューム」についてのお知らせ</title>
+    <updated>2022-01-05T06:52:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18463">「オルタコスチューム」についてのお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18463" rel="alternate"/>
+    <summary/>
+    <published>2022-01-05T06:52:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18431</id>
+    <title>Ver.2.4「流るる星霜、華咲きて」更新内容について</title>
+    <updated>2022-01-05T07:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220104/2022010415320120403.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18431">Ver.2.4「流るる星霜、華咲きて」更新内容について</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18431" rel="alternate"/>
+    <summary/>
+    <published>2022-01-05T07:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18429</id>
+    <title>Appleアカウントにおけるシステムメンテナンスのお知らせ</title>
+    <updated>2022-01-05T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220104/2022010412011837535.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18429">Appleアカウントにおけるシステムメンテナンスのお知らせ</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18429" rel="alternate"/>
+    <summary/>
+    <published>2022-01-05T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18495</id>
+    <title>「ポーションスタディー」イベント紹介</title>
+    <updated>2022-01-06T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220105/2022010515160446064.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18495">「ポーションスタディー」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18495" rel="alternate"/>
+    <published>2022-01-06T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18600</id>
+    <title>Ver.2.4「風の行方」イベント紹介</title>
+    <updated>2022-01-12T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220111/2022011115152748147.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18600">Ver.2.4「風の行方」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18600" rel="alternate"/>
+    <summary/>
+    <published>2022-01-12T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18689</id>
+    <title>淵下宮エリアの壁紙配布</title>
+    <updated>2022-01-16T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18689">淵下宮エリアの壁紙配布</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18689" rel="alternate"/>
+    <summary/>
+    <published>2022-01-16T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18747</id>
+    <title>「浮世閑歩」鍾離イラスト募集コンテスト</title>
+    <updated>2022-01-18T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220118/2022011810584271211.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18747">「浮世閑歩」鍾離イラスト募集コンテスト</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18747" rel="alternate"/>
+    <summary/>
+    <published>2022-01-18T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18748</id>
+    <title>「循々守月」甘雨イラスト募集コンテスト</title>
+    <updated>2022-01-18T12:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220118/2022011811024963463.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18748">「循々守月」甘雨イラスト募集コンテスト</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18748" rel="alternate"/>
+    <published>2022-01-18T12:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18791</id>
+    <title>「華々しき流年」イベント紹介</title>
+    <updated>2022-01-24T10:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220121/2022012111014185603.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18791">「華々しき流年」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18791" rel="alternate"/>
+    <published>2022-01-24T10:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>18971</id>
+    <title>『輝く星々Vol. 2 The Stellar Moments Vol. 2』配信中！</title>
+    <updated>2022-01-27T00:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220127/2022012714575418147.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/18971">『輝く星々Vol. 2 The Stellar Moments Vol. 2』配信中！</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/18971" rel="alternate"/>
+    <summary/>
+    <published>2022-01-27T00:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>19001</id>
+    <title>オルタコスチューム配布説明</title>
+    <updated>2022-01-27T18:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220127/2022012716282437571.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/19001">オルタコスチューム配布説明</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/19001" rel="alternate"/>
+    <summary/>
+    <published>2022-01-27T18:00:00+09:00</published>
+  </entry>
+  <entry>
+    <id>19007</id>
+    <title>「塵歌に仙を招く」イベント紹介</title>
+    <updated>2022-01-28T11:30:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220127/2022012717193464918.jpg"><br/><br/><br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/19007">「塵歌に仙を招く」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/19007" rel="alternate"/>
+    <summary/>
+    <published>2022-01-28T11:30:00+09:00</published>
+  </entry>
+  <entry>
+    <id>19151</id>
+    <title>「佳節に輝く流彩」イベント紹介</title>
+    <updated>2022-01-29T11:00:00+09:00</updated>
+    <content type="CDATA"><![CDATA[<img src="https://uploadstatic-sea.mihoyo.com/contentweb/20220129/2022012908432634446.jpg"><br/><br/>None<br><br>Read more on <a href="https://genshin.mihoyo.com/ja/news/detail/19151">「佳節に輝く流彩」イベント紹介</a>]]></content>
+    <link href="https://genshin.mihoyo.com/ja/news/detail/19151" rel="alternate"/>
+    <published>2022-01-29T11:00:00+09:00</published>
   </entry>
 </feed>
