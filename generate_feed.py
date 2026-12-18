@@ -18,9 +18,11 @@ HTTP_HEADERS = {
     "+https://github.com/themimitoof/genshin-feed)",
 }
 LANG_LABELS = {
+    "zh-cn": "Chinese (Simplified)",
     "zh-tw": "Chinese (Traditional)",
 }
 COUNTRY_EMOJIS = {
+    "zh-cn": "🇨🇳",
     "zh-tw": "🇹🇼",
     "en": "🇺🇸",
     "fr": "🇫🇷",
@@ -110,7 +112,7 @@ def extract_banner(post: dict) -> Optional[str]:
     """
     Extract the banner URL from the ``sExt`` field of a post.
 
-    News posts use a ``banner`` key while some other posts use
+    Global posts use a ``banner`` key while posts from the Chinese website use
     ``<channel_id>_<n>`` keys.
     """
 

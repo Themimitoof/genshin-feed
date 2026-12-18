@@ -9,6 +9,15 @@ sources:
     newsLink: https://genshin.hoyoverse.com/{lang}/news
     articleLink: https://genshin.hoyoverse.com/{lang}/news/detail/{id}
     favicon: https://genshin.hoyoverse.com/favicon.ico
+  china:
+    url: https://api-takumi-static.mihoyo.com/content_v2_user/app/16471662a82d418a/getContentList
+    appId: 43
+    newsLink: https://ys.mihoyo.com/main/news
+    articleLink: https://ys.mihoyo.com/main/news/detail/{id}
+    favicon: https://ys.mihoyo.com/favicon.ico
+
+langSources:
+  zh-cn: china
 
 feeds:
   en:  # English, America
@@ -21,6 +30,11 @@ feeds:
     info: 396
     updates: 397
     events: 398
+  zh-cn:  # Chinese, Mainland China (ys.mihoyo.com)
+    latest: 719
+    info: 720
+    updates: 721
+    events: 722
   zh-tw:  # Chinese, Taiwan
     latest: 395
     info: 396
@@ -85,6 +99,7 @@ feeds:
 locales:
   en: en-us
   fr: fr-fr
+  zh-cn: zh-cn
   zh-tw: zh-tw
   de: de-de
   es: es-es
@@ -101,6 +116,7 @@ locales:
 timezones:
   en: America/New_York  # All English events are still in UTC-4, it matches with this TZ.
   fr: Europe/Paris
+  zh-cn: Asia/Shanghai
   zh-tw: Asia/Taipei
   de: Europe/Berlin
   es: Europe/Madrid
