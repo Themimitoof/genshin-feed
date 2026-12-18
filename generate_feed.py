@@ -2,7 +2,7 @@ import hashlib
 import json
 import os
 import traceback
-from datetime import datetime
+from datetime import UTC, datetime
 from typing import Dict, List, Optional
 
 import httpx
@@ -224,7 +224,7 @@ def update_manifest(type_: str, lang: str, category: str) -> None:
     """
 
     path = "feed/last-updates.json"
-    date_now = datetime.utcnow().isoformat()
+    date_now = datetime.now(UTC).replace(tzinfo=None).isoformat()
 
     if not os.path.exists(path):
         with open(path, "w") as manifest_file:

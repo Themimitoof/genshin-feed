@@ -6,22 +6,24 @@ authors = ["Michael Vieira <dev+genshinfeed@mvieira.fr>"]
 license = "MIT"
 
 [tool.poetry.dependencies]
-python = "^3.8.1"
-feedgen = "^0.9.0"
-PyYAML = "^5.4.1"
-httpx = "^0.19.0"
-pytz = "^2021.1"
-pycountry = "^20.7.3"
-lxml = "^4.9.2"
+python = "^3.11"
+feedgen = "^1.0.0"
+PyYAML = "^6.0.5"
+httpx = "^0.29.0"
+pytz = "^2026.6"
+pycountry = "^26.2.16"
+lxml = "^6.2.1"
 
 [tool.poetry.group.dev.dependencies]
-black = "^23.3.0"
-ruff = "^0.0.269"
+black = "^26.12.0"
+ruff = "^0.17.8"
 
 [tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
 select = ["E", "W", "I"]
 fixable = ["E", "W", "I"]
-line-length = 88
 
 [build-system]
 requires = ["poetry-core>=1.0.0"]
