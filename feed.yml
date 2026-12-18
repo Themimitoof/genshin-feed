@@ -1,5 +1,14 @@
-url: https://api-os-takumi-static.hoyoverse.com/content_v2_user/app/a1b1f9d3315447cc/getContentList
 perPage: 100
+
+# API endpoints and website links used to build the feeds. A feed uses the
+# ``global`` source unless specified otherwise in ``langSources``.
+sources:
+  global:
+    url: https://sg-public-api-static.hoyoverse.com/content_v2_user/app/a1b1f9d3315447cc/getContentList
+    appId: 32
+    newsLink: https://genshin.hoyoverse.com/{lang}/news
+    articleLink: https://genshin.hoyoverse.com/{lang}/news/detail/{id}
+    favicon: https://genshin.hoyoverse.com/favicon.ico
 
 feeds:
   en:  # English, America
